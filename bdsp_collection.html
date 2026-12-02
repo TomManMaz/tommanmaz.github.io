@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Browse 284 BDSP benchmark instances. Filter by source, sort by size or gap, and inspect best known solutions per instance." />
+  <meta name="description" content="Browse 285 BDSP benchmark instances. Filter by source, sort by size or gap, and inspect best known solutions per instance." />
   <meta name="keywords" content="BDSP, bus driver scheduling, benchmark instances, best known solutions, MIPLIB-style collection" />
   <meta name="author" content="Tommaso Mannelli Mazzoli" />
 
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://tommanmaz.github.io/bdsp_collection.html" />
   <meta property="og:title" content="BDSP Instance Collection &mdash; Tommaso Mannelli Mazzoli" />
-  <meta property="og:description" content="Browse 284 BDSP benchmark instances and best known solutions." />
+  <meta property="og:description" content="Browse 285 BDSP benchmark instances and best known solutions." />
   <meta property="og:image" content="https://tommanmaz.github.io/icon.png" />
 
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="BDSP Instance Collection &mdash; Tommaso Mannelli Mazzoli" />
-  <meta name="twitter:description" content="Browse 284 BDSP benchmark instances and best known solutions." />
+  <meta name="twitter:description" content="Browse 285 BDSP benchmark instances and best known solutions." />
   <meta name="twitter:image" content="https://tommanmaz.github.io/icon.png" />
 
   <meta http-equiv="X-Content-Type-Options" content="nosniff" />
@@ -48,7 +48,10 @@
     <p class="last-updated">Last updated: <span id="last-updated-date">&hellip;</span></p>
 
     <p>
-      284 BDSP instances across 12 source types. Sizes range from 8 tours (73 legs) to 981 tours (3129 legs).
+      285 BDSP instances across 12 source types (65 realistic, 220 synthetic). Sizes range from
+      8 tours (73 legs) up to 981 tours (gridSpread_250_5) and 3129 legs (shortLeg_250_3).
+      A BKS is listed only where a verified solution exists; synthetic instances without one
+      show &mdash; until the first feasible solution is submitted.
       Each lower bound is the best one available for the instance: from Branch-and-Price,
       or, marked <span class="lb-mark">&dagger;</span>, the min-cost path-cover bound
       (LB_flow, a certified bound computable in seconds to minutes even for the largest
@@ -75,11 +78,16 @@
       <tbody>
         <tr>
           <td><a href="https://cdlab-artis.dbai.tuwien.ac.at/papers/sa-bds/">DBAI Repository</a></td>
-          <td>50 real-world-like instances (realistic_10_1 to realistic_100_50)</td>
+          <td>50 real-world-like instances (realistic_10_1 to realistic_100_50), CSV format. Their
+          legs are grouped by tour; the JSON files on this site list the same legs sorted by start
+          time, which is the order solution columns follow (see Data Access).</td>
         </tr>
         <tr>
           <td><a href="https://github.com/TomManMaz/tommanmaz.github.io/releases/download/collection-v1/collection.tar.gz">Extended Collection</a></td>
-          <td>Additional 15 large instances (realistic_150_51 to realistic_250_65)</td>
+          <td>All 285 instance JSONs: the 65 realistic instances (including the 15 large ones,
+          realistic_150_51 to realistic_250_65) and the 220 synthetic PATAT 2024 instances. In the
+          archive the synthetic files are named <code>extreme_&lt;source&gt;_&lt;size&gt;_&lt;k&gt;.json</code>;
+          on this site the same files are <code>&lt;source&gt;_&lt;size&gt;_&lt;k&gt;</code>.</td>
         </tr>
         <tr>
           <td><a href="https://github.com/TomManMaz/bdsp-validator">Solution Validator</a></td>
@@ -105,12 +113,15 @@
       <tbody>
         <tr>
           <td><code>/data/instances.json</code></td>
-          <td>Index of all 284 instances: <code>name</code>, <code>source</code>, <code>tours</code>,
+          <td>Index of all 285 instances: <code>name</code>, <code>source</code>, <code>tours</code>,
           <code>legs</code>, <code>stations</code>, <code>bks</code>, <code>lower_bound</code>,
           <code>gap_pct</code>, <code>status</code>, <code>best_algorithm</code>, per-algorithm results
           (<code>algorithms</code>, <code>old_algorithms</code>), 59 instance features
-          (<code>features</code>), and a per-employee <code>solution_breakdown</code> for the
-          65 realistic instances.</td>
+          (<code>features</code>), and a per-employee <code>solution_breakdown</code> for every
+          instance with an archived solution. <code>bks</code> is <code>null</code> where no verified
+          solution exists. For synthetic instances <code>old_algorithms_comparable</code> is
+          <code>false</code>: their <code>old_algorithms</code> are PATAT 2024 means over runs on a
+          different random realization of the instance, not results for this file.</td>
         </tr>
         <tr>
           <td><code>/downloads/instances/&lt;name&gt;.json</code></td>
@@ -121,12 +132,16 @@
         </tr>
         <tr>
           <td><code>/sols/&lt;name&gt;.csv</code></td>
-          <td>Best archived solution matrix (65 realistic instances): header-less binary matrix,
-          one row per employee, one column per leg in instance order.</td>
+          <td>Best archived solution matrix, for every instance with a solution (all realistic
+          instances and the synthetic ones with a verified community BKS; others return 404):
+          header-less binary matrix, one row per employee, one column per leg. Columns follow the
+          legs sorted by start time, ties broken by position in the file &mdash; exactly the order
+          of the JSON files on this site, but <em>not</em> the tour-grouped order of the DBAI
+          repository files.</td>
         </tr>
         <tr>
           <td><a href="https://github.com/TomManMaz/tommanmaz.github.io/releases/download/collection-v1/collection.tar.gz"><code>collection.tar.gz</code></a> (GitHub Release)</td>
-          <td>Full instance archive.</td>
+          <td>Full instance archive (285 JSON files; synthetic names carry an <code>extreme_</code> prefix).</td>
         </tr>
       </tbody>
     </table>
@@ -152,9 +167,10 @@ print(open_instances[0], len(inst["legs"]), "legs")</pre>
       <p><strong>Hardware:</strong> Intel Xeon E5-2650 v4 @ 2.2 GHz</p>
       <p><strong>Time limit:</strong> 3600 seconds per instance for metaheuristics; Branch-and-Price ran until optimality or memory limit.</p>
       <p><strong>Software:</strong> Custom implementations in Python 3.10.14, executed with PyPy 7.3.17. Branch-and-Price was implemented in Java with OpenJDK 23.0.1, using Gurobi 12.0.0 for the master problem.</p>
+      <p><strong>Scope:</strong> this setup applies to the JAIR results (the LNS variants and Branch-and-Price). The &ldquo;Previous Algorithms&rdquo; of the realistic instances come from the earlier papers that introduced them, and the PATAT 2024 values of the synthetic instances from that paper, each with its own implementation and hardware.</p>
     </div>
 
-    <h2>Instance Collection (284 instances)</h2>
+    <h2>Instance Collection (285 instances)</h2>
 
     <button onclick="exportCollectionCSV()">Download CSV (current view)</button>
 

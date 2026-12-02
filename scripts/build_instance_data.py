@@ -6,7 +6,7 @@ Reads from four sources:
 1. Instance JSON files → features (via instance-generator's Instance class)
 2. Algorithm results from final_FINAL/ → per-algorithm stats (JAIR)
 3. BKS CSV files → old algorithm results + lower bounds (realistic only)
-4. metadata_paper.csv → PATAT 2024 instances (284 total, 12 source types)
+4. metadata_paper.csv → PATAT 2024 instances (284 rows; distanceAvailability_100_1 added separately)
 
 Usage:
     python scripts/build_instance_data.py
@@ -58,6 +58,9 @@ REALISTIC_INSTANCES = [
         {10: 1, 20: 6, 30: 11, 40: 16, 50: 21, 60: 26, 70: 31, 80: 36, 90: 41, 100: 46, 150: 51, 200: 56, 250: 61}[size] + 5,
     )
 ]
+
+# Synthetic instances in the release tarball that have no row in the PATAT CSV.
+EXTRA_SYNTHETIC_INSTANCES = ["distanceAvailability_100_1"]
 
 
 # ---------------------------------------------------------------------------
@@ -169,7 +172,7 @@ def read_bks_csvs() -> dict:
 
 
 # ---------------------------------------------------------------------------
-# Read PATAT metadata CSV (284 instances, 12 source types)
+# Read PATAT metadata CSV (284 rows, 12 source types)
 # ---------------------------------------------------------------------------
 
 # Mapping from CSV feature column names to our internal feature keys
@@ -411,10 +414,19 @@ def process_instance(instance_name, bks_data, patat_data):
             if algo not in entry["old_algorithms"]:
                 entry["old_algorithms"][algo] = val
 
+    # The PATAT 2024 values of the synthetic instances are means over runs, and
+    # were computed on a different random realization of each instance (tour and
+    # leg counts differ from the published JSON for all of them). They are shown
+    # for reference but never become a BKS: only a verified solution can.
+    synthetic = entry["source"] != "realistic"
+    if synthetic:
+        entry["old_algorithms_comparable"] = False
+
     # Compute BKS across all algorithms (old + new)
     all_best_values = []
     for algo, val in entry["old_algorithms"].items():
-        all_best_values.append((algo, val))
+        if not synthetic:
+            all_best_values.append((algo, val))
     for algo, stats in entry["algorithms"].items():
         all_best_values.append((algo, stats["best_value"]))
 
@@ -504,7 +516,7 @@ def build():
 
     # Collect all unique instance names: REALISTIC_INSTANCES + PATAT CSV
     all_instance_names = list(dict.fromkeys(
-        REALISTIC_INSTANCES + list(patat_data.keys())
+        REALISTIC_INSTANCES + list(patat_data.keys()) + EXTRA_SYNTHETIC_INSTANCES
     ))
     print(f"Total unique instances: {len(all_instance_names)}")
 

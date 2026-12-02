@@ -27,7 +27,8 @@ body:
       label: Solution file
       description: >-
         Attach your solution CSV. Format: header-less binary matrix, one row
-        per employee, one column per leg in instance order.
+        per employee, one column per leg, legs sorted by start time (the order
+        of the instance JSON on the site).
     validations:
       required: true
       accept: ".csv,.txt"

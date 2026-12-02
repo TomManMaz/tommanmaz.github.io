@@ -602,7 +602,8 @@ button:hover { background: var(--control-hover); }
   padding: 0 0.25rem;
   white-space: nowrap;
 }
-.community-note {
+.community-note,
+.algo-note {
   font-size: 0.85rem;
   color: var(--text-muted);
   margin: 0.2rem 0 0.8rem;

@@ -27,7 +27,7 @@ loaded only on `bdsp_problem/instance/validate.html` and
 |---|---|
 | `bdsp.html` | BDSP landing (links, citation, contact) |
 | `bdsp_problem.html` | Formal problem reference |
-| `bdsp_collection.html` | 284-instance table (sort/filter/search/export) + Data Access docs |
+| `bdsp_collection.html` | 285-instance table (sort/filter/search/export) + Data Access docs |
 | `bdsp_instance.html` + `js/bdsp_instance.js` | Per-instance detail via `?instance=<name>` |
 | `bdsp_validate.html` + `js/bdsp_validate.js` | In-browser validator (upload CSV → breakdown, diagnostics, timeline, submission panel) |
 
@@ -92,8 +92,15 @@ work overruns) is actually triggered.
 ## Data files
 
 - `data/instances.json` / `data/instances.js` — **generated, never
-  hand-edit.** 284 instances (65 realistic + 219 synthetic; the PATAT 2024
-  set). Realistic entries carry `solution_breakdown`.
+  hand-edit.** 285 instances (65 realistic + 220 synthetic; the PATAT 2024
+  set). Every entry with an archived solution carries `solution_breakdown`.
+  **Synthetic BKS rule (Dec 2026):** the PATAT 2024 LNS/CMSA values in a
+  synthetic entry's `old_algorithms` are means over runs, computed on a
+  *different random realization* of the instance (tour/leg counts differ for
+  all of them). They are flagged `old_algorithms_comparable: false`, shown for
+  reference only, and never a BKS: a synthetic `bks` is either a verified
+  community solution or `null` (the bot then accepts the first feasible one).
+  `distanceAvailability_100_1` has no PATAT row and was added from the tarball.
 - `bounds/lower_bounds.json` — ledger of lower bounds computed outside the
   original pipeline (currently LB_flow, the certified path-cover bound from
   `lb_flow.py` in the paper repo `~/busdriverschedulingproblem`). The
@@ -102,12 +109,14 @@ work overruns) is actually triggered.
   recomputes gap/status, aborts if a bound exceeds the BKS) and
   `build_instance_data.py` calls the same `fold_lower_bound`. Each entry
   carries `lower_bound_method` (`Branch-and-Price` or `LB_flow`).
-- `downloads/instances/<name>.json` — 284 individual instance definitions
+- `downloads/instances/<name>.json` — 285 individual instance definitions
   (`legs[]{tour,start,end,startPos,endPos}` in minutes, `distances{}`,
-  `extra{}`).
-- `sols/<name>.csv` — best archived solution matrices (65 realistic).
+  `extra{}`). Byte-identical to the tarball files, whose synthetic names
+  carry an `extreme_` prefix.
+- `sols/<name>.csv` — best archived solution matrices (65 realistic + accepted community ones).
   Header-less binary matrix, row = employee, column = leg in start-time
-  order. **Caveat:** for ~26 instances the recorded `bks` (from algorithm
+  order, ties by file order (the DBAI repository CSVs are tour-grouped, so a
+  matrix in their order would be misread). **Caveat:** for ~26 instances the recorded `bks` (from algorithm
   result tables) is slightly better than what the archived matrix achieves;
   `parity_test.js` reports these as WARN, not FAIL.
 - `downloads/collection.tar.gz` — Git LFS (Pages serves only the pointer, so

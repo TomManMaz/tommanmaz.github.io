@@ -148,6 +148,8 @@
           if (currentBKS && currentBKS.bks != null) {
             statusMsg += ' — BKS: ' + currentBKS.bks.toLocaleString('en-US');
             if (currentBKS.status === 'optimal') statusMsg += ' (optimal)';
+          } else if (currentBKS) {
+            statusMsg += ' — no verified solution yet';
           }
           showStatus('instance-status', statusMsg, 'status-ok');
           maybeAutoValidate();
@@ -222,16 +224,23 @@
     var allFeasible = result.allFeasible;
 
     var covered = legCheck.unassigned.length === 0 && legCheck.duplicates.length === 0;
-    var isNewBest = !!(currentBKS && currentBKS.bks != null && allFeasible && covered &&
-      totalObjective < currentBKS.bks);
+    // A collection instance without a BKS (no verified solution yet) takes any
+    // feasible, fully covered solution: the same rule the CI applies.
+    var hasBks = !!(currentBKS && currentBKS.bks != null);
+    var isNewBest = !!(currentBKS && allFeasible && covered &&
+      (!hasBks || totalObjective < currentBKS.bks));
 
     var html = '';
 
     // Verdict: one plain-language sentence first
-    var hasBks = !!(currentBKS && currentBKS.bks != null);
     var nBad = evaluated.filter(function (ev) { return !ev.state.feasible; }).length;
     var vClass, vText, vNote = '';
-    if (isNewBest) {
+    if (isNewBest && !hasBks) {
+      vClass = 'verdict-best';
+      vText = '★ Feasible solution with total cost ' + formatNum(totalObjective) +
+        ': no verified solution is known for this instance yet.';
+      vNote = 'Submit it below to have it published as the first BKS.';
+    } else if (isNewBest) {
       vClass = 'verdict-best';
       vText = '★ This beats the best known solution by ' +
         formatNum(currentBKS.bks - totalObjective) + ' (' +
@@ -307,7 +316,8 @@
       html += '<div class="submit-panel">';
       html += '<p><strong>Submit as the new best known solution</strong></p>';
       html += '<p>Submissions are validated automatically: a feasible solution that strictly ' +
-        'improves the BKS is published within minutes and credited to your GitHub account.</p>';
+        'improves the BKS (or is the first one for an instance without a BKS) is published ' +
+        'within minutes and credited to your GitHub account.</p>';
       html += '<ol>';
       html += '<li>Download the solution named after the instance: ' +
         '<button type="button" id="download-submission-btn">' + escapeHtml(subName) + '</button></li>';

@@ -207,6 +207,26 @@ def test_comment_contract() -> None:
         check("@someuser" in comment, f"{status}: greets the submitter")
 
 
+def test_instance_without_bks() -> None:
+    """Synthetic instances whose only reference is a PATAT mean on a different
+    realization have bks = null: any feasible, complete solution is accepted as
+    the first verified one, and the comment never prints 'None'."""
+    instances = json.loads((REPO_ROOT / "data" / "instances.json").read_text(encoding="utf-8"))
+    entry = next((e for e in instances if e.get("bks") is None), None)
+    check(entry is not None, "some instance has no BKS")
+    if entry is None:
+        return
+    n = entry["legs"]  # one leg per shift: always feasible, every leg covered once
+    matrix = "".join(",".join("1" if j == i else "0" for j in range(n)) + "\n" for i in range(n))
+    result = _dry_run(entry["name"], matrix)
+    check(result.get("status") == "accepted",
+          f"{entry['name']}: first solution accepted ({result.get('message')})")
+    check(result.get("previous_bks") is None, "previous BKS reported as null")
+    comment = pis.compose_comment("someuser", result)
+    check("None" not in comment and "first verified solution" in comment,
+          "comment explains there was no previous BKS")
+
+
 def test_dry_run_end_to_end() -> None:
     """Full process_issue_submission.py run (APPLY=0) with real archived
     solutions pasted as matrices. Both are at best equal to the stored BKS,
@@ -250,6 +270,7 @@ def main() -> int:
     test_instance_resolution()
     test_pasted_matrix()
     test_comment_contract()
+    test_instance_without_bks()
     test_dry_run_end_to_end()
     print(f"\n{PASSED} passed, {FAILED} failed")
     return 1 if FAILED else 0

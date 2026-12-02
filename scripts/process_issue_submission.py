@@ -163,11 +163,13 @@ def compose_comment(author: str, result: dict) -> str:
     if status == "accepted":
         gap = result.get("gap_pct")
         gap_txt = f", gap to lower bound {gap}%" if gap is not None else ""
+        previous = result.get("previous_bks")
+        previous_txt = (f"previous BKS: {previous}" if previous is not None
+                        else "the first verified solution for this instance")
         lines += [
             f"✅ **Accepted — new best known solution for `{instance}`.**",
             "",
-            f"Objective **{result['objective']}** (previous BKS: "
-            f"{result.get('previous_bks')}{gap_txt}).",
+            f"Objective **{result['objective']}** ({previous_txt}{gap_txt}).",
             "",
             f"It is published on the [collection]"
             f"(https://tommanmaz.github.io/bdsp_collection.html) and recorded as "

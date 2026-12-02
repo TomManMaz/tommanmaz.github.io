@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Bus Driver Scheduling Problem (BDSP) — research, benchmark instances, and best known solutions. 284 instances across 12 source types." />
+  <meta name="description" content="Bus Driver Scheduling Problem (BDSP) — research, benchmark instances, and best known solutions. 285 instances across 12 source types." />
   <meta name="keywords" content="BDSP, bus driver scheduling, combinatorial optimization, benchmark instances, column generation, LNS" />
   <meta name="author" content="Tommaso Mannelli Mazzoli" />
 
@@ -46,20 +46,20 @@
     <h1>Bus Driver Scheduling Problem</h1>
     <p>
       A benchmark suite for the <strong>Bus Driver Scheduling Problem (BDSP)</strong>, a combinatorial
-      optimization problem from public-transport planning. The collection bundles 284 generated
+      optimization problem from public-transport planning. The collection bundles 285 generated
       instances modelling Austrian collective-agreement and EU driving-time regulations, together
       with best known solutions, a Python validator, and reproducible algorithm results.
     </p>
 
     <p class="bdsp-summary">
-      284 instances across 12 source types &middot; 9 proven optimal &middot; 10 LNS variants &middot;
-      sizes from 8 tours (73 legs) to 981 tours (3129 legs).
+      285 instances across 12 source types &middot; 9 proven optimal &middot; 10 LNS variants &middot;
+      sizes from 8 tours (73 legs) up to 981 tours (gridSpread_250_5) and 3129 legs (shortLeg_250_3).
     </p>
 
     <ul class="bdsp-links">
       <li>
         <a href="bdsp_collection.html">Browse the collection</a> &mdash;
-        <span class="desc">filter, sort, and search all 284 instances; inspect best known solutions and per-algorithm results.</span>
+        <span class="desc">filter, sort, and search all 285 instances; inspect best known solutions and per-algorithm results.</span>
       </li>
       <li>
         <a href="bdsp_problem.html">Problem reference</a> &mdash;
@@ -75,7 +75,7 @@
       </li>
       <li>
         <a href="https://github.com/TomManMaz/tommanmaz.github.io/releases/download/collection-v1/collection.tar.gz">Download the archive</a> &mdash;
-        <span class="desc">full tarball of all 284 instance JSONs (also available individually from the collection page).</span>
+        <span class="desc">full tarball of all 285 instance JSONs (also available individually from the collection page; synthetic files carry an <code>extreme_</code> prefix in the archive).</span>
       </li>
       <li>
         <a href="bdsp_collection.html#data-access">Programmatic data access</a> &mdash;
@@ -87,7 +87,7 @@
       </li>
       <li>
         <a href="publications.html">Publications</a> &mdash;
-        <span class="desc">JAIR 2025, ICAPS 2024, GECCO 2022, and PATAT 2024 &mdash; the papers behind the methods and data.</span>
+        <span class="desc">JAIR 2026, ICAPS 2024, GECCO 2022, and PATAT 2024 &mdash; the papers behind the methods and data.</span>
       </li>
     </ul>
 
@@ -96,13 +96,26 @@
       If you use these instances or solutions in your research, please cite the JAIR article that
       describes the integrated column-generation / LNS pipeline behind the best known solutions:
     </p>
-    <pre class="citation-box">@article{kletzander2025jair,
+    <pre class="citation-box">@article{kletzander2026jair,
   author  = {Kletzander, Lucas and Mannelli Mazzoli, Tommaso and Musliu, Nysret and Van Hentenryck, Pascal},
   title   = {Integrating Column Generation and Large Neighborhood Search
              for Bus Driver Scheduling with Complex Break Constraints},
   journal = {Journal of Artificial Intelligence Research},
-  year    = {2025},
+  volume  = {85},
+  year    = {2026},
   doi     = {10.1613/jair.1.19027}
+}</pre>
+    <p>
+      The synthetic instances (all sources except <code>realistic</code>) come from the PATAT 2024
+      paper; if you use them, please also cite:
+    </p>
+    <pre class="citation-box">@inproceedings{mannellimazzoli2024patat,
+  author    = {Mannelli Mazzoli, Tommaso and Kletzander, Lucas and Smith-Miles, Kate and Musliu, Nysret},
+  title     = {Instance Space Analysis for the Bus Driver Scheduling Problem},
+  booktitle = {Proceedings of the International Conference on the Practice and
+               Theory of Automated Timetabling (PATAT 2024)},
+  year      = {2024},
+  url       = {https://patatconference.org/patat2024/proceedings/papers/20.pdf}
 }</pre>
 
     <h2>Contact</h2>

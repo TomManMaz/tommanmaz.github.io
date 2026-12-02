@@ -5,6 +5,8 @@ Found a solution that beats a current **best known solution (BKS)** in the
 Submitting it takes about a minute. A GitHub Action re-validates your solution
 and, if it is **feasible** and **strictly better** than the listed BKS, it is
 published automatically as the new BKS, credited to your GitHub account.
+Synthetic instances without a listed BKS (no verified solution yet) accept
+the first feasible solution.
 
 ## How to submit
 
@@ -45,8 +47,10 @@ pre-filled submission link and the correctly named download.
 
 A header-less CSV **binary assignment matrix**:
 
-- one **row per employee** (driver), one **column per leg**, in the instance's
-  leg order (legs are ordered by start time, matching the instance JSON);
+- one **row per employee** (driver), one **column per leg**: columns follow
+  the legs sorted by start time, ties broken by position in the file. That is
+  exactly the order of the instance JSONs on the site, but **not** the
+  tour-grouped order of the DBAI repository CSV files;
 - cell `i,j` is `1` if leg `j` is assigned to employee `i`, else `0`;
 - every leg must be covered by **exactly one** employee; all-zero rows are
   ignored;

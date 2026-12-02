@@ -13,7 +13,7 @@ default theme metadata).
 - `publications.html` — papers, preprints, theses
 - `bdsp.html` — BDSP landing page (links to the sub-pages below)
 - `bdsp_problem.html` — formal problem reference (objective, constraints, formats)
-- `bdsp_collection.html` — sortable/filterable table of all 284 instances + data-access docs
+- `bdsp_collection.html` — sortable/filterable table of all 285 instances + data-access docs
 - `bdsp_instance.html` — dynamic per-instance detail page (reached via `?instance=<name>`)
 - `bdsp_validate.html` — client-side BDSP solution validator (upload CSV, per-employee breakdown, schedule timeline, submission panel)
 - `amm.html` — AMM problem catalog with MathJax

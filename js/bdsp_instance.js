@@ -84,6 +84,11 @@
     html += summaryCard('Gap (%)', inst.gap_pct != null ? formatNum(inst.gap_pct, 2) : '\u2014', inst.gap_pct === 0);
     html += summaryCard('Best Algorithm', escapeHtml(inst.best_algorithm || '\u2014') + (inst.bks_source === 'community' ? ' (community)' : ''));
     html += '</div>';
+    if (inst.bks == null) {
+      html += '<p class="community-note">No verified solution is known yet for this instance. ' +
+        'The first feasible solution <a href="bdsp_validate.html?instance=' +
+        encodeURIComponent(inst.name) + '">validated and submitted</a> becomes its BKS.</p>';
+    }
     if (inst.bks_source === 'community') {
       html += '<p class="community-note">Best known solution submitted by <strong>' +
         escapeHtml(inst.submitted_by || inst.best_algorithm || 'a contributor') + '</strong>' +
@@ -114,7 +119,7 @@
     html += '<div class="download-section-label">Files</div>';
     html += '<div class="download-links">';
     html += '<a class="download-btn" href="downloads/instances/' + encodeURIComponent(inst.name) + '.json" download>Instance JSON</a>';
-    if (inst.source === 'realistic') {
+    if (inst.solution_breakdown) {
       html += '<a class="download-btn" href="sols/' + encodeURIComponent(inst.name) + '.csv" download>Best Solution (CSV)</a>';
     }
     html += '<a class="download-btn" href="https://github.com/TomManMaz/tommanmaz.github.io/releases/download/collection-v1/collection.tar.gz">Full Archive</a>';
@@ -165,7 +170,7 @@
     if (algoKeys.length > 0) {
       html += '<div class="table-scroll">';
       html += '<table class="algo-table">';
-      html += '<caption>LNS Variants (JAIR 2025)</caption>';
+      html += '<caption>LNS Variants (JAIR 2026)</caption>';
       html += '<thead><tr>';
       html += '<th>Algorithm</th><th>Best</th><th>Mean</th><th>Std</th><th>Median</th><th>Worst</th><th>Runs</th><th>Best Time (s)</th><th>Gap to BKS (%)</th>';
       html += '</tr></thead><tbody>';
@@ -192,7 +197,21 @@
     // Old algorithms (BKS tables + PATAT)
     var oldAlgos = inst.old_algorithms || {};
     var oldKeys = Object.keys(oldAlgos);
-    if (oldKeys.length > 0) {
+    if (oldKeys.length > 0 && inst.old_algorithms_comparable === false) {
+      // Synthetic: PATAT 2024 means, computed on a different realization.
+      html += '<div class="table-scroll">';
+      html += '<table class="algo-table">';
+      html += '<caption>PATAT 2024 Results (not comparable, see note)</caption>';
+      html += '<thead><tr><th>Algorithm</th><th>Mean of runs</th></tr></thead><tbody>';
+      oldKeys.forEach(function (key) {
+        html += '<tr><td>' + escapeHtml(key) + '</td><td>' + formatNum(oldAlgos[key]) + '</td></tr>';
+      });
+      html += '</tbody></table></div>';
+      html += '<p class="algo-note">These are the mean costs over several runs reported in the ' +
+        'PATAT 2024 paper. They were computed on a different random realization of this ' +
+        'instance (same generator settings and name, different legs), so they are neither ' +
+        'a solution nor a reference value for the instance published here.</p>';
+    } else if (oldKeys.length > 0) {
       var oldLabel = inst.source === 'realistic' ? 'Previous Algorithms' : 'PATAT 2024 Results';
       html += '<div class="table-scroll">';
       html += '<table class="algo-table">';

@@ -71,12 +71,14 @@
       "CMSA": 63861.0,
       "LNS": 63577.8
     },
-    "lower_bound": null,
+    "lower_bound": 54836,
     "algorithms": {},
-    "bks": 63577.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_50_2",
@@ -150,12 +152,14 @@
       "CMSA": 64856.2,
       "LNS": 64490.8
     },
-    "lower_bound": null,
+    "lower_bound": 56318,
     "algorithms": {},
-    "bks": 64490.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_50_3",
@@ -229,12 +233,14 @@
       "CMSA": 50487.0,
       "LNS": 50187.8
     },
-    "lower_bound": null,
+    "lower_bound": 43462,
     "algorithms": {},
-    "bks": 50187.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_50_4",
@@ -308,12 +314,14 @@
       "CMSA": 64775.4,
       "LNS": 64781.0
     },
-    "lower_bound": null,
+    "lower_bound": 57319,
     "algorithms": {},
-    "bks": 64775.4,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_50_5",
@@ -387,12 +395,14 @@
       "CMSA": 49457.0,
       "LNS": 49438.0
     },
-    "lower_bound": null,
+    "lower_bound": 44532,
     "algorithms": {},
-    "bks": 49438.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_100_1",
@@ -466,12 +476,14 @@
       "CMSA": 114498.4,
       "LNS": 113714.4
     },
-    "lower_bound": null,
+    "lower_bound": 98102,
     "algorithms": {},
-    "bks": 113714.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_100_2",
@@ -545,12 +557,14 @@
       "CMSA": 115034.8,
       "LNS": 113973.8
     },
-    "lower_bound": null,
+    "lower_bound": 97154,
     "algorithms": {},
-    "bks": 113973.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_100_3",
@@ -624,12 +638,14 @@
       "CMSA": 98281.2,
       "LNS": 96740.6
     },
-    "lower_bound": null,
+    "lower_bound": 85466,
     "algorithms": {},
-    "bks": 96740.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_100_4",
@@ -703,12 +719,14 @@
       "CMSA": 137335.6,
       "LNS": 134448.6
     },
-    "lower_bound": null,
+    "lower_bound": 117097,
     "algorithms": {},
-    "bks": 134448.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_100_5",
@@ -782,12 +800,14 @@
       "CMSA": 126169.6,
       "LNS": 125719.4
     },
-    "lower_bound": null,
+    "lower_bound": 107556,
     "algorithms": {},
-    "bks": 125719.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_150_1",
@@ -861,11 +881,11 @@
       "CMSA": 215400.8,
       "LNS": 203360.8
     },
-    "lower_bound": null,
+    "lower_bound": 171531,
     "algorithms": {},
     "bks": 196860,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 12.87,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -2676,7 +2696,9 @@
           "num_legs": 7
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_150_2",
@@ -2750,11 +2772,11 @@
       "CMSA": 198924.2,
       "LNS": 180227.0
     },
-    "lower_bound": null,
+    "lower_bound": 152976,
     "algorithms": {},
     "bks": 173667,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 11.91,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -4337,7 +4359,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_150_3",
@@ -4411,11 +4435,11 @@
       "CMSA": 159512.8,
       "LNS": 154103.8
     },
-    "lower_bound": null,
+    "lower_bound": 133182,
     "algorithms": {},
     "bks": 152113,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 12.45,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -5806,7 +5830,9 @@
           "num_legs": 10
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_150_4",
@@ -5880,11 +5906,11 @@
       "CMSA": 216739.6,
       "LNS": 202402.6
     },
-    "lower_bound": null,
+    "lower_bound": 173444,
     "algorithms": {},
     "bks": 194618,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 10.88,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -7635,7 +7661,9 @@
           "num_legs": 10
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_150_5",
@@ -7709,11 +7737,11 @@
       "CMSA": 223363.0,
       "LNS": 207158.8
     },
-    "lower_bound": null,
+    "lower_bound": 174903,
     "algorithms": {},
     "bks": 199317,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 12.25,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -9536,7 +9564,9 @@
           "num_legs": 7
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_250_1",
@@ -9610,11 +9640,11 @@
       "CMSA": 343546.8,
       "LNS": 322585.8
     },
-    "lower_bound": null,
+    "lower_bound": 266188,
     "algorithms": {},
     "bks": 308367,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 13.68,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -12397,7 +12427,9 @@
           "num_legs": 10
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_250_2",
@@ -12471,11 +12503,11 @@
       "CMSA": 300128.4,
       "LNS": 269622.0
     },
-    "lower_bound": null,
+    "lower_bound": 220732,
     "algorithms": {},
     "bks": 255081,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 13.47,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -14802,7 +14834,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_250_3",
@@ -14876,11 +14910,11 @@
       "CMSA": 305849.0,
       "LNS": 280936.8
     },
-    "lower_bound": null,
+    "lower_bound": 237232,
     "algorithms": {},
     "bks": 271173,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 12.52,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -17339,7 +17373,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_250_4",
@@ -17413,11 +17449,11 @@
       "CMSA": 400077.0,
       "LNS": 361004.4
     },
-    "lower_bound": null,
+    "lower_bound": 297906,
     "algorithms": {},
     "bks": 335513,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 11.21,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -20332,7 +20368,9 @@
           "num_legs": 10
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "breakMax_250_5",
@@ -20406,11 +20444,11 @@
       "CMSA": 357205.0,
       "LNS": 331818.4
     },
-    "lower_bound": null,
+    "lower_bound": 267663,
     "algorithms": {},
     "bks": 308168,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 13.14,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -23205,7 +23243,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_50_1",
@@ -23279,12 +23319,14 @@
       "CMSA": 64614.4,
       "LNS": 64169.0
     },
-    "lower_bound": null,
+    "lower_bound": 60565,
     "algorithms": {},
-    "bks": 64169.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_50_2",
@@ -23358,12 +23400,14 @@
       "CMSA": 59217.6,
       "LNS": 59039.6
     },
-    "lower_bound": null,
+    "lower_bound": 55457,
     "algorithms": {},
-    "bks": 59039.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_50_3",
@@ -23437,12 +23481,14 @@
       "CMSA": 46291.6,
       "LNS": 45873.0
     },
-    "lower_bound": null,
+    "lower_bound": 41935,
     "algorithms": {},
-    "bks": 45873.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_50_4",
@@ -23516,12 +23562,14 @@
       "CMSA": 57323.4,
       "LNS": 56331.2
     },
-    "lower_bound": null,
+    "lower_bound": 51860,
     "algorithms": {},
-    "bks": 56331.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_50_5",
@@ -23595,12 +23643,36 @@
       "CMSA": 56957.8,
       "LNS": 56645.4
     },
-    "lower_bound": null,
+    "lower_bound": 51781,
     "algorithms": {},
-    "bks": 56645.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
+  },
+  {
+    "name": "distanceAvailability_100_1",
+    "size": 100,
+    "source": "distanceAvailability",
+    "features": {
+      "n_tours": 295,
+      "n_legs": 614,
+      "n_position_used": 50
+    },
+    "stations": 51,
+    "tours": 295,
+    "legs": 614,
+    "old_algorithms": {},
+    "lower_bound": 91844,
+    "algorithms": {},
+    "bks": null,
+    "best_algorithm": null,
+    "gap_pct": null,
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_100_2",
@@ -23674,12 +23746,14 @@
       "CMSA": 128632.0,
       "LNS": 127538.0
     },
-    "lower_bound": null,
+    "lower_bound": 116310,
     "algorithms": {},
-    "bks": 127538.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_100_3",
@@ -23753,12 +23827,14 @@
       "CMSA": 99278.6,
       "LNS": 98911.6
     },
-    "lower_bound": null,
+    "lower_bound": 87421,
     "algorithms": {},
-    "bks": 98911.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_100_4",
@@ -23832,12 +23908,14 @@
       "CMSA": 109196.4,
       "LNS": 105164.8
     },
-    "lower_bound": null,
+    "lower_bound": 96697,
     "algorithms": {},
-    "bks": 105164.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_100_5",
@@ -23911,12 +23989,14 @@
       "CMSA": 111041.8,
       "LNS": 109627.6
     },
-    "lower_bound": null,
+    "lower_bound": 101147,
     "algorithms": {},
-    "bks": 109627.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_150_1",
@@ -23990,12 +24070,14 @@
       "CMSA": 176668.8,
       "LNS": 170033.0
     },
-    "lower_bound": null,
+    "lower_bound": 152512,
     "algorithms": {},
-    "bks": 170033.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_150_2",
@@ -24069,12 +24151,14 @@
       "CMSA": 184149.6,
       "LNS": 176328.6
     },
-    "lower_bound": null,
+    "lower_bound": 165169,
     "algorithms": {},
-    "bks": 176328.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_150_3",
@@ -24148,12 +24232,14 @@
       "CMSA": 163951.4,
       "LNS": 161367.0
     },
-    "lower_bound": null,
+    "lower_bound": 141845,
     "algorithms": {},
-    "bks": 161367.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_150_4",
@@ -24227,12 +24313,14 @@
       "CMSA": 186550.2,
       "LNS": 181364.0
     },
-    "lower_bound": null,
+    "lower_bound": 159141,
     "algorithms": {},
-    "bks": 181364.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_150_5",
@@ -24306,12 +24394,14 @@
       "CMSA": 161517.8,
       "LNS": 160680.4
     },
-    "lower_bound": null,
+    "lower_bound": 142618,
     "algorithms": {},
-    "bks": 160680.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_250_1",
@@ -24385,11 +24475,11 @@
       "CMSA": 295463.0,
       "LNS": 278548.4
     },
-    "lower_bound": null,
+    "lower_bound": 245299,
     "algorithms": {},
     "bks": 269064,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 8.83,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -26776,7 +26866,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_250_2",
@@ -26850,11 +26942,11 @@
       "CMSA": 328609.4,
       "LNS": 315744.8
     },
-    "lower_bound": null,
+    "lower_bound": 278304,
     "algorithms": {},
     "bks": 301068,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 7.56,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -29589,7 +29681,9 @@
           "num_legs": 6
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_250_3",
@@ -29663,11 +29757,11 @@
       "CMSA": 271477.6,
       "LNS": 263713.2
     },
-    "lower_bound": null,
+    "lower_bound": 228269,
     "algorithms": {},
     "bks": 255511,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 10.66,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -31946,7 +32040,9 @@
           "num_legs": 7
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_250_4",
@@ -32020,11 +32116,11 @@
       "CMSA": 283489.6,
       "LNS": 266362.4
     },
-    "lower_bound": null,
+    "lower_bound": 235522,
     "algorithms": {},
     "bks": 252750,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 6.82,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -34291,7 +34387,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceAvailability_250_5",
@@ -34365,11 +34463,11 @@
       "CMSA": 326854.2,
       "LNS": 306158.6
     },
-    "lower_bound": null,
+    "lower_bound": 270109,
     "algorithms": {},
     "bks": 294202,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 8.19,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -36960,7 +37058,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_50_1",
@@ -37034,12 +37134,14 @@
       "CMSA": 51091.6,
       "LNS": 50446.2
     },
-    "lower_bound": null,
+    "lower_bound": 45769,
     "algorithms": {},
-    "bks": 50446.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_50_2",
@@ -37113,12 +37215,14 @@
       "CMSA": 49683.8,
       "LNS": 49515.4
     },
-    "lower_bound": null,
+    "lower_bound": 45754,
     "algorithms": {},
-    "bks": 49515.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_50_3",
@@ -37192,12 +37296,14 @@
       "CMSA": 59904.4,
       "LNS": 59344.2
     },
-    "lower_bound": null,
+    "lower_bound": 52883,
     "algorithms": {},
-    "bks": 59344.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_50_4",
@@ -37271,12 +37377,14 @@
       "CMSA": 64805.0,
       "LNS": 63925.4
     },
-    "lower_bound": null,
+    "lower_bound": 58743,
     "algorithms": {},
-    "bks": 63925.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_50_5",
@@ -37350,12 +37458,14 @@
       "CMSA": 41702.4,
       "LNS": 40782.2
     },
-    "lower_bound": null,
+    "lower_bound": 37023,
     "algorithms": {},
-    "bks": 40782.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_100_1",
@@ -37429,12 +37539,14 @@
       "CMSA": 100819.2,
       "LNS": 98160.8
     },
-    "lower_bound": null,
+    "lower_bound": 88757,
     "algorithms": {},
-    "bks": 98160.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_100_2",
@@ -37508,12 +37620,14 @@
       "CMSA": 105654.2,
       "LNS": 104465.2
     },
-    "lower_bound": null,
+    "lower_bound": 94952,
     "algorithms": {},
-    "bks": 104465.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_100_3",
@@ -37587,12 +37701,14 @@
       "CMSA": 104634.4,
       "LNS": 103429.4
     },
-    "lower_bound": null,
+    "lower_bound": 93108,
     "algorithms": {},
-    "bks": 103429.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_100_4",
@@ -37666,12 +37782,14 @@
       "CMSA": 112658.4,
       "LNS": 109627.4
     },
-    "lower_bound": null,
+    "lower_bound": 99723,
     "algorithms": {},
-    "bks": 109627.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_100_5",
@@ -37745,12 +37863,14 @@
       "CMSA": 87727.0,
       "LNS": 85862.4
     },
-    "lower_bound": null,
+    "lower_bound": 77581,
     "algorithms": {},
-    "bks": 85862.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_150_1",
@@ -37824,12 +37944,14 @@
       "CMSA": 172060.6,
       "LNS": 164489.8
     },
-    "lower_bound": null,
+    "lower_bound": 148303,
     "algorithms": {},
-    "bks": 164489.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_150_2",
@@ -37903,12 +38025,14 @@
       "CMSA": 165248.4,
       "LNS": 163373.0
     },
-    "lower_bound": null,
+    "lower_bound": 147229,
     "algorithms": {},
-    "bks": 163373.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_150_3",
@@ -37982,12 +38106,14 @@
       "CMSA": 164174.2,
       "LNS": 160057.0
     },
-    "lower_bound": null,
+    "lower_bound": 145544,
     "algorithms": {},
-    "bks": 160057.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_150_4",
@@ -38061,12 +38187,14 @@
       "CMSA": 170547.0,
       "LNS": 165909.2
     },
-    "lower_bound": null,
+    "lower_bound": 151335,
     "algorithms": {},
-    "bks": 165909.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_150_5",
@@ -38140,12 +38268,14 @@
       "CMSA": 134178.8,
       "LNS": 130225.0
     },
-    "lower_bound": null,
+    "lower_bound": 118126,
     "algorithms": {},
-    "bks": 130225.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_250_1",
@@ -38219,11 +38349,11 @@
       "CMSA": 287868.4,
       "LNS": 274620.8
     },
-    "lower_bound": null,
+    "lower_bound": 240450,
     "algorithms": {},
     "bks": 266124,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.65,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -40610,7 +40740,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_250_2",
@@ -40684,11 +40816,11 @@
       "CMSA": 318415.6,
       "LNS": 300647.8
     },
-    "lower_bound": null,
+    "lower_bound": 268023,
     "algorithms": {},
     "bks": 295648,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.34,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -43303,7 +43435,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_250_3",
@@ -43377,11 +43511,11 @@
       "CMSA": 267670.0,
       "LNS": 257254.4
     },
-    "lower_bound": null,
+    "lower_bound": 230069,
     "algorithms": {},
     "bks": 253177,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.13,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -45696,7 +45830,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_250_4",
@@ -45770,11 +45906,11 @@
       "CMSA": 345427.4,
       "LNS": 317470.6
     },
-    "lower_bound": null,
+    "lower_bound": 288034,
     "algorithms": {},
     "bks": 311577,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 7.56,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -48557,7 +48693,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "distanceVariation_250_5",
@@ -48631,11 +48769,11 @@
       "CMSA": 241029.4,
       "LNS": 231794.8
     },
-    "lower_bound": null,
+    "lower_bound": 202413,
     "algorithms": {},
     "bks": 228607,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 11.46,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -50782,7 +50920,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_50_1",
@@ -50856,12 +50996,14 @@
       "CMSA": 54303.6,
       "LNS": 53989.6
     },
-    "lower_bound": null,
+    "lower_bound": 50209,
     "algorithms": {},
-    "bks": 53989.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_50_2",
@@ -50935,12 +51077,14 @@
       "CMSA": 40061.8,
       "LNS": 39751.8
     },
-    "lower_bound": null,
+    "lower_bound": 36460,
     "algorithms": {},
-    "bks": 39751.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_50_3",
@@ -51014,12 +51158,14 @@
       "CMSA": 65078.0,
       "LNS": 64496.8
     },
-    "lower_bound": null,
+    "lower_bound": 59364,
     "algorithms": {},
-    "bks": 64496.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_50_4",
@@ -51093,12 +51239,14 @@
       "CMSA": 43594.2,
       "LNS": 42993.6
     },
-    "lower_bound": null,
+    "lower_bound": 38852,
     "algorithms": {},
-    "bks": 42993.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_50_5",
@@ -51172,12 +51320,14 @@
       "CMSA": 56477.8,
       "LNS": 56396.8
     },
-    "lower_bound": null,
+    "lower_bound": 54300,
     "algorithms": {},
-    "bks": 56396.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_100_1",
@@ -51251,12 +51401,14 @@
       "CMSA": 121881.8,
       "LNS": 119662.2
     },
-    "lower_bound": null,
+    "lower_bound": 110466,
     "algorithms": {},
-    "bks": 119662.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_100_2",
@@ -51330,12 +51482,14 @@
       "CMSA": 110418.8,
       "LNS": 107805.0
     },
-    "lower_bound": null,
+    "lower_bound": 98877,
     "algorithms": {},
-    "bks": 107805.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_100_3",
@@ -51409,12 +51563,14 @@
       "CMSA": 128582.2,
       "LNS": 126132.0
     },
-    "lower_bound": null,
+    "lower_bound": 112784,
     "algorithms": {},
-    "bks": 126132.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_100_4",
@@ -51488,12 +51644,14 @@
       "CMSA": 99284.4,
       "LNS": 97779.8
     },
-    "lower_bound": null,
+    "lower_bound": 91199,
     "algorithms": {},
-    "bks": 97779.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_100_5",
@@ -51567,12 +51725,14 @@
       "CMSA": 115314.2,
       "LNS": 113203.6
     },
-    "lower_bound": null,
+    "lower_bound": 103876,
     "algorithms": {},
-    "bks": 113203.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_150_1",
@@ -51646,12 +51806,14 @@
       "CMSA": 165213.0,
       "LNS": 160864.2
     },
-    "lower_bound": null,
+    "lower_bound": 148562,
     "algorithms": {},
-    "bks": 160864.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_150_2",
@@ -51725,12 +51887,14 @@
       "CMSA": 152438.2,
       "LNS": 149558.6
     },
-    "lower_bound": null,
+    "lower_bound": 134484,
     "algorithms": {},
-    "bks": 149558.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_150_3",
@@ -51804,12 +51968,14 @@
       "CMSA": 194381.8,
       "LNS": 187226.6
     },
-    "lower_bound": null,
+    "lower_bound": 168026,
     "algorithms": {},
-    "bks": 187226.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_150_4",
@@ -51883,12 +52049,14 @@
       "CMSA": 136433.4,
       "LNS": 134621.0
     },
-    "lower_bound": null,
+    "lower_bound": 120719,
     "algorithms": {},
-    "bks": 134621.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_150_5",
@@ -51962,12 +52130,14 @@
       "CMSA": 174018.6,
       "LNS": 167008.2
     },
-    "lower_bound": null,
+    "lower_bound": 155659,
     "algorithms": {},
-    "bks": 167008.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_250_1",
@@ -52041,11 +52211,11 @@
       "CMSA": 310803.0,
       "LNS": 294901.6
     },
-    "lower_bound": null,
+    "lower_bound": 265073,
     "algorithms": {},
     "bks": 289406,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 8.41,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -54612,7 +54782,9 @@
           "num_legs": 4
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_250_2",
@@ -54686,11 +54858,11 @@
       "CMSA": 300304.6,
       "LNS": 283317.8
     },
-    "lower_bound": null,
+    "lower_bound": 249201,
     "algorithms": {},
     "bks": 275576,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.57,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -57161,7 +57333,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_250_3",
@@ -57235,11 +57409,11 @@
       "CMSA": 313247.8,
       "LNS": 297337.2
     },
-    "lower_bound": null,
+    "lower_bound": 266228,
     "algorithms": {},
     "bks": 290094,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 8.23,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -59854,7 +60028,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_250_4",
@@ -59928,11 +60104,11 @@
       "CMSA": 254881.8,
       "LNS": 244188.0
     },
-    "lower_bound": null,
+    "lower_bound": 220994,
     "algorithms": {},
     "bks": 240261,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 8.02,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -62055,7 +62231,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "gridSpread_250_5",
@@ -62129,11 +62307,11 @@
       "CMSA": 322956.4,
       "LNS": 304647.6
     },
-    "lower_bound": null,
+    "lower_bound": 275721,
     "algorithms": {},
     "bks": 294538,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 6.39,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -64748,7 +64926,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_50_1",
@@ -64822,12 +65002,14 @@
       "CMSA": 63377.4,
       "LNS": 62856.2
     },
-    "lower_bound": null,
+    "lower_bound": 53616,
     "algorithms": {},
-    "bks": 62856.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_50_2",
@@ -64901,12 +65083,14 @@
       "CMSA": 56405.6,
       "LNS": 56333.6
     },
-    "lower_bound": null,
+    "lower_bound": 48537,
     "algorithms": {},
-    "bks": 56333.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_50_3",
@@ -64980,12 +65164,14 @@
       "CMSA": 42774.8,
       "LNS": 42037.8
     },
-    "lower_bound": null,
+    "lower_bound": 35926,
     "algorithms": {},
-    "bks": 42037.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_50_4",
@@ -65059,12 +65245,14 @@
       "CMSA": 54068.0,
       "LNS": 53502.4
     },
-    "lower_bound": null,
+    "lower_bound": 47150,
     "algorithms": {},
-    "bks": 53502.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_50_5",
@@ -65138,12 +65326,14 @@
       "CMSA": 49986.8,
       "LNS": 49885.8
     },
-    "lower_bound": null,
+    "lower_bound": 44694,
     "algorithms": {},
-    "bks": 49885.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_100_1",
@@ -65217,12 +65407,14 @@
       "CMSA": 127854.8,
       "LNS": 127530.2
     },
-    "lower_bound": null,
+    "lower_bound": 111131,
     "algorithms": {},
-    "bks": 127530.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_100_2",
@@ -65296,12 +65488,14 @@
       "CMSA": 120237.4,
       "LNS": 119550.8
     },
-    "lower_bound": null,
+    "lower_bound": 103777,
     "algorithms": {},
-    "bks": 119550.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_100_3",
@@ -65375,12 +65569,14 @@
       "CMSA": 87461.8,
       "LNS": 87425.2
     },
-    "lower_bound": null,
+    "lower_bound": 75510,
     "algorithms": {},
-    "bks": 87425.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_100_4",
@@ -65454,12 +65650,14 @@
       "CMSA": 109987.4,
       "LNS": 110646.0
     },
-    "lower_bound": null,
+    "lower_bound": 96319,
     "algorithms": {},
-    "bks": 109987.4,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_100_5",
@@ -65533,12 +65731,14 @@
       "CMSA": 137349.6,
       "LNS": 137121.2
     },
-    "lower_bound": null,
+    "lower_bound": 117474,
     "algorithms": {},
-    "bks": 137121.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_150_1",
@@ -65612,12 +65812,14 @@
       "CMSA": 196518.4,
       "LNS": 195603.8
     },
-    "lower_bound": null,
+    "lower_bound": 167786,
     "algorithms": {},
-    "bks": 195603.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_150_2",
@@ -65691,12 +65893,14 @@
       "CMSA": 196647.0,
       "LNS": 197004.6
     },
-    "lower_bound": null,
+    "lower_bound": 170163,
     "algorithms": {},
-    "bks": 196647.0,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_150_3",
@@ -65770,12 +65974,14 @@
       "CMSA": 121042.0,
       "LNS": 120413.4
     },
-    "lower_bound": null,
+    "lower_bound": 103196,
     "algorithms": {},
-    "bks": 120413.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_150_4",
@@ -65849,12 +66055,14 @@
       "CMSA": 144897.6,
       "LNS": 143962.8
     },
-    "lower_bound": null,
+    "lower_bound": 123555,
     "algorithms": {},
-    "bks": 143962.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_150_5",
@@ -65928,12 +66136,14 @@
       "CMSA": 208206.6,
       "LNS": 208447.4
     },
-    "lower_bound": null,
+    "lower_bound": 179510,
     "algorithms": {},
-    "bks": 208206.6,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_250_1",
@@ -66007,11 +66217,11 @@
       "CMSA": 295705.6,
       "LNS": 294390.4
     },
-    "lower_bound": null,
+    "lower_bound": 252817,
     "algorithms": {},
     "bks": 291739,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 13.34,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -68590,7 +68800,9 @@
           "num_legs": 5
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_250_2",
@@ -68664,11 +68876,11 @@
       "CMSA": 305949.8,
       "LNS": 305696.2
     },
-    "lower_bound": null,
+    "lower_bound": 260751,
     "algorithms": {},
     "bks": 301752,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 13.59,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -71319,7 +71531,9 @@
           "num_legs": 5
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_250_3",
@@ -71393,11 +71607,11 @@
       "CMSA": 223416.2,
       "LNS": 224141.0
     },
-    "lower_bound": null,
+    "lower_bound": 191913,
     "algorithms": {},
     "bks": 221222,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 13.25,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -73328,7 +73542,9 @@
           "num_legs": 3
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_250_4",
@@ -73402,11 +73618,11 @@
       "CMSA": 288101.4,
       "LNS": 288193.4
     },
-    "lower_bound": null,
+    "lower_bound": 245530,
     "algorithms": {},
     "bks": 283224,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 13.31,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -75937,7 +76153,9 @@
           "num_legs": 5
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMax_250_5",
@@ -76011,11 +76229,11 @@
       "CMSA": 347402.6,
       "LNS": 345432.0
     },
-    "lower_bound": null,
+    "lower_bound": 294138,
     "algorithms": {},
     "bks": 341729,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 13.93,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -79086,7 +79304,9 @@
           "num_legs": 3
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_50_1",
@@ -79160,12 +79380,14 @@
       "CMSA": 51642.0,
       "LNS": 51048.6
     },
-    "lower_bound": null,
+    "lower_bound": 45952,
     "algorithms": {},
-    "bks": 51048.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_50_2",
@@ -79239,12 +79461,14 @@
       "CMSA": 44751.8,
       "LNS": 44596.8
     },
-    "lower_bound": null,
+    "lower_bound": 40087,
     "algorithms": {},
-    "bks": 44596.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_50_3",
@@ -79318,12 +79542,14 @@
       "CMSA": 66149.6,
       "LNS": 65998.0
     },
-    "lower_bound": null,
+    "lower_bound": 60773,
     "algorithms": {},
-    "bks": 65998.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_50_4",
@@ -79397,12 +79623,14 @@
       "CMSA": 57049.4,
       "LNS": 56665.4
     },
-    "lower_bound": null,
+    "lower_bound": 52695,
     "algorithms": {},
-    "bks": 56665.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_50_5",
@@ -79476,12 +79704,14 @@
       "CMSA": 46795.4,
       "LNS": 46338.4
     },
-    "lower_bound": null,
+    "lower_bound": 41503,
     "algorithms": {},
-    "bks": 46338.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_100_1",
@@ -79555,12 +79785,14 @@
       "CMSA": 94051.6,
       "LNS": 93428.4
     },
-    "lower_bound": null,
+    "lower_bound": 81318,
     "algorithms": {},
-    "bks": 93428.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_100_2",
@@ -79634,12 +79866,14 @@
       "CMSA": 110557.2,
       "LNS": 109364.8
     },
-    "lower_bound": null,
+    "lower_bound": 99857,
     "algorithms": {},
-    "bks": 109364.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_100_3",
@@ -79713,12 +79947,14 @@
       "CMSA": 126186.4,
       "LNS": 126086.6
     },
-    "lower_bound": null,
+    "lower_bound": 114763,
     "algorithms": {},
-    "bks": 126086.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_100_4",
@@ -79792,12 +80028,14 @@
       "CMSA": 107106.2,
       "LNS": 108308.0
     },
-    "lower_bound": null,
+    "lower_bound": 93247,
     "algorithms": {},
-    "bks": 107106.2,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_100_5",
@@ -79871,12 +80109,14 @@
       "CMSA": 102361.4,
       "LNS": 101342.4
     },
-    "lower_bound": null,
+    "lower_bound": 91120,
     "algorithms": {},
-    "bks": 101342.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_150_1",
@@ -79950,12 +80190,14 @@
       "CMSA": 144206.4,
       "LNS": 144052.6
     },
-    "lower_bound": null,
+    "lower_bound": 125643,
     "algorithms": {},
-    "bks": 144052.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_150_2",
@@ -80029,12 +80271,14 @@
       "CMSA": 153678.6,
       "LNS": 150839.8
     },
-    "lower_bound": null,
+    "lower_bound": 131099,
     "algorithms": {},
-    "bks": 150839.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_150_3",
@@ -80108,12 +80352,14 @@
       "CMSA": 197397.8,
       "LNS": 191965.0
     },
-    "lower_bound": null,
+    "lower_bound": 175109,
     "algorithms": {},
-    "bks": 191965.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_150_4",
@@ -80187,12 +80433,14 @@
       "CMSA": 193444.6,
       "LNS": 191302.6
     },
-    "lower_bound": null,
+    "lower_bound": 166970,
     "algorithms": {},
-    "bks": 191302.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_150_5",
@@ -80266,12 +80514,14 @@
       "CMSA": 168332.0,
       "LNS": 166150.6
     },
-    "lower_bound": null,
+    "lower_bound": 147184,
     "algorithms": {},
-    "bks": 166150.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_250_1",
@@ -80345,11 +80595,11 @@
       "CMSA": 235971.2,
       "LNS": 228005.6
     },
-    "lower_bound": null,
+    "lower_bound": 195921,
     "algorithms": {},
     "bks": 223867,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 12.48,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -82412,7 +82662,9 @@
           "num_legs": 6
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_250_2",
@@ -82486,11 +82738,11 @@
       "CMSA": 260079.6,
       "LNS": 257979.0
     },
-    "lower_bound": null,
+    "lower_bound": 217964,
     "algorithms": {},
     "bks": 241566,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.77,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -84613,7 +84865,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_250_3",
@@ -84687,11 +84941,11 @@
       "CMSA": 338303.2,
       "LNS": 326765.2
     },
-    "lower_bound": null,
+    "lower_bound": 293164,
     "algorithms": {},
     "bks": 309559,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 5.3,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -87438,7 +87692,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_250_4",
@@ -87512,11 +87768,11 @@
       "CMSA": 294641.8,
       "LNS": 292365.4
     },
-    "lower_bound": null,
+    "lower_bound": 255854,
     "algorithms": {},
     "bks": 276218,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 7.37,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -89975,7 +90231,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legMin_250_5",
@@ -90049,11 +90307,11 @@
       "CMSA": 266648.8,
       "LNS": 263092.0
     },
-    "lower_bound": null,
+    "lower_bound": 227921,
     "algorithms": {},
     "bks": 252166,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.61,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -92344,7 +92602,9 @@
           "num_legs": 11
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_50_1",
@@ -92418,12 +92678,14 @@
       "CMSA": 50621.4,
       "LNS": 50290.4
     },
-    "lower_bound": null,
+    "lower_bound": 44592,
     "algorithms": {},
-    "bks": 50290.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_50_2",
@@ -92497,12 +92759,14 @@
       "CMSA": 52495.2,
       "LNS": 51854.4
     },
-    "lower_bound": null,
+    "lower_bound": 45761,
     "algorithms": {},
-    "bks": 51854.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_50_3",
@@ -92576,12 +92840,14 @@
       "CMSA": 50289.4,
       "LNS": 50024.4
     },
-    "lower_bound": null,
+    "lower_bound": 45500,
     "algorithms": {},
-    "bks": 50024.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_50_4",
@@ -92655,12 +92921,14 @@
       "CMSA": 46553.8,
       "LNS": 46053.2
     },
-    "lower_bound": null,
+    "lower_bound": 41869,
     "algorithms": {},
-    "bks": 46053.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_50_5",
@@ -92734,12 +93002,14 @@
       "CMSA": 61603.8,
       "LNS": 60868.0
     },
-    "lower_bound": null,
+    "lower_bound": 53668,
     "algorithms": {},
-    "bks": 60868.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_100_1",
@@ -92813,12 +93083,14 @@
       "CMSA": 100502.0,
       "LNS": 98619.8
     },
-    "lower_bound": null,
+    "lower_bound": 88143,
     "algorithms": {},
-    "bks": 98619.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_100_2",
@@ -92892,12 +93164,14 @@
       "CMSA": 131798.4,
       "LNS": 130112.4
     },
-    "lower_bound": null,
+    "lower_bound": 118256,
     "algorithms": {},
-    "bks": 130112.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_100_3",
@@ -92971,12 +93245,14 @@
       "CMSA": 95800.4,
       "LNS": 94861.4
     },
-    "lower_bound": null,
+    "lower_bound": 84091,
     "algorithms": {},
-    "bks": 94861.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_100_4",
@@ -93050,12 +93326,14 @@
       "CMSA": 89355.8,
       "LNS": 88612.6
     },
-    "lower_bound": null,
+    "lower_bound": 78510,
     "algorithms": {},
-    "bks": 88612.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_100_5",
@@ -93129,12 +93407,14 @@
       "CMSA": 100159.2,
       "LNS": 98950.0
     },
-    "lower_bound": null,
+    "lower_bound": 87497,
     "algorithms": {},
-    "bks": 98950.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_150_1",
@@ -93208,12 +93488,14 @@
       "CMSA": 156755.0,
       "LNS": 152658.4
     },
-    "lower_bound": null,
+    "lower_bound": 135073,
     "algorithms": {},
-    "bks": 152658.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_150_2",
@@ -93287,12 +93569,14 @@
       "CMSA": 185004.6,
       "LNS": 177758.0
     },
-    "lower_bound": null,
+    "lower_bound": 162555,
     "algorithms": {},
-    "bks": 177758.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_150_3",
@@ -93366,12 +93650,14 @@
       "CMSA": 161307.2,
       "LNS": 158382.2
     },
-    "lower_bound": null,
+    "lower_bound": 140027,
     "algorithms": {},
-    "bks": 158382.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_150_4",
@@ -93445,12 +93731,14 @@
       "CMSA": 138406.2,
       "LNS": 133997.6
     },
-    "lower_bound": null,
+    "lower_bound": 121135,
     "algorithms": {},
-    "bks": 133997.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_150_5",
@@ -93524,12 +93812,14 @@
       "CMSA": 146979.8,
       "LNS": 143682.6
     },
-    "lower_bound": null,
+    "lower_bound": 127924,
     "algorithms": {},
-    "bks": 143682.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_250_1",
@@ -93603,11 +93893,11 @@
       "CMSA": 235262.6,
       "LNS": 228433.4
     },
-    "lower_bound": null,
+    "lower_bound": 202609,
     "algorithms": {},
     "bks": 220785,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 8.23,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -95598,7 +95888,9 @@
           "num_legs": 7
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_250_2",
@@ -95672,11 +95964,11 @@
       "CMSA": 352079.2,
       "LNS": 331625.8
     },
-    "lower_bound": null,
+    "lower_bound": 289164,
     "algorithms": {},
     "bks": 317185,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 8.83,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -98483,7 +98775,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_250_3",
@@ -98557,11 +98851,11 @@
       "CMSA": 265683.2,
       "LNS": 253697.4
     },
-    "lower_bound": null,
+    "lower_bound": 218039,
     "algorithms": {},
     "bks": 241139,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.58,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -100756,7 +101050,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_250_4",
@@ -100830,11 +101126,11 @@
       "CMSA": 218102.4,
       "LNS": 212509.6
     },
-    "lower_bound": null,
+    "lower_bound": 188118,
     "algorithms": {},
     "bks": 208877,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.94,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -102741,7 +103037,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legPeriodMax_250_5",
@@ -102815,11 +103113,11 @@
       "CMSA": 273465.4,
       "LNS": 261414.2
     },
-    "lower_bound": null,
+    "lower_bound": 227686,
     "algorithms": {},
     "bks": 255644,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 10.94,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -105086,7 +105384,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_50_1",
@@ -105160,12 +105460,14 @@
       "CMSA": 36431.2,
       "LNS": 36355.8
     },
-    "lower_bound": null,
+    "lower_bound": 32517,
     "algorithms": {},
-    "bks": 36355.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_50_2",
@@ -105239,12 +105541,14 @@
       "CMSA": 57636.2,
       "LNS": 57607.0
     },
-    "lower_bound": null,
+    "lower_bound": 51813,
     "algorithms": {},
-    "bks": 57607.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_50_3",
@@ -105318,12 +105622,14 @@
       "CMSA": 47655.4,
       "LNS": 47469.0
     },
-    "lower_bound": null,
+    "lower_bound": 43333,
     "algorithms": {},
-    "bks": 47469.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_50_4",
@@ -105397,12 +105703,14 @@
       "CMSA": 39735.0,
       "LNS": 39495.0
     },
-    "lower_bound": null,
+    "lower_bound": 36908,
     "algorithms": {},
-    "bks": 39495.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_50_5",
@@ -105476,12 +105784,14 @@
       "CMSA": 52557.6,
       "LNS": 52531.0
     },
-    "lower_bound": null,
+    "lower_bound": 48351,
     "algorithms": {},
-    "bks": 52531.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_100_1",
@@ -105555,12 +105865,14 @@
       "CMSA": 71069.8,
       "LNS": 70289.4
     },
-    "lower_bound": null,
+    "lower_bound": 63078,
     "algorithms": {},
-    "bks": 70289.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_100_2",
@@ -105634,12 +105946,14 @@
       "CMSA": 100835.6,
       "LNS": 99366.4
     },
-    "lower_bound": null,
+    "lower_bound": 89365,
     "algorithms": {},
-    "bks": 99366.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_100_3",
@@ -105713,12 +106027,14 @@
       "CMSA": 94185.0,
       "LNS": 93184.8
     },
-    "lower_bound": null,
+    "lower_bound": 83077,
     "algorithms": {},
-    "bks": 93184.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_100_4",
@@ -105792,12 +106108,14 @@
       "CMSA": 78242.8,
       "LNS": 77264.6
     },
-    "lower_bound": null,
+    "lower_bound": 69372,
     "algorithms": {},
-    "bks": 77264.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_100_5",
@@ -105871,12 +106189,14 @@
       "CMSA": 119767.2,
       "LNS": 118789.2
     },
-    "lower_bound": null,
+    "lower_bound": 105462,
     "algorithms": {},
-    "bks": 118789.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_150_1",
@@ -105950,11 +106270,11 @@
       "CMSA": 106357.2,
       "LNS": 105312.0
     },
-    "lower_bound": null,
+    "lower_bound": 94779,
     "algorithms": {},
     "bks": 104767,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.53,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -106913,7 +107233,9 @@
           "num_legs": 7
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_150_2",
@@ -106987,11 +107309,11 @@
       "CMSA": 169018.0,
       "LNS": 165122.6
     },
-    "lower_bound": null,
+    "lower_bound": 147335,
     "algorithms": {},
     "bks": 159325,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 7.53,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -108394,7 +108716,9 @@
           "num_legs": 10
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_150_3",
@@ -108468,11 +108792,11 @@
       "CMSA": 138216.2,
       "LNS": 134247.2
     },
-    "lower_bound": null,
+    "lower_bound": 121551,
     "algorithms": {},
     "bks": 131968,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 7.89,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -109671,7 +109995,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_150_4",
@@ -109745,11 +110071,11 @@
       "CMSA": 113619.4,
       "LNS": 111741.2
     },
-    "lower_bound": null,
+    "lower_bound": 101834,
     "algorithms": {},
     "bks": 111196,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 8.42,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -110780,7 +111106,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_150_5",
@@ -110854,11 +111182,11 @@
       "CMSA": 177153.8,
       "LNS": 173326.2
     },
-    "lower_bound": null,
+    "lower_bound": 158095,
     "algorithms": {},
     "bks": 169527,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 6.74,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -112381,7 +112709,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_250_1",
@@ -112455,12 +112785,14 @@
       "CMSA": 204862.8,
       "LNS": 196875.2
     },
-    "lower_bound": null,
+    "lower_bound": 176076,
     "algorithms": {},
-    "bks": 196875.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_250_2",
@@ -112534,12 +112866,14 @@
       "CMSA": 316775.2,
       "LNS": 294190.8
     },
-    "lower_bound": null,
+    "lower_bound": 260037,
     "algorithms": {},
-    "bks": 294190.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_250_3",
@@ -112613,12 +112947,14 @@
       "CMSA": 253445.2,
       "LNS": 238141.6
     },
-    "lower_bound": null,
+    "lower_bound": 205973,
     "algorithms": {},
-    "bks": 238141.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_250_4",
@@ -112692,12 +113028,14 @@
       "CMSA": 207072.2,
       "LNS": 200370.4
     },
-    "lower_bound": null,
+    "lower_bound": 176945,
     "algorithms": {},
-    "bks": 200370.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "legRegularity_250_5",
@@ -112771,12 +113109,14 @@
       "CMSA": 292358.4,
       "LNS": 282777.2
     },
-    "lower_bound": null,
+    "lower_bound": 252321,
     "algorithms": {},
-    "bks": 282777.2,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_50_1",
@@ -112850,12 +113190,14 @@
       "CMSA": 36651.0,
       "LNS": 36354.4
     },
-    "lower_bound": null,
+    "lower_bound": 31756,
     "algorithms": {},
-    "bks": 36354.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_50_2",
@@ -112929,12 +113271,14 @@
       "CMSA": 20531.4,
       "LNS": 20530.0
     },
-    "lower_bound": null,
+    "lower_bound": 18778,
     "algorithms": {},
-    "bks": 20530.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_50_3",
@@ -113008,12 +113352,14 @@
       "CMSA": 33165.0,
       "LNS": 33051.0
     },
-    "lower_bound": null,
+    "lower_bound": 31103,
     "algorithms": {},
-    "bks": 33051.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_50_4",
@@ -113087,12 +113433,14 @@
       "CMSA": 34567.8,
       "LNS": 33920.4
     },
-    "lower_bound": null,
+    "lower_bound": 29742,
     "algorithms": {},
-    "bks": 33920.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_50_5",
@@ -113166,12 +113514,14 @@
       "CMSA": 26356.0,
       "LNS": 25608.8
     },
-    "lower_bound": null,
+    "lower_bound": 23330,
     "algorithms": {},
-    "bks": 25608.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_100_1",
@@ -113245,12 +113595,14 @@
       "CMSA": 62022.8,
       "LNS": 61556.0
     },
-    "lower_bound": null,
+    "lower_bound": 55448,
     "algorithms": {},
-    "bks": 61556.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_100_2",
@@ -113324,12 +113676,14 @@
       "CMSA": 41789.4,
       "LNS": 41407.6
     },
-    "lower_bound": null,
+    "lower_bound": 36628,
     "algorithms": {},
-    "bks": 41407.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_100_3",
@@ -113403,12 +113757,14 @@
       "CMSA": 67847.8,
       "LNS": 67269.6
     },
-    "lower_bound": null,
+    "lower_bound": 59924,
     "algorithms": {},
-    "bks": 67269.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_100_4",
@@ -113482,12 +113838,14 @@
       "CMSA": 72167.6,
       "LNS": 71899.0
     },
-    "lower_bound": null,
+    "lower_bound": 63327,
     "algorithms": {},
-    "bks": 71899.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_100_5",
@@ -113561,12 +113919,14 @@
       "CMSA": 48942.0,
       "LNS": 48441.6
     },
-    "lower_bound": null,
+    "lower_bound": 41838,
     "algorithms": {},
-    "bks": 48441.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_150_1",
@@ -113640,11 +114000,11 @@
       "CMSA": 105756.6,
       "LNS": 105185.0
     },
-    "lower_bound": null,
+    "lower_bound": 92678,
     "algorithms": {},
     "bks": 104613,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 11.41,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -114627,7 +114987,9 @@
           "num_legs": 5
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_150_2",
@@ -114701,11 +115063,11 @@
       "CMSA": 72137.0,
       "LNS": 71458.6
     },
-    "lower_bound": null,
+    "lower_bound": 63324,
     "algorithms": {},
     "bks": 71378,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 11.28,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -115388,7 +115750,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_150_3",
@@ -115462,11 +115826,11 @@
       "CMSA": 110379.0,
       "LNS": 109913.2
     },
-    "lower_bound": null,
+    "lower_bound": 97190,
     "algorithms": {},
     "bks": 109367,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 11.13,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -116533,7 +116897,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_150_4",
@@ -116607,11 +116973,11 @@
       "CMSA": 99681.2,
       "LNS": 98851.8
     },
-    "lower_bound": null,
+    "lower_bound": 86231,
     "algorithms": {},
     "bks": 98605,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 12.55,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -117558,7 +117924,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_150_5",
@@ -117632,11 +118000,11 @@
       "CMSA": 72024.0,
       "LNS": 71578.0
     },
-    "lower_bound": null,
+    "lower_bound": 62187,
     "algorithms": {},
     "bks": 71455,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 12.97,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -118319,7 +118687,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_250_1",
@@ -118393,11 +118763,11 @@
       "CMSA": 170131.2,
       "LNS": 169653.8
     },
-    "lower_bound": null,
+    "lower_bound": 146183,
     "algorithms": {},
     "bks": 167852,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 12.91,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -120004,7 +120374,9 @@
           "num_legs": 5
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_250_2",
@@ -120078,11 +120450,11 @@
       "CMSA": 117497.0,
       "LNS": 116051.2
     },
-    "lower_bound": null,
+    "lower_bound": 101586,
     "algorithms": {},
     "bks": 115687,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 12.19,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -121161,7 +121533,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_250_3",
@@ -121235,11 +121609,11 @@
       "CMSA": 172680.0,
       "LNS": 172676.4
     },
-    "lower_bound": null,
+    "lower_bound": 152470,
     "algorithms": {},
     "bks": 170426,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 10.54,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -122870,7 +123244,9 @@
           "num_legs": 5
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_250_4",
@@ -122944,11 +123320,11 @@
       "CMSA": 162241.4,
       "LNS": 161822.2
     },
-    "lower_bound": null,
+    "lower_bound": 140562,
     "algorithms": {},
     "bks": 160266,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 12.29,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -124459,7 +124835,9 @@
           "num_legs": 5
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "morningPeak_250_5",
@@ -124533,11 +124911,11 @@
       "CMSA": 138648.4,
       "LNS": 136974.6
     },
-    "lower_bound": null,
+    "lower_bound": 118234,
     "algorithms": {},
     "bks": 135519,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 12.75,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -125760,7 +126138,9 @@
           "num_legs": 8
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_50_1",
@@ -125834,12 +126214,14 @@
       "CMSA": 44205.2,
       "LNS": 43904.0
     },
-    "lower_bound": null,
+    "lower_bound": 40325,
     "algorithms": {},
-    "bks": 43904.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_50_2",
@@ -125913,12 +126295,14 @@
       "CMSA": 46495.2,
       "LNS": 45921.8
     },
-    "lower_bound": null,
+    "lower_bound": 41806,
     "algorithms": {},
-    "bks": 45921.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_50_3",
@@ -125992,12 +126376,14 @@
       "CMSA": 48654.6,
       "LNS": 48216.4
     },
-    "lower_bound": null,
+    "lower_bound": 42658,
     "algorithms": {},
-    "bks": 48216.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_50_4",
@@ -126071,12 +126457,14 @@
       "CMSA": 46437.4,
       "LNS": 45724.0
     },
-    "lower_bound": null,
+    "lower_bound": 41924,
     "algorithms": {},
-    "bks": 45724.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_50_5",
@@ -126150,12 +126538,14 @@
       "CMSA": 57182.6,
       "LNS": 56793.6
     },
-    "lower_bound": null,
+    "lower_bound": 52376,
     "algorithms": {},
-    "bks": 56793.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_100_1",
@@ -126229,12 +126619,14 @@
       "CMSA": 108754.4,
       "LNS": 107251.8
     },
-    "lower_bound": null,
+    "lower_bound": 99136,
     "algorithms": {},
-    "bks": 107251.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_100_2",
@@ -126308,12 +126700,14 @@
       "CMSA": 121226.8,
       "LNS": 117318.4
     },
-    "lower_bound": null,
+    "lower_bound": 105269,
     "algorithms": {},
-    "bks": 117318.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_100_3",
@@ -126387,12 +126781,14 @@
       "CMSA": 92019.2,
       "LNS": 91291.4
     },
-    "lower_bound": null,
+    "lower_bound": 80805,
     "algorithms": {},
-    "bks": 91291.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_100_4",
@@ -126466,12 +126862,14 @@
       "CMSA": 113996.8,
       "LNS": 112965.0
     },
-    "lower_bound": null,
+    "lower_bound": 102284,
     "algorithms": {},
-    "bks": 112965.0,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_100_5",
@@ -126545,12 +126943,14 @@
       "CMSA": 126979.4,
       "LNS": 125614.8
     },
-    "lower_bound": null,
+    "lower_bound": 111845,
     "algorithms": {},
-    "bks": 125614.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_150_1",
@@ -126624,12 +127024,14 @@
       "CMSA": 169715.2,
       "LNS": 168732.6
     },
-    "lower_bound": null,
+    "lower_bound": 152431,
     "algorithms": {},
-    "bks": 168732.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_150_2",
@@ -126703,12 +127105,14 @@
       "CMSA": 169413.2,
       "LNS": 162652.4
     },
-    "lower_bound": null,
+    "lower_bound": 144922,
     "algorithms": {},
-    "bks": 162652.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_150_3",
@@ -126782,12 +127186,14 @@
       "CMSA": 147388.6,
       "LNS": 145787.8
     },
-    "lower_bound": null,
+    "lower_bound": 128270,
     "algorithms": {},
-    "bks": 145787.8,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_150_4",
@@ -126861,12 +127267,14 @@
       "CMSA": 156621.6,
       "LNS": 154954.4
     },
-    "lower_bound": null,
+    "lower_bound": 137453,
     "algorithms": {},
-    "bks": 154954.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_150_5",
@@ -126940,12 +127348,14 @@
       "CMSA": 147714.6,
       "LNS": 146327.6
     },
-    "lower_bound": null,
+    "lower_bound": 134043,
     "algorithms": {},
-    "bks": 146327.6,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_250_1",
@@ -127019,11 +127429,11 @@
       "CMSA": 336059.8,
       "LNS": 320932.8
     },
-    "lower_bound": null,
+    "lower_bound": 287339,
     "algorithms": {},
     "bks": 310318,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 7.4,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -129770,7 +130180,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_250_2",
@@ -129844,11 +130256,11 @@
       "CMSA": 323363.8,
       "LNS": 288006.8
     },
-    "lower_bound": null,
+    "lower_bound": 250714,
     "algorithms": {},
     "bks": 277912,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.79,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -132367,7 +132779,9 @@
           "num_legs": 7
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_250_3",
@@ -132441,11 +132855,11 @@
       "CMSA": 248803.2,
       "LNS": 241715.8
     },
-    "lower_bound": null,
+    "lower_bound": 211667,
     "algorithms": {},
     "bks": 234511,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.74,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -134544,7 +134958,9 @@
           "num_legs": 9
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_250_4",
@@ -134618,11 +135034,11 @@
       "CMSA": 285984.2,
       "LNS": 272828.8
     },
-    "lower_bound": null,
+    "lower_bound": 244450,
     "algorithms": {},
     "bks": 265313,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 7.86,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -136985,7 +137401,9 @@
           "num_legs": 7
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "numStations_250_5",
@@ -137059,11 +137477,11 @@
       "CMSA": 259637.8,
       "LNS": 253821.4
     },
-    "lower_bound": null,
+    "lower_bound": 222861,
     "algorithms": {},
     "bks": 246452,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.57,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -139258,7 +139676,9 @@
           "num_legs": 2
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "realistic_10_1",
@@ -241119,12 +241539,14 @@
       "CMSA": 36909.8,
       "LNS": 36714.4
     },
-    "lower_bound": null,
+    "lower_bound": 33161,
     "algorithms": {},
-    "bks": 36714.4,
-    "best_algorithm": "LNS",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_50_2",
@@ -241198,12 +241620,14 @@
       "CMSA": 50493.4,
       "LNS": 53194.2
     },
-    "lower_bound": null,
+    "lower_bound": 45435,
     "algorithms": {},
-    "bks": 50493.4,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_50_3",
@@ -241277,12 +241701,14 @@
       "CMSA": 53163.2,
       "LNS": 56173.3333333333
     },
-    "lower_bound": null,
+    "lower_bound": 49411,
     "algorithms": {},
-    "bks": 53163.2,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_50_4",
@@ -241356,12 +241782,14 @@
       "CMSA": 54426.0,
       "LNS": 56331.5
     },
-    "lower_bound": null,
+    "lower_bound": 49660,
     "algorithms": {},
-    "bks": 54426.0,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_50_5",
@@ -241435,12 +241863,14 @@
       "CMSA": 45870.2,
       "LNS": 46538.8
     },
-    "lower_bound": null,
+    "lower_bound": 40980,
     "algorithms": {},
-    "bks": 45870.2,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_100_1",
@@ -241514,12 +241944,14 @@
       "CMSA": 90084.4,
       "LNS": 93361.75
     },
-    "lower_bound": null,
+    "lower_bound": 78928,
     "algorithms": {},
-    "bks": 90084.4,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_100_2",
@@ -241593,12 +242025,14 @@
       "CMSA": 95245.4,
       "LNS": 102687.75
     },
-    "lower_bound": null,
+    "lower_bound": 84032,
     "algorithms": {},
-    "bks": 95245.4,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_100_3",
@@ -241672,12 +242106,14 @@
       "CMSA": 125965.0,
       "LNS": 131595.333333333
     },
-    "lower_bound": null,
+    "lower_bound": 111864,
     "algorithms": {},
-    "bks": 125965.0,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_100_4",
@@ -241751,12 +242187,14 @@
       "CMSA": 104610.0,
       "LNS": 106130.0
     },
-    "lower_bound": null,
+    "lower_bound": 92499,
     "algorithms": {},
-    "bks": 104610.0,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_100_5",
@@ -241830,12 +242268,14 @@
       "CMSA": 96157.4,
       "LNS": 98678.3333333333
     },
-    "lower_bound": null,
+    "lower_bound": 83902,
     "algorithms": {},
-    "bks": 96157.4,
-    "best_algorithm": "CMSA",
+    "bks": null,
+    "best_algorithm": null,
     "gap_pct": null,
-    "status": "open"
+    "status": "open",
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_150_1",
@@ -241909,11 +242349,11 @@
       "CMSA": 121862.8,
       "LNS": 126552.6
     },
-    "lower_bound": null,
+    "lower_bound": 108460,
     "algorithms": {},
     "bks": 119951,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.58,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -243016,7 +243456,9 @@
           "num_legs": 12
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_150_2",
@@ -243090,11 +243532,11 @@
       "CMSA": 142161.8,
       "LNS": 147165.333333333
     },
-    "lower_bound": null,
+    "lower_bound": 123388,
     "algorithms": {},
     "bks": 134222,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 8.07,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -244305,7 +244747,9 @@
           "num_legs": 13
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_150_3",
@@ -244379,11 +244823,11 @@
       "CMSA": 184828.8,
       "LNS": 191333.0
     },
-    "lower_bound": null,
+    "lower_bound": 166496,
     "algorithms": {},
     "bks": 173455,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 4.01,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -245906,7 +246350,9 @@
           "num_legs": 12
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_150_4",
@@ -245980,11 +246426,11 @@
       "CMSA": 148042.0,
       "LNS": 152602.5
     },
-    "lower_bound": null,
+    "lower_bound": 132374,
     "algorithms": {},
     "bks": 142893,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 7.36,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -247267,7 +247713,9 @@
           "num_legs": 15
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_150_5",
@@ -247341,11 +247789,11 @@
       "CMSA": 140076.4,
       "LNS": 144799.5
     },
-    "lower_bound": null,
+    "lower_bound": 121124,
     "algorithms": {},
     "bks": 135572,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 10.66,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -248604,7 +249052,9 @@
           "num_legs": 15
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_250_1",
@@ -248678,11 +249128,11 @@
       "CMSA": 219783.8,
       "LNS": 225138.25
     },
-    "lower_bound": null,
+    "lower_bound": 186698,
     "algorithms": {},
     "bks": 210121,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 11.15,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -250637,7 +251087,9 @@
           "num_legs": 14
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_250_2",
@@ -250711,11 +251163,11 @@
       "CMSA": 271526.2,
       "LNS": 263960.8
     },
-    "lower_bound": null,
+    "lower_bound": 216598,
     "algorithms": {},
     "bks": 238024,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.0,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -252850,7 +253302,9 @@
           "num_legs": 17
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_250_3",
@@ -252924,11 +253378,11 @@
       "CMSA": 340248.2,
       "LNS": 324820.333333333
     },
-    "lower_bound": null,
+    "lower_bound": 282299,
     "algorithms": {},
     "bks": 293765,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 3.9,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -255507,7 +255961,9 @@
           "num_legs": 14
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_250_4",
@@ -255581,11 +256037,11 @@
       "CMSA": 276753.8,
       "LNS": 271937.25
     },
-    "lower_bound": null,
+    "lower_bound": 230443,
     "algorithms": {},
     "bks": 250819,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 8.12,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -257864,7 +258320,9 @@
           "num_legs": 16
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   },
   {
     "name": "shortLeg_250_5",
@@ -257938,11 +258396,11 @@
       "CMSA": 252726.6,
       "LNS": 256793.0
     },
-    "lower_bound": null,
+    "lower_bound": 216122,
     "algorithms": {},
     "bks": 240082,
     "best_algorithm": "ToukoUrsin",
-    "gap_pct": null,
+    "gap_pct": 9.98,
     "status": "open",
     "bks_source": "community",
     "submitted_by": "ToukoUrsin",
@@ -260149,6 +260607,8 @@
           "num_legs": 7
         }
       ]
-    }
+    },
+    "old_algorithms_comparable": false,
+    "lower_bound_method": "LB_flow"
   }
 ]
