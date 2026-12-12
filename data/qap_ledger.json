@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-19",
+ "updated": "2026-12-12",
  "objective": "cost(p) = sum over i, j of a[i][j] * b[p(i)][p(j)], with a the first and b the second matrix of the .dat file and p a 1-based permutation.",
  "references": {
    "qaplib": {
@@ -61,6 +61,11 @@
      "short": "Fujii et al. 2025",
      "text": "K. Fujii, S. Kim, M. Kojima, H.D. Mittelmann, Y. Shinano. An exceptionally difficult binary quadratic optimization problem with symmetry: a challenge for the largest unsolved QAP instance tai256c. Optimization Letters 19(6):1075–1097, 2025. Proves the lower bound 44,200,000 by branch and bound; the higher bound listed here (QUADI) has not been published in a paper.",
      "url": "https://doi.org/10.1007/s11590-024-02157-2"
+   },
+   "brixius2026": {
+     "short": "Brixius, Goux 2026 (preprint)",
+     "text": "N.W. Brixius, J.-P. Goux. Solving large quadratic assignment problems with extended doubly nonnegative bounds. arXiv:2612.09816, 6 December 2026. A preprint, not yet peer-reviewed. Proof by branch and bound: every node closed by the DNN+ bound carries a double-precision certificate with explicit rounding margins; the other node closures, the reduced-cost eliminations and the symmetry reductions are standard floating-point computations, as the authors state. The optimal values equal the QAPLIB best known values.",
+     "url": "https://arxiv.org/abs/2612.09816"
    }
  },
  "families": {
@@ -251,16 +256,16 @@
   {"name": "tai40a", "n": 40, "bks": 3139370, "qaplib_2012": {"value": 3139370, "status": "open", "found_by": "Ro-TS", "lower_bound": 2843274}, "status": "open", "lower_bound": 2923073, "lower_bound_source": "mittelmann2026"},
   {"name": "tai40b", "n": 40, "bks": 637250948, "qaplib_2012": {"value": 637250948, "status": "open", "found_by": "Ro-TS", "lower_bound": 564428353}, "status": "optimal", "proof": "goncalves2017"},
   {"name": "tai50a", "n": 50, "bks": 4938796, "qaplib_2012": {"value": 4938796, "status": "open", "found_by": "ITS", "lower_bound": 4390920}, "status": "open", "lower_bound": 4470692, "lower_bound_source": "mittelmann2026"},
-  {"name": "tai50b", "n": 50, "bks": 458821517, "qaplib_2012": {"value": 458821517, "status": "open", "found_by": "Ro-TS", "lower_bound": 395543467}, "status": "open", "lower_bound": 448410946, "lower_bound_source": "mittelmann2026"},
+  {"name": "tai50b", "n": 50, "bks": 458821517, "qaplib_2012": {"value": 458821517, "status": "open", "found_by": "Ro-TS", "lower_bound": 395543467}, "status": "optimal", "proof": "brixius2026"},
   {"name": "tai60a", "n": 60, "bks": 7205962, "qaplib_2012": {"value": 7205962, "status": "open", "found_by": "TS-2", "lower_bound": 5578356}, "status": "open", "lower_bound": 6371803, "lower_bound_source": "mittelmann2026"},
-  {"name": "tai60b", "n": 60, "bks": 608215054, "qaplib_2012": {"value": 608215054, "status": "open", "found_by": "Ro-TS", "lower_bound": 542376603}, "status": "open", "lower_bound": 595752237, "lower_bound_source": "mittelmann2026"},
+  {"name": "tai60b", "n": 60, "bks": 608215054, "qaplib_2012": {"value": 608215054, "status": "open", "found_by": "Ro-TS", "lower_bound": 542376603}, "status": "optimal", "proof": "brixius2026"},
   {"name": "tai64c", "n": 64, "bks": 1855928, "qaplib_2012": {"value": 1855928, "status": "optimal"}, "status": "optimal", "proof": "qaplib"},
   {"name": "tai80a", "n": 80, "bks": 13499184, "qaplib_2012": {"value": 13499184, "status": "open", "found_by": "ITS", "lower_bound": 10501941}, "status": "open", "lower_bound": 11730513, "lower_bound_source": "mittelmann2026"},
   {"name": "tai80b", "n": 80, "bks": 818415043, "qaplib_2012": {"value": 818415043, "status": "open", "found_by": "Ro-TS", "lower_bound": 717907288}, "status": "open", "lower_bound": 790015925, "lower_bound_source": "mittelmann2026"},
   {"name": "tho150", "n": 150, "bks": 8133398, "qaplib_2012": {"value": 8133398, "status": "open", "found_by": "SIM-3", "lower_bound": 7620628}, "status": "open", "lower_bound": 7854894, "lower_bound_source": "mittelmann2026"},
   {"name": "tho30", "n": 30, "bks": 149936, "qaplib_2012": {"value": 149936, "status": "optimal"}, "status": "optimal", "proof": "qaplib"},
-  {"name": "tho40", "n": 40, "bks": 240516, "qaplib_2012": {"value": 240516, "status": "open", "found_by": "SIM-2", "lower_bound": 224414}, "status": "open", "lower_bound": 228079, "lower_bound_source": "mittelmann2026"},
+  {"name": "tho40", "n": 40, "bks": 240516, "qaplib_2012": {"value": 240516, "status": "open", "found_by": "SIM-2", "lower_bound": 224414}, "status": "optimal", "proof": "brixius2026"},
   {"name": "wil100", "n": 100, "bks": 273038, "qaplib_2012": {"value": 273038, "status": "open", "found_by": "GEN", "lower_bound": 264442}, "status": "open", "lower_bound": 269313, "lower_bound_source": "mittelmann2026"},
-  {"name": "wil50", "n": 50, "bks": 48816, "qaplib_2012": {"value": 48816, "status": "open", "found_by": "SIM-2", "lower_bound": 47098}, "status": "open", "lower_bound": 48397, "lower_bound_source": "mittelmann2026"}
+  {"name": "wil50", "n": 50, "bks": 48816, "qaplib_2012": {"value": 48816, "status": "open", "found_by": "SIM-2", "lower_bound": 47098}, "status": "optimal", "proof": "brixius2026"}
  ]
 }
