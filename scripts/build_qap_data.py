@@ -89,6 +89,8 @@ def published_entry(entry, references):
     lower_bound = bks if entry["status"] == "optimal" else entry["lower_bound"]
     if lower_bound > bks:
         raise BuildError(f"{name}: lower bound {lower_bound} exceeds bks {bks}")
+    if "proof_note" in entry and "proof" not in entry:
+        raise BuildError(f"{name}: proof_note without a proof")
     for key in [entry.get("proof"), entry.get("lower_bound_source"), entry.get("bks_source"),
                 *entry.get("notes", []), *(h["source"] for h in entry.get("history", []))]:
         if key is not None and key not in references:

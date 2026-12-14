@@ -76,7 +76,8 @@
     if (e.status === 'optimal') {
       return '<h2>Optimality</h2><p>' + (e.proof === 'qaplib'
         ? 'Listed as optimal in the official QAPLIB table.'
-        : 'Proved optimal: ' + citation(e.proof)) + '</p>';
+        : 'Proved optimal: ' + citation(e.proof)) + '</p>' +
+        (e.proof_note ? '<p>' + escapeHtml(e.proof_note) + '</p>' : '');
     }
     var html = '<h2>Lower Bound</h2><p><strong>' + formatNumber(e.lower_bound) + '</strong>, from ' +
       citation(e.lower_bound_source) + '</p>';
