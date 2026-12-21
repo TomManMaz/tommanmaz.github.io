@@ -17,7 +17,7 @@ python -m http.server 8123    # from the repo root; validator page needs http://
 
 ```bash
 pip install sortedcontainers                                # once
-node scripts/parity_test.js --python                        # JS core vs Python reference, 65 archived sols
+node scripts/parity_test.js --python                        # JS core vs Python reference, all archived sols
 node scripts/fuzz_parity.js --seed 42 --per-instance 12     # infeasible-path differential fuzzing
 ```
 

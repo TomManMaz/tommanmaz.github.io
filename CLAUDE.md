@@ -55,7 +55,9 @@ Collection and instance pages read `window.BDSP_INSTANCES` from
   `data/qap_instances.js` (never hand-edit them) and **fails unless every
   stored permutation costs exactly the ledger's bks**.
 - `node scripts/qap_parity_test.js` checks `js/qap_core.js` against the
-  published values. Run both after any change.
+  published values. Run both after any change;
+  `.github/workflows/qap-data.yml` runs them in CI and also fails when the
+  committed `data/qap_instances.*` differ from what the build produces.
 - Submissions: `.github/ISSUE_TEMPLATE/new-qap-bks.yml` (title `[QAP]`,
   label `qap-submission`), reviewed by hand — no workflow yet. To accept one:
   check the permutation, write the `.sln`, update the ledger (move the old
@@ -78,7 +80,7 @@ identical:
 `pip install sortedcontainers` once):
 
 ```bash
-node scripts/parity_test.js            # 65 archived sols vs stored breakdowns
+node scripts/parity_test.js            # archived sols vs stored breakdowns
 node scripts/parity_test.js --python   # + live Python, all penalty fields
 node scripts/fuzz_parity.js --seed 42 --per-instance 12   # infeasible paths
 ```

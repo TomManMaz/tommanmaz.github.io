@@ -47,7 +47,7 @@ current page's nav link. Table-heavy pages use `<main class="wide">`.
 - `bdsp-validator/` — the Python reference implementation. The GitHub
   submission pipeline trusts it; the JS core must stay numerically
   identical to it.
-- Parity is enforced: `node scripts/parity_test.js --python` (65 archived
+- Parity is enforced: `node scripts/parity_test.js --python` (all archived
   solutions, exact per-field comparison) and `node scripts/fuzz_parity.js`
   (deterministic mutants covering every hard-constraint penalty branch).
   `.github/workflows/parity.yml` runs both on any change to the validator,

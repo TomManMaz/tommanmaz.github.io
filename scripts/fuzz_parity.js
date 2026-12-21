@@ -2,7 +2,7 @@
 /**
  * Differential fuzzing of the JS validator core against the Python reference.
  *
- * The 65 archived solutions are all feasible, so the hard-constraint penalty
+ * The archived solutions are all feasible, so the hard-constraint penalty
  * branches (bus_penalty, drive_penalty, rest_penalty, drive/total/work
  * overruns) are never exercised by parity_test.js alone. This script mutates
  * known-good solutions deterministically, evaluates each mutant with BOTH

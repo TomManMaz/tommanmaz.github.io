@@ -6,7 +6,7 @@
 # whenever either implementation — or the data they are checked against —
 # changes:
 #
-#   1. parity_test.js       — all 65 archived solutions, exact per-employee
+#   1. parity_test.js       — all archived solutions, exact per-employee
 #                             comparison against stored breakdowns AND a live
 #                             run of the Python reference.
 #   2. fuzz_parity.js       — deterministic mutants of the archived solutions
@@ -75,7 +75,7 @@ jobs:
       - name: Install validator dependency
         run: "pip install --require-hashes --only-binary=:all: -r .github/requirements-ci.txt"
 
-      - name: Parity test (65 archived solutions, JS vs stored + live Python)
+      - name: Parity test (all archived solutions, JS vs stored + live Python)
         run: node scripts/parity_test.js --python
 
       - name: Differential fuzzing (infeasible-path branches)

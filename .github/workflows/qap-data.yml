@@ -1,0 +1,72 @@
+# QAP data gate.
+#
+# data/qap_ledger.json is edited by hand; the QAP pages read the files
+# generated from it. This workflow re-proves, on every change to the ledger,
+# the instance or solution files, or the code that reads them:
+#
+#   1. build_qap_data.py    — every stored permutation costs exactly the
+#                             ledger's best known value on the official
+#                             instance data, and every bound and reference
+#                             is consistent; the build fails otherwise.
+#   2. git diff             — the committed data/qap_instances.{json,js} are
+#                             what the build produces (nobody forgot to
+#                             rebuild, nobody hand-edited them).
+#   3. qap_parity_test.js   — the in-browser core (js/qap_core.js) gives the
+#                             same published values.
+#
+# Plain `pull_request` (read-only token, no secrets) — safe for forks.
+
+name: QAP data
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/qap_ledger.json'
+      - 'data/qap_instances.json'
+      - 'data/qap_instances.js'
+      - 'downloads/qap/**'
+      - 'js/qap_core.js'
+      - 'scripts/build_qap_data.py'
+      - 'scripts/qap_parity_test.js'
+      - '.github/workflows/qap-data.yml'
+  pull_request:
+    paths:
+      - 'data/qap_ledger.json'
+      - 'data/qap_instances.json'
+      - 'data/qap_instances.js'
+      - 'downloads/qap/**'
+      - 'js/qap_core.js'
+      - 'scripts/build_qap_data.py'
+      - 'scripts/qap_parity_test.js'
+      - '.github/workflows/qap-data.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  qap-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
+        with:
+          lfs: false  # collection.tar.gz is not needed
+
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444  # v5.0.0
+        with:
+          node-version: '24'
+
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
+        with:
+          python-version: '3.11'
+
+      - name: Rebuild the published data from the ledger (verifies every value)
+        run: python scripts/build_qap_data.py
+
+      - name: Committed data files match the build
+        run: git diff --exit-code -- data/qap_instances.json data/qap_instances.js
+
+      - name: Browser core vs published values
+        run: node scripts/qap_parity_test.js
