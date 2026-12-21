@@ -47,7 +47,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       ISSUE_NUMBER: ${{ github.event.issue.number }}
       ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
       DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
@@ -55,17 +54,17 @@ jobs:
       - name: Check out repository (trusted code)
         # The branch tip, not the event-time SHA: a run queued behind another
         # accepted submission must validate against the data that run pushed.
-        uses: actions/checkout@v5
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
         with:
           ref: ${{ github.event.repository.default_branch }}
 
       - name: Set up Python
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
         with:
           python-version: '3.11'
 
       - name: Install validator dependency
-        run: pip install sortedcontainers
+        run: "pip install --require-hashes --only-binary=:all: -r .github/requirements-ci.txt"
 
       - name: Validate the submitted solution
         id: process
@@ -89,6 +88,7 @@ jobs:
       - name: Post result comment
         if: always() && steps.process.outcome != 'skipped'
         env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if [ "${{ steps.process.outputs.accepted }}" = "true" ] && [ "${{ steps.publish.outcome }}" != "success" ]; then
@@ -102,6 +102,8 @@ jobs:
 
       - name: Label and close accepted submission
         if: steps.process.outputs.accepted == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh issue edit "${ISSUE_NUMBER}" --add-label "new-bks" || true
           gh issue close "${ISSUE_NUMBER}" --reason completed || true

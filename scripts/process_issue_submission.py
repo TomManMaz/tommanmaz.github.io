@@ -162,6 +162,8 @@ def compose_comment(author: str, result: dict) -> str:
     lines = [f"Hi @{author}, thanks for the submission!", ""]
     if status == "accepted":
         gap = result.get("gap_pct")
+        if gap == 0 and result.get("status_label") != "optimal":
+            gap = "<0.01"  # rounded to zero, but not proven optimal
         gap_txt = f", gap to lower bound {gap}%" if gap is not None else ""
         previous = result.get("previous_bks")
         previous_txt = (f"previous BKS: {previous}" if previous is not None

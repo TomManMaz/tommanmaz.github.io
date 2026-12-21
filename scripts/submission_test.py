@@ -23,6 +23,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(REPO_ROOT / "scripts"))
 
 import process_issue_submission as pis  # noqa: E402
+from apply_lower_bounds import gap_and_status  # noqa: E402
 
 PASSED = 0
 FAILED = 0
@@ -207,6 +208,19 @@ def test_comment_contract() -> None:
         check("@someuser" in comment, f"{status}: greets the submitter")
 
 
+def test_optimality_rule() -> None:
+    """Optimal means no integer cost is left below the BKS, not a gap that
+    rounds to 0.00%."""
+    for bks, bound, expected in ((30588, 30587.67, "optimal"), (30589, 30587.67, "open"),
+                                 (417461, 417441, "open"), (14417.0, 14417.0, "optimal"),
+                                 (100, None, "open"), (None, 90, "open")):
+        check(gap_and_status(bks, bound)[1] == expected, f"BKS {bks}, bound {bound}: {expected}")
+    comment = pis.compose_comment("someuser", {
+        "instance": "realistic_20_7", "status": "accepted", "objective": 30589,
+        "previous_bks": 30609, "gap_pct": 0.0, "status_label": "open"})
+    check("<0.01%" in comment, "a gap rounded to zero is not reported as 0.0%")
+
+
 def test_instance_without_bks() -> None:
     """Synthetic instances whose only reference is a PATAT mean on a different
     realization have bks = null: any feasible, complete solution is accepted as
@@ -270,6 +284,7 @@ def main() -> int:
     test_instance_resolution()
     test_pasted_matrix()
     test_comment_contract()
+    test_optimality_rule()
     test_instance_without_bks()
     test_dry_run_end_to_end()
     print(f"\n{PASSED} passed, {FAILED} failed")

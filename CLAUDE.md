@@ -17,8 +17,8 @@ literal colors, so both themes work (the Gantt SVG uses `style="fill:var(..)"`).
 All styling goes in `stylesheet.css` (tokens at the top);
 never in page-level `<style>` blocks. Every page repeats the same chrome
 (skip-link, header, navbar Home/Publications/BDSP/QAP/AMM, footer) by hand —
-keep them in sync. Table-heavy pages use `<main class="wide">`. MathJax is
-loaded only on `bdsp_problem/instance/validate.html` and
+keep them in sync. Table-heavy pages use `<main class="wide">`. MathJax
+(self-hosted, unmodified npm 3.2.2, in `js/vendor/mathjax-3.2.2/`) is loaded only on `bdsp_problem/instance/validate.html` and
 `amm.html`.
 
 ## Page map
@@ -107,6 +107,8 @@ work overruns) is actually triggered.
   published `lower_bound` is always the **max** over sources;
   `python scripts/apply_lower_bounds.py` folds the ledger in (idempotent,
   recomputes gap/status, aborts if a bound exceeds the BKS) and
+  its `gap_and_status` is the only optimality rule (exact integer values,
+  never the rounded `gap_pct`);
   `build_instance_data.py` calls the same `fold_lower_bound`. Each entry
   carries `lower_bound_method` (`Branch-and-Price` or `LB_flow`).
 - `downloads/instances/<name>.json` — 285 individual instance definitions
@@ -116,9 +118,10 @@ work overruns) is actually triggered.
 - `sols/<name>.csv` — best archived solution matrices (65 realistic + accepted community ones).
   Header-less binary matrix, row = employee, column = leg in start-time
   order, ties by file order (the DBAI repository CSVs are tour-grouped, so a
-  matrix in their order would be misread). **Caveat:** for ~26 instances the recorded `bks` (from algorithm
+  matrix in their order would be misread). **Caveat:** for 13 instances the recorded `bks` (from algorithm
   result tables) is slightly better than what the archived matrix achieves;
-  `parity_test.js` reports these as WARN, not FAIL.
+  `parity_test.js` reports these as WARN, not FAIL, and the instance page
+  says so (the count is also in the intro of `bdsp_collection.html`).
 - `downloads/collection.tar.gz` — Git LFS (Pages serves only the pointer, so
   the site links the copy attached to GitHub Release `collection-v1`), built on the author's old
   machine; do not regenerate here.

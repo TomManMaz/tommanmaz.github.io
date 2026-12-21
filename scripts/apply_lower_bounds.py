@@ -25,6 +25,7 @@ Usage (from the repository root):
 
 import argparse
 import json
+import math
 import sys
 from pathlib import Path
 
@@ -41,6 +42,20 @@ def load_ledger(path: Path = LEDGER) -> dict:
     if not path.exists():
         return {}
     return json.loads(path.read_text(encoding="utf-8"))  # corrupt ledger -> abort
+
+
+def gap_and_status(bks, lower_bound):
+    """(gap_pct, status) of a BKS against a lower bound.
+
+    Costs are integers, so a BKS is optimal exactly when no integer fits
+    between the bound and it. Never decide this from gap_pct: it is rounded,
+    so a BKS some units above the bound also gives 0.0.
+    """
+    if bks is None or lower_bound is None or bks <= 0:
+        return None, "open"
+    gap_pct = round((bks - lower_bound) / bks * 100, 2)
+    optimal = bks <= math.ceil(lower_bound - 1e-6)
+    return gap_pct, "optimal" if optimal else "open"
 
 
 def fold_lower_bound(entry: dict, ledger: dict) -> bool:
@@ -64,11 +79,7 @@ def fold_lower_bound(entry: dict, ledger: dict) -> bool:
     lb, bks = entry.get("lower_bound"), entry.get("bks")
     if lb is not None and bks is not None and lb > bks + 1e-6:
         raise ValueError(f"{entry['name']}: lower bound {lb} exceeds BKS {bks}")
-    if lb is not None and bks is not None and bks > 0:
-        entry["gap_pct"] = round((bks - lb) / bks * 100, 2)
-    else:
-        entry["gap_pct"] = None
-    entry["status"] = "optimal" if entry["gap_pct"] == 0.0 else "open"
+    entry["gap_pct"], entry["status"] = gap_and_status(bks, lb)
 
     return before != (entry.get("lower_bound"), entry.get("lower_bound_method"),
                       entry.get("gap_pct"), entry.get("status"))

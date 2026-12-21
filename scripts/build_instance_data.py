@@ -438,17 +438,7 @@ def process_instance(instance_name, bks_data, patat_data):
         entry["bks"] = None
         entry["best_algorithm"] = None
 
-    # Compute gap
-    if entry["bks"] is not None and entry["lower_bound"] is not None and entry["bks"] > 0:
-        entry["gap_pct"] = round((entry["bks"] - entry["lower_bound"]) / entry["bks"] * 100, 2)
-    else:
-        entry["gap_pct"] = None
-
-    # Status
-    if entry["gap_pct"] is not None and entry["gap_pct"] == 0.0:
-        entry["status"] = "optimal"
-    else:
-        entry["status"] = "open"
+    # gap_pct and status are set by fold_lower_bound in build().
 
     return entry
 
@@ -557,12 +547,6 @@ def build():
             entry["bks_source"] = "community"
             entry["submitted_by"] = led.get("author")
             entry["submitted_at"] = led.get("date")
-            lb = entry.get("lower_bound")
-            if entry["bks"] is not None and lb is not None and entry["bks"] > 0:
-                entry["gap_pct"] = round((entry["bks"] - lb) / entry["bks"] * 100, 2)
-            else:
-                entry["gap_pct"] = None
-            entry["status"] = "optimal" if entry["gap_pct"] == 0.0 else "open"
 
         # Best lower bound: max of the experiment's bound and bounds/lower_bounds.json
         # (also recomputes gap/status). Same code as scripts/apply_lower_bounds.py.

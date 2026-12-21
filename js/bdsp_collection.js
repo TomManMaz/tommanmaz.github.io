@@ -119,7 +119,7 @@
 
   function formatGap(val) {
     if (val == null) return '—';
-    return val.toFixed(1);
+    return val < 0.05 ? '<0.1' : val.toFixed(1);
   }
 
   function formatBound(val) {
@@ -155,7 +155,7 @@
     html += '<div class="collection-table-wrapper" id="table-realistic"></div>';
 
     html += '<h3 class="collection-section">Synthetic Instances — PATAT 2024 (' + patat.length + ')</h3>';
-    html += '<p class="algo-note">A BKS is listed only where a verified solution exists. The ' +
+    html += '<p class="algo-note">A BKS is listed here only where a verified solution exists. The ' +
       'LNS/CMSA values of the PATAT 2024 paper are means over runs on a different random ' +
       'realization of each instance; they are shown on the instance pages for reference only.</p>';
     html += patatControls(patat);
@@ -270,9 +270,9 @@
       html += '<td class="num">' + formatBound(inst.lower_bound) +
         (inst.lower_bound_method === 'LB_flow'
           ? '<abbr class="lb-mark" title="Path-cover bound (LB_flow)">†</abbr>' : '') + '</td>';
-      html += inst.gap_pct === 0
-        ? '<td class="num"><span class="gap-optimal">' + formatGap(0) + '</span></td>'
-        : '<td class="num">' + formatGap(inst.gap_pct) + '</td>';
+      html += inst.status === 'optimal'
+        ? '<td class="num"><span class="gap-optimal">0.0</span></td>'
+        : '<td class="num">' + escapeHtml(formatGap(inst.gap_pct)) + '</td>';
       html += algorithmCell(inst) + '</tr>';
     });
 

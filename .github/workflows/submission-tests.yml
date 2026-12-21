@@ -19,6 +19,7 @@ on:
       - 'scripts/apply_submission.py'
       - 'scripts/submission_test.py'
       - 'bdsp-validator/**'
+      - '.github/requirements-ci.txt'
       - '.github/ISSUE_TEMPLATE/new-bks.yml'
       - '.github/workflows/submission-tests.yml'
       - '.github/workflows/validate-issue-submission.yml'
@@ -29,6 +30,7 @@ on:
       - 'scripts/submission_test.py'
       - '.github/ISSUE_TEMPLATE/new-bks.yml'
       - 'bdsp-validator/**'
+      - '.github/requirements-ci.txt'
       - '.github/workflows/validate-issue-submission.yml'
       - '.github/workflows/submission-tests.yml'
 
@@ -40,16 +42,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
         with:
           lfs: false  # collection.tar.gz is not needed
 
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
         with:
           python-version: '3.11'
 
       - name: Install validator dependency
-        run: pip install sortedcontainers
+        run: "pip install --require-hashes --only-binary=:all: -r .github/requirements-ci.txt"
 
       - name: Submission parser tests (parsing + dry runs)
         run: python scripts/submission_test.py

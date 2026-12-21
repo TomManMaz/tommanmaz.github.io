@@ -81,13 +81,21 @@
       ? formatNum(inst.lower_bound) + (inst.lower_bound_method
         ? ' <span class="lb-method">(' + escapeHtml(inst.lower_bound_method) + ')</span>' : '')
       : '\u2014');
-    html += summaryCard('Gap (%)', inst.gap_pct != null ? formatNum(inst.gap_pct, 2) : '\u2014', inst.gap_pct === 0);
+    html += summaryCard('Gap (%)', inst.gap_pct == null ? '\u2014'
+      : (inst.gap_pct === 0 && inst.status !== 'optimal') ? '&lt;0.01'
+        : formatNum(inst.gap_pct, 2), inst.status === 'optimal');
     html += summaryCard('Best Algorithm', escapeHtml(inst.best_algorithm || '\u2014') + (inst.bks_source === 'community' ? ' (community)' : ''));
     html += '</div>';
     if (inst.bks == null) {
       html += '<p class="community-note">No verified solution is known yet for this instance. ' +
         'The first feasible solution <a href="bdsp_validate.html?instance=' +
         encodeURIComponent(inst.name) + '">validated and submitted</a> becomes its BKS.</p>';
+    }
+    var archived = inst.solution_breakdown && inst.solution_breakdown.total_objective;
+    if (inst.bks != null && archived && archived !== inst.bks) {
+      html += '<p class="community-note">This BKS is a value reported by the experiments; the solution ' +
+        'that reached it was not archived. The best solution available for download costs ' +
+        formatNum(archived) + '.</p>';
     }
     if (inst.bks_source === 'community') {
       html += '<p class="community-note">Best known solution submitted by <strong>' +

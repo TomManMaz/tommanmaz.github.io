@@ -70,6 +70,9 @@ if not hasattr(_validator_module, "logger"):
 from validator import Validator  # noqa: E402
 from data.instance import Instance as ValidatorInstance  # noqa: E402
 
+sys.path.insert(0, str(REPO_ROOT / "scripts"))
+from apply_lower_bounds import gap_and_status  # noqa: E402
+
 
 class SubmissionError(Exception):
     """Raised for unrecoverable problems (unknown instance, missing files)."""
@@ -100,16 +103,6 @@ def _resolve_instance_name(solution_path: Path, explicit: str | None) -> str:
 
 def _instance_json_path(instance_name: str) -> Path:
     return DOWNLOADS_INSTANCES_DIR / f"{instance_name}.json"
-
-
-def _compute_gap_and_status(bks: float, lower_bound):
-    """Mirror build_instance_data.py: gap = (bks - lb) / bks * 100."""
-    if bks is not None and lower_bound is not None and bks > 0:
-        gap_pct = round((bks - lower_bound) / bks * 100, 2)
-    else:
-        gap_pct = None
-    status = "optimal" if gap_pct is not None and gap_pct == 0.0 else "open"
-    return gap_pct, status
 
 
 def _validate(instance_name: str, solution_path: Path):
@@ -243,7 +236,7 @@ def process_submission(
         return result
 
     # Accepted.
-    gap_pct, status_label = _compute_gap_and_status(objective, entry.get("lower_bound"))
+    gap_pct, status_label = gap_and_status(objective, entry.get("lower_bound"))
     result["status"] = "accepted"
     result["improved"] = True
     result["new_bks"] = objective

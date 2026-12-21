@@ -15,6 +15,8 @@
 
   var loaded = { entry: null, instance: null, label: '' };  // entry is null for an uploaded instance
 
+  var loadToken = 0;  // bumped by every load: a slower, superseded one is ignored
+
   function $(id) { return document.getElementById(id); }
 
   function escapeHtml(str) {
@@ -50,12 +52,16 @@
     });
   }
 
+  // Resolves to true if the instance was loaded and is still the chosen one.
   function loadCollectionInstance(name) {
     var entry = findEntry(name);
+    var token = ++loadToken;
+    $('instance-upload').value = '';
+    $('results-section').hidden = true;
     loaded = { entry: null, instance: null, label: '' };
     if (!entry) {
       setStatus('instance-status', '', '');
-      return Promise.resolve();
+      return Promise.resolve(false);
     }
     setStatus('instance-status', 'Loading ' + name + '…', 'loading');
     return fetch(entry.instance_url)
@@ -64,20 +70,28 @@
         return res.text();
       })
       .then(function (text) {
+        if (token !== loadToken) return false;
         loaded = { entry: entry, instance: core.parseInstance(text), label: name };
         setStatus('instance-status', name + ' loaded: n = ' + entry.n + ', best known value ' + formatNumber(entry.bks) +
           ' (' + entry.status + ').', 'ok');
+        return true;
       })
       .catch(function (err) {
+        if (token !== loadToken) return false;
         setStatus('instance-status', 'Could not load ' + name + ': ' + err.message, 'error');
+        return false;
       });
   }
 
   function loadUploadedInstance(file) {
+    var token = ++loadToken;
+    loaded = { entry: null, instance: null, label: '' };
+    $('instance-select').value = '';
+    $('results-section').hidden = true;
     readFile(file).then(function (text) {
+      if (token !== loadToken) return;
       try {
         loaded = { entry: null, instance: core.parseInstance(text), label: file.name };
-        $('instance-select').value = '';
         setStatus('instance-status', file.name + ' loaded: n = ' + loaded.instance.n + ' (no best known value to compare).', 'ok');
       } catch (err) {
         setStatus('instance-status', file.name + ': ' + err.message, 'error');
@@ -101,7 +115,7 @@
       var name = file.name.replace(/\.[^.]*$/, '').toLowerCase();
       if (findEntry(name) && (!loaded.entry || loaded.entry.name !== name)) {
         $('instance-select').value = name;
-        loadCollectionInstance(name).then(check);
+        loadCollectionInstance(name).then(function (ok) { if (ok) check(); });
       } else if (loaded.instance) {
         check();
       }
