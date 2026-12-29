@@ -310,9 +310,16 @@
     "objective": 109367
   },
   "morningPeak_150_4": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 98605
+    "author": "yangyuwen-bri",
+    "date": "2026-12-29",
+    "objective": 98529,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 98605
+      }
+    ]
   },
   "morningPeak_150_5": {
     "author": "ToukoUrsin",
