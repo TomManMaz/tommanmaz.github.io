@@ -68746,15 +68746,15 @@ window.BDSP_INSTANCES = [
     },
     "lower_bound": 260751,
     "algorithms": {},
-    "bks": 300453,
-    "best_algorithm": "yangyuwen-bri",
+    "bks": 300450,
+    "best_algorithm": "WangYihao-Nik",
     "gap_pct": 13.21,
     "status": "open",
     "bks_source": "community",
-    "submitted_by": "yangyuwen-bri",
+    "submitted_by": "WangYihao-Nik",
     "submitted_at": "2026-12-29",
     "solution_breakdown": {
-      "total_objective": 300453,
+      "total_objective": 300450,
       "feasible": true,
       "num_employees": 221,
       "employees": [
@@ -69085,13 +69085,13 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E27",
           "feasible": true,
-          "objective": 1353,
-          "work_time_paid": 391,
-          "total_time": 451,
+          "objective": 1350,
+          "work_time_paid": 390,
+          "total_time": 450,
           "ride": 0,
           "vehicle_changes": 4,
           "split_shifts": 0,
-          "drive_time": 346,
+          "drive_time": 348,
           "num_legs": 5
         },
         {
@@ -69847,7 +69847,7 @@ window.BDSP_INSTANCES = [
           "ride": 0,
           "vehicle_changes": 3,
           "split_shifts": 0,
-          "drive_time": 334,
+          "drive_time": 332,
           "num_legs": 4
         },
         {
