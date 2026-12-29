@@ -85,9 +85,16 @@
     ]
   },
   "breakMax_250_1": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 308367
+    "author": "WangYihao-Nik",
+    "date": "2026-12-29",
+    "objective": 307921,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 308367
+      }
+    ]
   },
   "breakMax_250_2": {
     "author": "ToukoUrsin",
