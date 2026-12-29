@@ -137,9 +137,16 @@
     ]
   },
   "legMax_250_2": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 301752
+    "author": "yangyuwen-bri",
+    "date": "2026-12-29",
+    "objective": 301694,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 301752
+      }
+    ]
   },
   "legMax_250_3": {
     "author": "yangyuwen-bri",
