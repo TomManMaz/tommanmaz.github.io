@@ -528,9 +528,16 @@
     "objective": 167852
   },
   "morningPeak_250_2": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 115687
+    "author": "WangYihao-Nik",
+    "date": "2026-12-29",
+    "objective": 115671,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 115687
+      }
+    ]
   },
   "morningPeak_250_3": {
     "author": "ToukoUrsin",
