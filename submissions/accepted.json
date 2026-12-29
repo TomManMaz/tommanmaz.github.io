@@ -1,8 +1,15 @@
 {
   "breakMax_150_1": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 196860
+    "author": "yangyuwen-bri",
+    "date": "2026-12-29",
+    "objective": 196735,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 196860
+      }
+    ]
   },
   "breakMax_150_2": {
     "author": "ToukoUrsin",
