@@ -255,9 +255,16 @@
     "objective": 275576
   },
   "gridSpread_250_3": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 290094
+    "author": "yangyuwen-bri",
+    "date": "2026-12-29",
+    "objective": 289252,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 290094
+      }
+    ]
   },
   "gridSpread_250_4": {
     "author": "ToukoUrsin",
