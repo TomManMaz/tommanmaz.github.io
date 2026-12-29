@@ -430,9 +430,16 @@
     "objective": 241139
   },
   "legPeriodMax_250_4": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 208877
+    "author": "WangYihao-Nik",
+    "date": "2026-12-29",
+    "objective": 208656,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 208877
+      }
+    ]
   },
   "legPeriodMax_250_5": {
     "author": "ToukoUrsin",
