@@ -336,9 +336,16 @@
     ]
   },
   "realistic_150_51": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-05",
-    "objective": 249050
+    "author": "yangyuwen-bri",
+    "date": "2026-12-29",
+    "objective": 248925,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-05",
+        "objective": 249050
+      }
+    ]
   },
   "realistic_150_52": {
     "author": "ToukoUrsin",
