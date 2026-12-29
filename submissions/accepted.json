@@ -147,9 +147,16 @@
     "objective": 266124
   },
   "distanceVariation_250_2": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 295648
+    "author": "WangYihao-Nik",
+    "date": "2026-12-29",
+    "objective": 295319,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 295648
+      }
+    ]
   },
   "distanceVariation_250_3": {
     "author": "ToukoUrsin",
