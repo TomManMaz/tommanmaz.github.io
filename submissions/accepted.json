@@ -257,9 +257,16 @@
     "objective": 131968
   },
   "legRegularity_150_4": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 111196
+    "author": "yangyuwen-bri",
+    "date": "2026-12-29",
+    "objective": 111099,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 111196
+      }
+    ]
   },
   "legRegularity_150_5": {
     "author": "ToukoUrsin",
