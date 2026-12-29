@@ -10,9 +10,16 @@
     "objective": 173667
   },
   "breakMax_150_3": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 152113
+    "author": "yangyuwen-bri",
+    "date": "2026-12-29",
+    "objective": 151908,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 152113
+      }
+    ]
   },
   "breakMax_150_4": {
     "author": "ToukoUrsin",
