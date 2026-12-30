@@ -364,9 +364,16 @@
     "objective": 240261
   },
   "gridSpread_250_5": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 294538
+    "author": "WangYihao-Nik",
+    "date": "2026-12-30",
+    "objective": 294473,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 294538
+      }
+    ]
   },
   "legMax_250_1": {
     "author": "WangYihao-Nik",
