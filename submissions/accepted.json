@@ -681,7 +681,14 @@
   "gridSpread_50_3": {
     "author": "v777v",
     "date": "2026-12-30",
-    "objective": 64268
+    "objective": 64257,
+    "previous": [
+      {
+        "author": "v777v",
+        "date": "2026-12-30",
+        "objective": 64268
+      }
+    ]
   },
   "gridSpread_50_4": {
     "author": "v777v",
