@@ -2538,9 +2538,16 @@
     ]
   },
   "shortLeg_50_3": {
-    "author": "v777v",
+    "author": "yangyuwen-bri",
     "date": "2026-12-30",
-    "objective": 52836
+    "objective": 52498,
+    "previous": [
+      {
+        "author": "v777v",
+        "date": "2026-12-30",
+        "objective": 52836
+      }
+    ]
   },
   "shortLeg_50_4": {
     "author": "v777v",
