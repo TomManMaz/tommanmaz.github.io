@@ -98,9 +98,9 @@
     ]
   },
   "breakMax_150_5": {
-    "author": "WangYihao-Nik",
-    "date": "2026-12-29",
-    "objective": 198702,
+    "author": "yangyuwen-bri",
+    "date": "2026-12-30",
+    "objective": 198564,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -116,6 +116,11 @@
         "author": "yangyuwen-bri",
         "date": "2026-12-29",
         "objective": 198990
+      },
+      {
+        "author": "WangYihao-Nik",
+        "date": "2026-12-29",
+        "objective": 198702
       }
     ]
   },
