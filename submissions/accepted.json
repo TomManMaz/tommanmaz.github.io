@@ -255,9 +255,9 @@
     ]
   },
   "breakMax_50_1": {
-    "author": "yangyuwen-bri",
+    "author": "v777v",
     "date": "2026-12-30",
-    "objective": 63125,
+    "objective": 63047,
     "previous": [
       {
         "author": "v777v",
@@ -273,6 +273,11 @@
         "author": "v777v",
         "date": "2026-12-30",
         "objective": 63173
+      },
+      {
+        "author": "yangyuwen-bri",
+        "date": "2026-12-30",
+        "objective": 63125
       }
     ]
   },
