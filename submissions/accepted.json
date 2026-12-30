@@ -451,7 +451,14 @@
   "distanceAvailability_50_4": {
     "author": "v777v",
     "date": "2026-12-30",
-    "objective": 55903
+    "objective": 55852,
+    "previous": [
+      {
+        "author": "v777v",
+        "date": "2026-12-30",
+        "objective": 55903
+      }
+    ]
   },
   "distanceAvailability_50_5": {
     "author": "v777v",
