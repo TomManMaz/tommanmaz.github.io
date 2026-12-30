@@ -1573,9 +1573,16 @@
     ]
   },
   "shortLeg_250_4": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 250819
+    "author": "WangYihao-Nik",
+    "date": "2026-12-30",
+    "objective": 250791,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 250819
+      }
+    ]
   },
   "shortLeg_250_5": {
     "author": "ToukoUrsin",
