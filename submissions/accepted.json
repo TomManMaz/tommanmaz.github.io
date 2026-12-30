@@ -2509,9 +2509,9 @@
     ]
   },
   "shortLeg_250_3": {
-    "author": "yangyuwen-bri",
+    "author": "v777v",
     "date": "2026-12-30",
-    "objective": 292521,
+    "objective": 292332,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -2522,6 +2522,11 @@
         "author": "WangYihao-Nik",
         "date": "2026-12-30",
         "objective": 293577
+      },
+      {
+        "author": "yangyuwen-bri",
+        "date": "2026-12-30",
+        "objective": 292521
       }
     ]
   },
