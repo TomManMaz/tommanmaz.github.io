@@ -2244,9 +2244,16 @@
     ]
   },
   "shortLeg_250_1": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 210121
+    "author": "yangyuwen-bri",
+    "date": "2026-12-30",
+    "objective": 209763,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 210121
+      }
+    ]
   },
   "shortLeg_250_2": {
     "author": "yangyuwen-bri",
