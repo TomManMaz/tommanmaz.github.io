@@ -390,14 +390,19 @@
     ]
   },
   "gridSpread_250_2": {
-    "author": "WangYihao-Nik",
+    "author": "v777v",
     "date": "2026-12-30",
-    "objective": 275535,
+    "objective": 275442,
     "previous": [
       {
         "author": "ToukoUrsin",
         "date": "2026-10-12",
         "objective": 275576
+      },
+      {
+        "author": "WangYihao-Nik",
+        "date": "2026-12-30",
+        "objective": 275535
       }
     ]
   },
