@@ -512,9 +512,9 @@
     ]
   },
   "legMax_250_3": {
-    "author": "WangYihao-Nik",
+    "author": "yangyuwen-bri",
     "date": "2026-12-30",
-    "objective": 220626,
+    "objective": 220522,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -525,6 +525,11 @@
         "author": "yangyuwen-bri",
         "date": "2026-12-29",
         "objective": 220844
+      },
+      {
+        "author": "WangYihao-Nik",
+        "date": "2026-12-30",
+        "objective": 220626
       }
     ]
   },
