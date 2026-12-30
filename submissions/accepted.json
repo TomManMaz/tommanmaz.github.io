@@ -966,14 +966,19 @@
     ]
   },
   "morningPeak_250_4": {
-    "author": "WangYihao-Nik",
+    "author": "v777v",
     "date": "2026-12-30",
-    "objective": 160248,
+    "objective": 160224,
     "previous": [
       {
         "author": "ToukoUrsin",
         "date": "2026-10-12",
         "objective": 160266
+      },
+      {
+        "author": "WangYihao-Nik",
+        "date": "2026-12-30",
+        "objective": 160248
       }
     ]
   },
