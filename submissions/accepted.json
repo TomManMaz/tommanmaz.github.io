@@ -1073,7 +1073,14 @@
   "legPeriodMax_50_4": {
     "author": "v777v",
     "date": "2026-12-30",
-    "objective": 45882
+    "objective": 45881,
+    "previous": [
+      {
+        "author": "v777v",
+        "date": "2026-12-30",
+        "objective": 45882
+      }
+    ]
   },
   "legPeriodMax_50_5": {
     "author": "v777v",
