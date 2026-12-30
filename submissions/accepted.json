@@ -1933,14 +1933,19 @@
     ]
   },
   "shortLeg_250_4": {
-    "author": "WangYihao-Nik",
+    "author": "v777v",
     "date": "2026-12-30",
-    "objective": 250791,
+    "objective": 250767,
     "previous": [
       {
         "author": "ToukoUrsin",
         "date": "2026-10-12",
         "objective": 250819
+      },
+      {
+        "author": "WangYihao-Nik",
+        "date": "2026-12-30",
+        "objective": 250791
       }
     ]
   },
