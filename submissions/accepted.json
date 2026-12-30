@@ -2085,7 +2085,7 @@
   "realistic_90_41": {
     "author": "v777v",
     "date": "2026-12-30",
-    "objective": 148344,
+    "objective": 148242,
     "previous": [
       {
         "author": "v777v",
@@ -2106,6 +2106,11 @@
         "author": "v777v",
         "date": "2026-12-30",
         "objective": 148388
+      },
+      {
+        "author": "v777v",
+        "date": "2026-12-30",
+        "objective": 148344
       }
     ]
   },
