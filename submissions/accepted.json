@@ -495,9 +495,16 @@
     "objective": 104767
   },
   "legRegularity_150_2": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 159325
+    "author": "WangYihao-Nik",
+    "date": "2026-12-30",
+    "objective": 159154,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 159325
+      }
+    ]
   },
   "legRegularity_150_3": {
     "author": "WangYihao-Nik",
