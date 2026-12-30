@@ -1357,9 +1357,9 @@
     "objective": 165674
   },
   "realistic_100_49": {
-    "author": "v777v",
+    "author": "yangyuwen-bri",
     "date": "2026-12-30",
-    "objective": 167156,
+    "objective": 167155,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -1375,6 +1375,11 @@
         "author": "WangYihao-Nik",
         "date": "2026-12-30",
         "objective": 167285
+      },
+      {
+        "author": "v777v",
+        "date": "2026-12-30",
+        "objective": 167156
       }
     ]
   },
