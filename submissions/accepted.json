@@ -2472,9 +2472,9 @@
     ]
   },
   "realistic_90_44": {
-    "author": "yangyuwen-bri",
+    "author": "v777v",
     "date": "2026-12-30",
-    "objective": 147934,
+    "objective": 147933,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -2500,6 +2500,11 @@
         "author": "v777v",
         "date": "2026-12-30",
         "objective": 147941
+      },
+      {
+        "author": "yangyuwen-bri",
+        "date": "2026-12-30",
+        "objective": 147934
       }
     ]
   },
