@@ -670,14 +670,19 @@
     "objective": 49836
   },
   "legMin_250_1": {
-    "author": "WangYihao-Nik",
+    "author": "yangyuwen-bri",
     "date": "2026-12-30",
-    "objective": 223689,
+    "objective": 223526,
     "previous": [
       {
         "author": "ToukoUrsin",
         "date": "2026-10-12",
         "objective": 223867
+      },
+      {
+        "author": "WangYihao-Nik",
+        "date": "2026-12-30",
+        "objective": 223689
       }
     ]
   },
