@@ -863,14 +863,19 @@
     ]
   },
   "legMax_50_2": {
-    "author": "v777v",
+    "author": "yangyuwen-bri",
     "date": "2026-12-30",
-    "objective": 56179,
+    "objective": 56178,
     "previous": [
       {
         "author": "v777v",
         "date": "2026-12-30",
         "objective": 56181
+      },
+      {
+        "author": "v777v",
+        "date": "2026-12-30",
+        "objective": 56179
       }
     ]
   },
