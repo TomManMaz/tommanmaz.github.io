@@ -714,9 +714,16 @@
     ]
   },
   "numStations_250_2": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 277912
+    "author": "WangYihao-Nik",
+    "date": "2026-12-30",
+    "objective": 277872,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 277912
+      }
+    ]
   },
   "numStations_250_3": {
     "author": "WangYihao-Nik",
