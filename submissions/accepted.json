@@ -981,9 +981,9 @@
     "objective": 48020
   },
   "realistic_100_46": {
-    "author": "WangYihao-Nik",
+    "author": "v777v",
     "date": "2026-12-30",
-    "objective": 163992,
+    "objective": 163679,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -994,6 +994,11 @@
         "author": "yangyuwen-bri",
         "date": "2026-12-29",
         "objective": 164064
+      },
+      {
+        "author": "WangYihao-Nik",
+        "date": "2026-12-30",
+        "objective": 163992
       }
     ]
   },
