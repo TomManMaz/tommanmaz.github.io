@@ -1244,7 +1244,14 @@
   "legRegularity_50_5": {
     "author": "v777v",
     "date": "2026-12-30",
-    "objective": 52430
+    "objective": 52421,
+    "previous": [
+      {
+        "author": "v777v",
+        "date": "2026-12-30",
+        "objective": 52430
+      }
+    ]
   },
   "morningPeak_150_1": {
     "author": "yangyuwen-bri",
