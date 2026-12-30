@@ -210,14 +210,19 @@
     ]
   },
   "distanceAvailability_250_3": {
-    "author": "yangyuwen-bri",
-    "date": "2026-12-29",
-    "objective": 254965,
+    "author": "WangYihao-Nik",
+    "date": "2026-12-30",
+    "objective": 254699,
     "previous": [
       {
         "author": "ToukoUrsin",
         "date": "2026-10-12",
         "objective": 255511
+      },
+      {
+        "author": "yangyuwen-bri",
+        "date": "2026-12-29",
+        "objective": 254965
       }
     ]
   },
