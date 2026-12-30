@@ -456,14 +456,19 @@
     ]
   },
   "gridSpread_250_4": {
-    "author": "v777v",
+    "author": "yangyuwen-bri",
     "date": "2026-12-30",
-    "objective": 240229,
+    "objective": 239892,
     "previous": [
       {
         "author": "ToukoUrsin",
         "date": "2026-10-12",
         "objective": 240261
+      },
+      {
+        "author": "v777v",
+        "date": "2026-12-30",
+        "objective": 240229
       }
     ]
   },
