@@ -1056,9 +1056,9 @@
     ]
   },
   "morningPeak_250_4": {
-    "author": "v777v",
+    "author": "yangyuwen-bri",
     "date": "2026-12-30",
-    "objective": 160224,
+    "objective": 160037,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -1069,6 +1069,11 @@
         "author": "WangYihao-Nik",
         "date": "2026-12-30",
         "objective": 160248
+      },
+      {
+        "author": "v777v",
+        "date": "2026-12-30",
+        "objective": 160224
       }
     ]
   },
