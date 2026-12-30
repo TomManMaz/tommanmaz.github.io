@@ -494,9 +494,16 @@
     "objective": 309559
   },
   "legMin_250_4": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 276218
+    "author": "WangYihao-Nik",
+    "date": "2026-12-30",
+    "objective": 276002,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 276218
+      }
+    ]
   },
   "legMin_250_5": {
     "author": "WangYihao-Nik",
