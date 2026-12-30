@@ -176,9 +176,16 @@
     ]
   },
   "breakMax_250_4": {
-    "author": "ToukoUrsin",
-    "date": "2026-10-12",
-    "objective": 335513
+    "author": "WangYihao-Nik",
+    "date": "2026-12-30",
+    "objective": 335326,
+    "previous": [
+      {
+        "author": "ToukoUrsin",
+        "date": "2026-10-12",
+        "objective": 335513
+      }
+    ]
   },
   "breakMax_250_5": {
     "author": "WangYihao-Nik",
