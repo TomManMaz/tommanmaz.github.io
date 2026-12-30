@@ -1760,7 +1760,14 @@
   "realistic_90_43": {
     "author": "v777v",
     "date": "2026-12-30",
-    "objective": 149901
+    "objective": 149875,
+    "previous": [
+      {
+        "author": "v777v",
+        "date": "2026-12-30",
+        "objective": 149901
+      }
+    ]
   },
   "realistic_90_44": {
     "author": "yangyuwen-bri",
