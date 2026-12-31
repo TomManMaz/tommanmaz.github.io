@@ -1254,9 +1254,9 @@
     "objective": 60628
   },
   "legRegularity_150_1": {
-    "author": "yangyuwen-bri",
-    "date": "2026-12-30",
-    "objective": 104703,
+    "author": "WangYihao-Nik",
+    "date": "2026-12-31",
+    "objective": 104687,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -1267,6 +1267,11 @@
         "author": "WangYihao-Nik",
         "date": "2026-12-30",
         "objective": 104745
+      },
+      {
+        "author": "yangyuwen-bri",
+        "date": "2026-12-30",
+        "objective": 104703
       }
     ]
   },
