@@ -1767,9 +1767,9 @@
     ]
   },
   "numStations_250_3": {
-    "author": "yangyuwen-bri",
-    "date": "2026-12-30",
-    "objective": 234205,
+    "author": "WangYihao-Nik",
+    "date": "2026-12-31",
+    "objective": 234202,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -1780,6 +1780,11 @@
         "author": "WangYihao-Nik",
         "date": "2026-12-29",
         "objective": 234456
+      },
+      {
+        "author": "yangyuwen-bri",
+        "date": "2026-12-30",
+        "objective": 234205
       }
     ]
   },
