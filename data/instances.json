@@ -235017,12 +235017,12 @@
         "mean_time": 3576.51
       }
     },
-    "bks": 330386,
-    "best_algorithm": "yangyuwen-bri",
+    "bks": 330380,
+    "best_algorithm": "WangYihao-Nik",
     "gap_pct": 16.49,
     "status": "open",
     "solution_breakdown": {
-      "total_objective": 330386,
+      "total_objective": 330380,
       "feasible": true,
       "num_employees": 258,
       "employees": [
@@ -236073,14 +236073,14 @@
         {
           "employee": "E87",
           "feasible": true,
-          "objective": 1272,
-          "work_time_paid": 394,
-          "total_time": 454,
+          "objective": 1383,
+          "work_time_paid": 421,
+          "total_time": 511,
           "ride": 0,
           "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 295,
-          "num_legs": 8
+          "drive_time": 332,
+          "num_legs": 9
         },
         {
           "employee": "E88",
@@ -236565,14 +236565,14 @@
         {
           "employee": "E128",
           "feasible": true,
-          "objective": 1307,
-          "work_time_paid": 424,
-          "total_time": 459,
+          "objective": 1209,
+          "work_time_paid": 394,
+          "total_time": 421,
           "ride": 0,
           "vehicle_changes": 0,
           "split_shifts": 0,
-          "drive_time": 324,
-          "num_legs": 8
+          "drive_time": 291,
+          "num_legs": 7
         },
         {
           "employee": "E129",
@@ -236721,13 +236721,13 @@
         {
           "employee": "E141",
           "feasible": true,
-          "objective": 1289,
-          "work_time_paid": 396,
-          "total_time": 467,
+          "objective": 1288,
+          "work_time_paid": 390,
+          "total_time": 448,
           "ride": 0,
-          "vehicle_changes": 1,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 284,
+          "drive_time": 275,
           "num_legs": 8
         },
         {
@@ -237081,13 +237081,13 @@
         {
           "employee": "E171",
           "feasible": true,
-          "objective": 1333,
+          "objective": 1293,
           "work_time_paid": 390,
-          "total_time": 441,
+          "total_time": 431,
           "ride": 52,
-          "vehicle_changes": 2,
+          "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 268,
+          "drive_time": 250,
           "num_legs": 7
         },
         {
@@ -237225,14 +237225,14 @@
         {
           "employee": "E183",
           "feasible": true,
-          "objective": 1270,
-          "work_time_paid": 394,
-          "total_time": 452,
+          "objective": 1238,
+          "work_time_paid": 390,
+          "total_time": 428,
           "ride": 0,
           "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 298,
-          "num_legs": 8
+          "drive_time": 285,
+          "num_legs": 7
         },
         {
           "employee": "E184",
@@ -237321,13 +237321,13 @@
         {
           "employee": "E191",
           "feasible": true,
-          "objective": 1322,
+          "objective": 1306,
           "work_time_paid": 390,
-          "total_time": 452,
+          "total_time": 466,
           "ride": 0,
-          "vehicle_changes": 3,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 286,
+          "drive_time": 291,
           "num_legs": 8
         },
         {
@@ -237381,14 +237381,14 @@
         {
           "employee": "E196",
           "feasible": true,
-          "objective": 1274,
-          "work_time_paid": 390,
-          "total_time": 434,
+          "objective": 1344,
+          "work_time_paid": 408,
+          "total_time": 468,
           "ride": 0,
           "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 304,
-          "num_legs": 6
+          "drive_time": 335,
+          "num_legs": 7
         },
         {
           "employee": "E197",
@@ -238125,7 +238125,7 @@
       ]
     },
     "bks_source": "community",
-    "submitted_by": "yangyuwen-bri",
+    "submitted_by": "WangYihao-Nik",
     "submitted_at": "2026-12-31",
     "lower_bound_method": "LB_flow"
   },
