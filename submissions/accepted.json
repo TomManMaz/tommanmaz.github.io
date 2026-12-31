@@ -2017,9 +2017,9 @@
     ]
   },
   "realistic_200_58": {
-    "author": "v777v",
+    "author": "yangyuwen-bri",
     "date": "2026-12-31",
-    "objective": 330387,
+    "objective": 330386,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -2050,6 +2050,11 @@
         "author": "yangyuwen-bri",
         "date": "2026-12-30",
         "objective": 330798
+      },
+      {
+        "author": "v777v",
+        "date": "2026-12-31",
+        "objective": 330387
       }
     ]
   },
