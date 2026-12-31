@@ -496,9 +496,9 @@
     "objective": 56319
   },
   "distanceVariation_250_1": {
-    "author": "yangyuwen-bri",
-    "date": "2026-12-30",
-    "objective": 265189,
+    "author": "WangYihao-Nik",
+    "date": "2026-12-31",
+    "objective": 265143,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -514,6 +514,11 @@
         "author": "v777v",
         "date": "2026-12-30",
         "objective": 265710
+      },
+      {
+        "author": "yangyuwen-bri",
+        "date": "2026-12-30",
+        "objective": 265189
       }
     ]
   },
