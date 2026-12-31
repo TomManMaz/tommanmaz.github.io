@@ -2378,9 +2378,9 @@
     "objective": 135276
   },
   "realistic_80_39": {
-    "author": "v777v",
-    "date": "2026-12-30",
-    "objective": 134977,
+    "author": "yangyuwen-bri",
+    "date": "2026-12-31",
+    "objective": 134968,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -2406,6 +2406,11 @@
         "author": "yangyuwen-bri",
         "date": "2026-12-30",
         "objective": 134983
+      },
+      {
+        "author": "v777v",
+        "date": "2026-12-30",
+        "objective": 134977
       }
     ]
   },
