@@ -1378,9 +1378,9 @@
     ]
   },
   "morningPeak_150_1": {
-    "author": "yangyuwen-bri",
-    "date": "2026-12-30",
-    "objective": 104168,
+    "author": "WangYihao-Nik",
+    "date": "2026-12-31",
+    "objective": 104141,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -1396,6 +1396,11 @@
         "author": "WangYihao-Nik",
         "date": "2026-12-29",
         "objective": 104282
+      },
+      {
+        "author": "yangyuwen-bri",
+        "date": "2026-12-30",
+        "objective": 104168
       }
     ]
   },
