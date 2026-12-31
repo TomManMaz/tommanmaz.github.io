@@ -1883,9 +1883,9 @@
     ]
   },
   "realistic_150_51": {
-    "author": "yangyuwen-bri",
-    "date": "2026-12-30",
-    "objective": 247476,
+    "author": "WangYihao-Nik",
+    "date": "2026-12-31",
+    "objective": 247454,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -1921,6 +1921,11 @@
         "author": "v777v",
         "date": "2026-12-30",
         "objective": 247537
+      },
+      {
+        "author": "yangyuwen-bri",
+        "date": "2026-12-30",
+        "objective": 247476
       }
     ]
   },
