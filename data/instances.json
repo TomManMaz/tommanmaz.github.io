@@ -125951,28 +125951,28 @@
     },
     "lower_bound": 147335,
     "algorithms": {},
-    "bks": 158852,
-    "best_algorithm": "yangyuwen-bri",
+    "bks": 158846,
+    "best_algorithm": "WangYihao-Nik",
     "gap_pct": 7.25,
     "status": "open",
     "bks_source": "community",
-    "submitted_by": "yangyuwen-bri",
-    "submitted_at": "2026-12-30",
+    "submitted_by": "WangYihao-Nik",
+    "submitted_at": "2026-12-31",
     "solution_breakdown": {
-      "total_objective": 158852,
+      "total_objective": 158846,
       "feasible": true,
       "num_employees": 117,
       "employees": [
         {
           "employee": "E0",
           "feasible": true,
-          "objective": 1213,
+          "objective": 1208,
           "work_time_paid": 390,
-          "total_time": 343,
+          "total_time": 338,
           "ride": 0,
           "vehicle_changes": 3,
           "split_shifts": 0,
-          "drive_time": 229,
+          "drive_time": 220,
           "num_legs": 7
         },
         {
@@ -126494,13 +126494,13 @@
         {
           "employee": "E44",
           "feasible": true,
-          "objective": 1369,
+          "objective": 1309,
           "work_time_paid": 390,
           "total_time": 439,
           "ride": 0,
-          "vehicle_changes": 5,
+          "vehicle_changes": 3,
           "split_shifts": 0,
-          "drive_time": 276,
+          "drive_time": 271,
           "num_legs": 9
         },
         {
@@ -126656,7 +126656,7 @@
           "ride": 0,
           "vehicle_changes": 4,
           "split_shifts": 0,
-          "drive_time": 300,
+          "drive_time": 309,
           "num_legs": 10
         },
         {
@@ -126770,13 +126770,13 @@
         {
           "employee": "E67",
           "feasible": true,
-          "objective": 1324,
-          "work_time_paid": 390,
-          "total_time": 454,
+          "objective": 1383,
+          "work_time_paid": 391,
+          "total_time": 451,
           "ride": 0,
-          "vehicle_changes": 3,
+          "vehicle_changes": 5,
           "split_shifts": 0,
-          "drive_time": 292,
+          "drive_time": 297,
           "num_legs": 9
         },
         {
