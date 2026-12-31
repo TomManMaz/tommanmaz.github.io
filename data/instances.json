@@ -238337,12 +238337,12 @@
         "mean_time": 3528.77
       }
     },
-    "bks": 331956,
-    "best_algorithm": "yangyuwen-bri",
-    "gap_pct": 16.64,
+    "bks": 331922,
+    "best_algorithm": "WangYihao-Nik",
+    "gap_pct": 16.63,
     "status": "open",
     "solution_breakdown": {
-      "total_objective": 331956,
+      "total_objective": 331922,
       "feasible": true,
       "num_employees": 266,
       "employees": [
@@ -241073,26 +241073,26 @@
         {
           "employee": "E227",
           "feasible": true,
-          "objective": 1227,
+          "objective": 1255,
           "work_time_paid": 390,
-          "total_time": 417,
+          "total_time": 415,
           "ride": 0,
-          "vehicle_changes": 1,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 290,
-          "num_legs": 6
+          "drive_time": 302,
+          "num_legs": 7
         },
         {
           "employee": "E228",
           "feasible": true,
-          "objective": 1461,
-          "work_time_paid": 447,
-          "total_time": 537,
+          "objective": 1235,
+          "work_time_paid": 390,
+          "total_time": 395,
           "ride": 0,
-          "vehicle_changes": 1,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 376,
-          "num_legs": 9
+          "drive_time": 260,
+          "num_legs": 6
         },
         {
           "employee": "E229",
@@ -241301,14 +241301,14 @@
         {
           "employee": "E246",
           "feasible": true,
-          "objective": 1148,
-          "work_time_paid": 390,
-          "total_time": 338,
+          "objective": 1320,
+          "work_time_paid": 400,
+          "total_time": 460,
           "ride": 0,
-          "vehicle_changes": 1,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 233,
-          "num_legs": 5
+          "drive_time": 322,
+          "num_legs": 7
         },
         {
           "employee": "E247",
@@ -241373,14 +241373,14 @@
         {
           "employee": "E252",
           "feasible": true,
-          "objective": 1291,
+          "objective": 1188,
           "work_time_paid": 390,
-          "total_time": 451,
+          "total_time": 378,
           "ride": 0,
-          "vehicle_changes": 2,
+          "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 266,
-          "num_legs": 7
+          "drive_time": 202,
+          "num_legs": 6
         },
         {
           "employee": "E253",
@@ -241505,14 +241505,14 @@
         {
           "employee": "E263",
           "feasible": true,
-          "objective": 1216,
+          "objective": 1311,
           "work_time_paid": 390,
-          "total_time": 376,
+          "total_time": 471,
           "ride": 0,
           "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 237,
-          "num_legs": 6
+          "drive_time": 316,
+          "num_legs": 7
         },
         {
           "employee": "E264",
@@ -241541,8 +241541,8 @@
       ]
     },
     "bks_source": "community",
-    "submitted_by": "yangyuwen-bri",
-    "submitted_at": "2026-12-30",
+    "submitted_by": "WangYihao-Nik",
+    "submitted_at": "2026-12-31",
     "lower_bound_method": "LB_flow"
   },
   {
