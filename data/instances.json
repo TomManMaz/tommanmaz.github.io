@@ -244905,12 +244905,12 @@
         "mean_time": 3586.44
       }
     },
-    "bks": 418117,
-    "best_algorithm": "yangyuwen-bri",
+    "bks": 418095,
+    "best_algorithm": "WangYihao-Nik",
     "gap_pct": 17.01,
     "status": "open",
     "solution_breakdown": {
-      "total_objective": 418117,
+      "total_objective": 418095,
       "feasible": true,
       "num_employees": 333,
       "employees": [
@@ -246309,14 +246309,14 @@
         {
           "employee": "E116",
           "feasible": true,
-          "objective": 1380,
-          "work_time_paid": 420,
-          "total_time": 510,
+          "objective": 1321,
+          "work_time_paid": 404,
+          "total_time": 453,
           "ride": 0,
-          "vehicle_changes": 1,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 307,
-          "num_legs": 11
+          "drive_time": 348,
+          "num_legs": 12
         },
         {
           "employee": "E117",
@@ -248229,14 +248229,14 @@
         {
           "employee": "E276",
           "feasible": true,
-          "objective": 1267,
-          "work_time_paid": 390,
-          "total_time": 427,
+          "objective": 1304,
+          "work_time_paid": 395,
+          "total_time": 484,
           "ride": 0,
-          "vehicle_changes": 2,
+          "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 325,
-          "num_legs": 11
+          "drive_time": 284,
+          "num_legs": 10
         },
         {
           "employee": "E277",
@@ -248913,8 +248913,8 @@
       ]
     },
     "bks_source": "community",
-    "submitted_by": "yangyuwen-bri",
-    "submitted_at": "2026-12-30",
+    "submitted_by": "WangYihao-Nik",
+    "submitted_at": "2026-12-31",
     "lower_bound_method": "LB_flow"
   },
   {
