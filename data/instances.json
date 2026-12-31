@@ -64384,15 +64384,15 @@
     },
     "lower_bound": 249201,
     "algorithms": {},
-    "bks": 274905,
-    "best_algorithm": "yangyuwen-bri",
+    "bks": 274903,
+    "best_algorithm": "WangYihao-Nik",
     "gap_pct": 9.35,
     "status": "open",
     "bks_source": "community",
-    "submitted_by": "yangyuwen-bri",
-    "submitted_at": "2026-12-30",
+    "submitted_by": "WangYihao-Nik",
+    "submitted_at": "2026-12-31",
     "solution_breakdown": {
-      "total_objective": 274905,
+      "total_objective": 274903,
       "feasible": true,
       "num_employees": 206,
       "employees": [
@@ -65683,11 +65683,11 @@
         {
           "employee": "E107",
           "feasible": true,
-          "objective": 1262,
+          "objective": 1294,
           "work_time_paid": 390,
-          "total_time": 392,
+          "total_time": 394,
           "ride": 0,
-          "vehicle_changes": 3,
+          "vehicle_changes": 4,
           "split_shifts": 0,
           "drive_time": 255,
           "num_legs": 9
@@ -65767,13 +65767,13 @@
         {
           "employee": "E114",
           "feasible": true,
-          "objective": 1323,
+          "objective": 1293,
           "work_time_paid": 390,
           "total_time": 423,
           "ride": 0,
-          "vehicle_changes": 4,
+          "vehicle_changes": 3,
           "split_shifts": 0,
-          "drive_time": 262,
+          "drive_time": 268,
           "num_legs": 9
         },
         {
@@ -65971,13 +65971,13 @@
         {
           "employee": "E131",
           "feasible": true,
-          "objective": 1314,
+          "objective": 1343,
           "work_time_paid": 390,
-          "total_time": 474,
+          "total_time": 473,
           "ride": 0,
-          "vehicle_changes": 2,
+          "vehicle_changes": 3,
           "split_shifts": 0,
-          "drive_time": 317,
+          "drive_time": 311,
           "num_legs": 9
         },
         {
@@ -66163,11 +66163,11 @@
         {
           "employee": "E147",
           "feasible": true,
-          "objective": 2253,
-          "work_time_paid": 534,
-          "total_time": 825,
+          "objective": 2220,
+          "work_time_paid": 533,
+          "total_time": 824,
           "ride": 0,
-          "vehicle_changes": 6,
+          "vehicle_changes": 5,
           "split_shifts": 1,
           "drive_time": 423,
           "num_legs": 13
