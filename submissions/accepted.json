@@ -1923,9 +1923,9 @@
     ]
   },
   "realistic_200_56": {
-    "author": "yangyuwen-bri",
-    "date": "2026-12-30",
-    "objective": 334418,
+    "author": "WangYihao-Nik",
+    "date": "2026-12-31",
+    "objective": 334398,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -1961,6 +1961,11 @@
         "author": "WangYihao-Nik",
         "date": "2026-12-30",
         "objective": 334465
+      },
+      {
+        "author": "yangyuwen-bri",
+        "date": "2026-12-30",
+        "objective": 334418
       }
     ]
   },
