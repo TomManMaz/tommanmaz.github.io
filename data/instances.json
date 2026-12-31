@@ -158946,15 +158946,15 @@
     },
     "lower_bound": 244450,
     "algorithms": {},
-    "bks": 264944,
-    "best_algorithm": "yangyuwen-bri",
-    "gap_pct": 7.74,
+    "bks": 264943,
+    "best_algorithm": "WangYihao-Nik",
+    "gap_pct": 7.73,
     "status": "open",
     "bks_source": "community",
-    "submitted_by": "yangyuwen-bri",
-    "submitted_at": "2026-12-30",
+    "submitted_by": "WangYihao-Nik",
+    "submitted_at": "2026-12-31",
     "solution_breakdown": {
-      "total_objective": 264944,
+      "total_objective": 264943,
       "feasible": true,
       "num_employees": 198,
       "employees": [
@@ -159045,13 +159045,13 @@
         {
           "employee": "E7",
           "feasible": true,
-          "objective": 1330,
+          "objective": 1329,
           "work_time_paid": 390,
-          "total_time": 430,
+          "total_time": 429,
           "ride": 0,
           "vehicle_changes": 4,
           "split_shifts": 0,
-          "drive_time": 252,
+          "drive_time": 258,
           "num_legs": 9
         },
         {
@@ -160083,7 +160083,7 @@
           "ride": 0,
           "vehicle_changes": 4,
           "split_shifts": 0,
-          "drive_time": 291,
+          "drive_time": 285,
           "num_legs": 9
         },
         {
