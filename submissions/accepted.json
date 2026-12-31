@@ -1052,9 +1052,9 @@
     "objective": 46254
   },
   "legPeriodMax_250_1": {
-    "author": "yangyuwen-bri",
-    "date": "2026-12-30",
-    "objective": 220099,
+    "author": "WangYihao-Nik",
+    "date": "2026-12-31",
+    "objective": 220030,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -1065,6 +1065,11 @@
         "author": "WangYihao-Nik",
         "date": "2026-12-30",
         "objective": 220645
+      },
+      {
+        "author": "yangyuwen-bri",
+        "date": "2026-12-30",
+        "objective": 220099
       }
     ]
   },
