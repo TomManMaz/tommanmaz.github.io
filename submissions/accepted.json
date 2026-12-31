@@ -2170,9 +2170,9 @@
     ]
   },
   "realistic_250_62": {
-    "author": "yangyuwen-bri",
-    "date": "2026-12-30",
-    "objective": 417932,
+    "author": "v777v",
+    "date": "2026-12-31",
+    "objective": 417930,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -2208,6 +2208,11 @@
         "author": "YBaumann",
         "date": "2026-12-30",
         "objective": 417945
+      },
+      {
+        "author": "yangyuwen-bri",
+        "date": "2026-12-30",
+        "objective": 417932
       }
     ]
   },
