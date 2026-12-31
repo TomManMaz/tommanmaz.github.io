@@ -270609,15 +270609,15 @@ window.BDSP_INSTANCES = [
     },
     "lower_bound": 166496,
     "algorithms": {},
-    "bks": 172900,
-    "best_algorithm": "yangyuwen-bri",
+    "bks": 172885,
+    "best_algorithm": "WangYihao-Nik",
     "gap_pct": 3.7,
     "status": "open",
     "bks_source": "community",
-    "submitted_by": "yangyuwen-bri",
-    "submitted_at": "2026-12-30",
+    "submitted_by": "WangYihao-Nik",
+    "submitted_at": "2026-12-31",
     "solution_breakdown": {
-      "total_objective": 172900,
+      "total_objective": 172885,
       "feasible": true,
       "num_employees": 125,
       "employees": [
@@ -270636,14 +270636,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E1",
           "feasible": true,
-          "objective": 1470,
-          "work_time_paid": 410,
-          "total_time": 500,
+          "objective": 1378,
+          "work_time_paid": 390,
+          "total_time": 448,
           "ride": 0,
           "vehicle_changes": 5,
           "split_shifts": 0,
-          "drive_time": 137,
-          "num_legs": 15
+          "drive_time": 128,
+          "num_legs": 14
         },
         {
           "employee": "E2",
@@ -270756,14 +270756,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E11",
           "feasible": true,
-          "objective": 1344,
-          "work_time_paid": 390,
-          "total_time": 444,
+          "objective": 1458,
+          "work_time_paid": 406,
+          "total_time": 496,
           "ride": 0,
-          "vehicle_changes": 4,
+          "vehicle_changes": 5,
           "split_shifts": 0,
-          "drive_time": 128,
-          "num_legs": 13
+          "drive_time": 143,
+          "num_legs": 15
         },
         {
           "employee": "E12",
@@ -270852,14 +270852,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E19",
           "feasible": true,
-          "objective": 1456,
+          "objective": 1419,
           "work_time_paid": 390,
-          "total_time": 466,
+          "total_time": 459,
           "ride": 0,
-          "vehicle_changes": 7,
+          "vehicle_changes": 6,
           "split_shifts": 0,
-          "drive_time": 135,
-          "num_legs": 15
+          "drive_time": 129,
+          "num_legs": 14
         },
         {
           "employee": "E20",
