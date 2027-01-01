@@ -3155,9 +3155,9 @@
     ]
   },
   "shortLeg_150_2": {
-    "author": "WangYihao-Nik",
-    "date": "2026-12-31",
-    "objective": 133256,
+    "author": "yangyuwen-bri",
+    "date": "2027-01-01",
+    "objective": 133227,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -3183,6 +3183,11 @@
         "author": "yangyuwen-bri",
         "date": "2026-12-30",
         "objective": 133293
+      },
+      {
+        "author": "WangYihao-Nik",
+        "date": "2026-12-31",
+        "objective": 133256
       }
     ]
   },
