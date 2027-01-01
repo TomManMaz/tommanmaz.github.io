@@ -261281,14 +261281,14 @@ window.BDSP_INSTANCES = [
         "mean_time": 3592.08
       }
     },
-    "bks": 415512,
-    "best_algorithm": "WangYihao-Nik",
-    "gap_pct": 16.18,
+    "bks": 415297,
+    "best_algorithm": "yangyuwen-bri",
+    "gap_pct": 16.14,
     "status": "open",
     "solution_breakdown": {
-      "total_objective": 415512,
+      "total_objective": 415297,
       "feasible": true,
-      "num_employees": 318,
+      "num_employees": 317,
       "employees": [
         {
           "employee": "E0",
@@ -261329,14 +261329,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E3",
           "feasible": true,
-          "objective": 1116,
+          "objective": 1108,
           "work_time_paid": 390,
-          "total_time": 285,
+          "total_time": 277,
           "ride": 21,
           "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 198,
-          "num_legs": 4
+          "drive_time": 188,
+          "num_legs": 5
         },
         {
           "employee": "E4",
@@ -261389,13 +261389,13 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E8",
           "feasible": true,
-          "objective": 1115,
+          "objective": 1010,
           "work_time_paid": 390,
-          "total_time": 284,
-          "ride": 21,
-          "vehicle_changes": 1,
+          "total_time": 230,
+          "ride": 0,
+          "vehicle_changes": 0,
           "split_shifts": 0,
-          "drive_time": 180,
+          "drive_time": 133,
           "num_legs": 5
         },
         {
@@ -261425,26 +261425,26 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E11",
           "feasible": true,
-          "objective": 1010,
+          "objective": 1115,
           "work_time_paid": 390,
-          "total_time": 230,
-          "ride": 0,
-          "vehicle_changes": 0,
+          "total_time": 284,
+          "ride": 21,
+          "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 133,
+          "drive_time": 180,
           "num_legs": 5
         },
         {
           "employee": "E12",
           "feasible": true,
-          "objective": 1251,
+          "objective": 1025,
           "work_time_paid": 390,
-          "total_time": 411,
+          "total_time": 215,
           "ride": 0,
-          "vehicle_changes": 2,
+          "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 278,
-          "num_legs": 8
+          "drive_time": 138,
+          "num_legs": 4
         },
         {
           "employee": "E13",
@@ -261461,13 +261461,13 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E14",
           "feasible": true,
-          "objective": 1225,
+          "objective": 1127,
           "work_time_paid": 390,
-          "total_time": 300,
-          "ride": 85,
+          "total_time": 250,
+          "ride": 37,
           "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 137,
+          "drive_time": 127,
           "num_legs": 5
         },
         {
@@ -261557,25 +261557,25 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E22",
           "feasible": true,
-          "objective": 1290,
+          "objective": 1252,
           "work_time_paid": 390,
-          "total_time": 480,
+          "total_time": 472,
           "ride": 0,
-          "vehicle_changes": 1,
+          "vehicle_changes": 0,
           "split_shifts": 0,
-          "drive_time": 307,
-          "num_legs": 7
+          "drive_time": 301,
+          "num_legs": 6
         },
         {
           "employee": "E23",
           "feasible": true,
-          "objective": 1183,
+          "objective": 1198,
           "work_time_paid": 390,
-          "total_time": 332,
+          "total_time": 347,
           "ride": 41,
           "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 208,
+          "drive_time": 255,
           "num_legs": 5
         },
         {
@@ -261701,14 +261701,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E34",
           "feasible": true,
-          "objective": 1164,
+          "objective": 1026,
           "work_time_paid": 390,
-          "total_time": 333,
+          "total_time": 195,
           "ride": 21,
           "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 257,
-          "num_legs": 5
+          "drive_time": 132,
+          "num_legs": 3
         },
         {
           "employee": "E35",
@@ -261881,14 +261881,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E49",
           "feasible": true,
-          "objective": 1307,
-          "work_time_paid": 390,
-          "total_time": 440,
+          "objective": 1356,
+          "work_time_paid": 393,
+          "total_time": 483,
           "ride": 27,
           "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 277,
-          "num_legs": 10
+          "drive_time": 303,
+          "num_legs": 9
         },
         {
           "employee": "E50",
@@ -261905,14 +261905,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E51",
           "feasible": true,
-          "objective": 928,
+          "objective": 1294,
           "work_time_paid": 390,
-          "total_time": 148,
-          "ride": 0,
-          "vehicle_changes": 0,
+          "total_time": 457,
+          "ride": 27,
+          "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 99,
-          "num_legs": 3
+          "drive_time": 279,
+          "num_legs": 7
         },
         {
           "employee": "E52",
@@ -262025,14 +262025,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E61",
           "feasible": true,
-          "objective": 929,
-          "work_time_paid": 390,
-          "total_time": 149,
+          "objective": 1269,
+          "work_time_paid": 393,
+          "total_time": 393,
           "ride": 0,
-          "vehicle_changes": 0,
+          "vehicle_changes": 3,
           "split_shifts": 0,
-          "drive_time": 100,
-          "num_legs": 3
+          "drive_time": 269,
+          "num_legs": 8
         },
         {
           "employee": "E62",
@@ -262085,14 +262085,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E66",
           "feasible": true,
-          "objective": 1316,
-          "work_time_paid": 390,
-          "total_time": 446,
+          "objective": 1347,
+          "work_time_paid": 402,
+          "total_time": 483,
           "ride": 0,
-          "vehicle_changes": 3,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 305,
-          "num_legs": 8
+          "drive_time": 327,
+          "num_legs": 7
         },
         {
           "employee": "E67",
@@ -262121,14 +262121,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E69",
           "feasible": true,
-          "objective": 1347,
-          "work_time_paid": 402,
-          "total_time": 483,
+          "objective": 1316,
+          "work_time_paid": 390,
+          "total_time": 446,
           "ride": 0,
-          "vehicle_changes": 2,
+          "vehicle_changes": 3,
           "split_shifts": 0,
-          "drive_time": 323,
-          "num_legs": 7
+          "drive_time": 301,
+          "num_legs": 8
         },
         {
           "employee": "E70",
@@ -262205,37 +262205,37 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E76",
           "feasible": true,
-          "objective": 1280,
+          "objective": 981,
           "work_time_paid": 390,
-          "total_time": 413,
-          "ride": 27,
-          "vehicle_changes": 2,
+          "total_time": 171,
+          "ride": 0,
+          "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 228,
-          "num_legs": 8
+          "drive_time": 130,
+          "num_legs": 3
         },
         {
           "employee": "E77",
           "feasible": true,
-          "objective": 1293,
-          "work_time_paid": 400,
-          "total_time": 442,
-          "ride": 21,
+          "objective": 1127,
+          "work_time_paid": 390,
+          "total_time": 232,
+          "ride": 85,
           "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 311,
-          "num_legs": 7
+          "drive_time": 102,
+          "num_legs": 3
         },
         {
           "employee": "E78",
           "feasible": true,
-          "objective": 1348,
-          "work_time_paid": 395,
-          "total_time": 448,
+          "objective": 1397,
+          "work_time_paid": 399,
+          "total_time": 489,
           "ride": 50,
           "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 307,
+          "drive_time": 304,
           "num_legs": 9
         },
         {
@@ -262253,14 +262253,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E80",
           "feasible": true,
-          "objective": 1281,
-          "work_time_paid": 390,
-          "total_time": 444,
-          "ride": 27,
-          "vehicle_changes": 1,
+          "objective": 1368,
+          "work_time_paid": 406,
+          "total_time": 496,
+          "ride": 0,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 268,
-          "num_legs": 7
+          "drive_time": 304,
+          "num_legs": 10
         },
         {
           "employee": "E81",
@@ -262301,14 +262301,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E84",
           "feasible": true,
-          "objective": 1344,
-          "work_time_paid": 390,
-          "total_time": 453,
+          "objective": 1376,
+          "work_time_paid": 401,
+          "total_time": 463,
           "ride": 21,
           "vehicle_changes": 3,
           "split_shifts": 0,
-          "drive_time": 294,
-          "num_legs": 7
+          "drive_time": 292,
+          "num_legs": 8
         },
         {
           "employee": "E85",
@@ -262349,38 +262349,38 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E88",
           "feasible": true,
-          "objective": 1248,
+          "objective": 1325,
           "work_time_paid": 390,
-          "total_time": 417,
-          "ride": 21,
-          "vehicle_changes": 1,
+          "total_time": 433,
+          "ride": 52,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 273,
-          "num_legs": 8
+          "drive_time": 263,
+          "num_legs": 9
         },
         {
           "employee": "E89",
           "feasible": true,
-          "objective": 1287,
+          "objective": 1280,
           "work_time_paid": 390,
-          "total_time": 447,
-          "ride": 0,
+          "total_time": 413,
+          "ride": 27,
           "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 318,
+          "drive_time": 228,
           "num_legs": 8
         },
         {
           "employee": "E90",
           "feasible": true,
-          "objective": 1419,
-          "work_time_paid": 433,
-          "total_time": 523,
+          "objective": 1260,
+          "work_time_paid": 396,
+          "total_time": 438,
           "ride": 0,
           "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 337,
-          "num_legs": 8
+          "drive_time": 311,
+          "num_legs": 7
         },
         {
           "employee": "E91",
@@ -262481,13 +262481,13 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E99",
           "feasible": true,
-          "objective": 1293,
-          "work_time_paid": 391,
-          "total_time": 481,
+          "objective": 1237,
+          "work_time_paid": 390,
+          "total_time": 427,
           "ride": 0,
           "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 320,
+          "drive_time": 343,
           "num_legs": 8
         },
         {
@@ -262529,14 +262529,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E103",
           "feasible": true,
-          "objective": 1377,
-          "work_time_paid": 399,
-          "total_time": 489,
+          "objective": 1391,
+          "work_time_paid": 415,
+          "total_time": 501,
           "ride": 0,
-          "vehicle_changes": 3,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 293,
-          "num_legs": 11
+          "drive_time": 326,
+          "num_legs": 10
         },
         {
           "employee": "E104",
@@ -262601,14 +262601,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E109",
           "feasible": true,
-          "objective": 1308,
-          "work_time_paid": 390,
-          "total_time": 447,
+          "objective": 1378,
+          "work_time_paid": 403,
+          "total_time": 491,
           "ride": 21,
           "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 299,
-          "num_legs": 7
+          "drive_time": 308,
+          "num_legs": 9
         },
         {
           "employee": "E110",
@@ -262625,14 +262625,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E111",
           "feasible": true,
-          "objective": 1229,
+          "objective": 1297,
           "work_time_paid": 390,
-          "total_time": 379,
+          "total_time": 447,
           "ride": 40,
           "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 250,
-          "num_legs": 5
+          "drive_time": 294,
+          "num_legs": 6
         },
         {
           "employee": "E112",
@@ -262697,14 +262697,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E117",
           "feasible": true,
-          "objective": 2043,
-          "work_time_paid": 457,
-          "total_time": 829,
-          "ride": 0,
-          "vehicle_changes": 4,
-          "split_shifts": 1,
-          "drive_time": 387,
-          "num_legs": 9
+          "objective": 1473,
+          "work_time_paid": 424,
+          "total_time": 514,
+          "ride": 21,
+          "vehicle_changes": 3,
+          "split_shifts": 0,
+          "drive_time": 347,
+          "num_legs": 8
         },
         {
           "employee": "E118",
@@ -262769,14 +262769,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E123",
           "feasible": true,
-          "objective": 981,
+          "objective": 1287,
           "work_time_paid": 390,
-          "total_time": 171,
+          "total_time": 447,
           "ride": 0,
-          "vehicle_changes": 1,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 130,
-          "num_legs": 3
+          "drive_time": 318,
+          "num_legs": 8
         },
         {
           "employee": "E124",
@@ -262829,26 +262829,26 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E128",
           "feasible": true,
-          "objective": 963,
+          "objective": 1189,
           "work_time_paid": 390,
-          "total_time": 183,
-          "ride": 0,
-          "vehicle_changes": 0,
+          "total_time": 358,
+          "ride": 21,
+          "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 130,
-          "num_legs": 3
+          "drive_time": 255,
+          "num_legs": 6
         },
         {
           "employee": "E129",
           "feasible": true,
-          "objective": 946,
-          "work_time_paid": 390,
-          "total_time": 136,
-          "ride": 0,
-          "vehicle_changes": 1,
+          "objective": 1314,
+          "work_time_paid": 395,
+          "total_time": 437,
+          "ride": 27,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 100,
-          "num_legs": 2
+          "drive_time": 300,
+          "num_legs": 6
         },
         {
           "employee": "E130",
@@ -262889,13 +262889,13 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E133",
           "feasible": true,
-          "objective": 1370,
+          "objective": 1344,
           "work_time_paid": 390,
-          "total_time": 470,
+          "total_time": 474,
           "ride": 0,
-          "vehicle_changes": 4,
+          "vehicle_changes": 3,
           "split_shifts": 0,
-          "drive_time": 321,
+          "drive_time": 311,
           "num_legs": 9
         },
         {
@@ -262949,14 +262949,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E138",
           "feasible": true,
-          "objective": 1287,
-          "work_time_paid": 393,
-          "total_time": 471,
+          "objective": 1233,
+          "work_time_paid": 390,
+          "total_time": 423,
           "ride": 0,
           "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 334,
-          "num_legs": 9
+          "drive_time": 296,
+          "num_legs": 8
         },
         {
           "employee": "E139",
@@ -262973,13 +262973,13 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E140",
           "feasible": true,
-          "objective": 1278,
-          "work_time_paid": 390,
-          "total_time": 447,
+          "objective": 1359,
+          "work_time_paid": 398,
+          "total_time": 482,
           "ride": 21,
-          "vehicle_changes": 1,
+          "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 297,
+          "drive_time": 310,
           "num_legs": 9
         },
         {
@@ -263021,26 +263021,26 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E144",
           "feasible": true,
-          "objective": 1399,
-          "work_time_paid": 390,
-          "total_time": 480,
-          "ride": 79,
-          "vehicle_changes": 2,
+          "objective": 1447,
+          "work_time_paid": 394,
+          "total_time": 484,
+          "ride": 85,
+          "vehicle_changes": 3,
           "split_shifts": 0,
-          "drive_time": 236,
-          "num_legs": 8
+          "drive_time": 241,
+          "num_legs": 9
         },
         {
           "employee": "E145",
           "feasible": true,
-          "objective": 1340,
-          "work_time_paid": 392,
-          "total_time": 475,
-          "ride": 21,
+          "objective": 1385,
+          "work_time_paid": 405,
+          "total_time": 488,
+          "ride": 27,
           "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 301,
-          "num_legs": 9
+          "drive_time": 325,
+          "num_legs": 7
         },
         {
           "employee": "E146",
@@ -263057,13 +263057,13 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E147",
           "feasible": true,
-          "objective": 1975,
-          "work_time_paid": 437,
-          "total_time": 810,
+          "objective": 1266,
+          "work_time_paid": 390,
+          "total_time": 435,
           "ride": 21,
-          "vehicle_changes": 3,
-          "split_shifts": 1,
-          "drive_time": 323,
+          "vehicle_changes": 1,
+          "split_shifts": 0,
+          "drive_time": 265,
           "num_legs": 10
         },
         {
@@ -263129,50 +263129,50 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E153",
           "feasible": true,
-          "objective": 2202,
-          "work_time_paid": 536,
-          "total_time": 830,
+          "objective": 2028,
+          "work_time_paid": 467,
+          "total_time": 824,
           "ride": 0,
-          "vehicle_changes": 4,
+          "vehicle_changes": 3,
           "split_shifts": 1,
-          "drive_time": 446,
-          "num_legs": 10
+          "drive_time": 355,
+          "num_legs": 8
         },
         {
           "employee": "E154",
           "feasible": true,
-          "objective": 1342,
+          "objective": 1876,
           "work_time_paid": 390,
-          "total_time": 475,
-          "ride": 27,
+          "total_time": 835,
+          "ride": 21,
           "vehicle_changes": 2,
-          "split_shifts": 0,
-          "drive_time": 266,
+          "split_shifts": 1,
+          "drive_time": 277,
           "num_legs": 9
         },
         {
           "employee": "E155",
           "feasible": true,
-          "objective": 1337,
-          "work_time_paid": 398,
-          "total_time": 481,
+          "objective": 1307,
+          "work_time_paid": 404,
+          "total_time": 469,
           "ride": 0,
-          "vehicle_changes": 2,
+          "vehicle_changes": 1,
           "split_shifts": 0,
-          "drive_time": 336,
-          "num_legs": 8
+          "drive_time": 305,
+          "num_legs": 9
         },
         {
           "employee": "E156",
           "feasible": true,
-          "objective": 1922,
-          "work_time_paid": 458,
-          "total_time": 796,
+          "objective": 2030,
+          "work_time_paid": 502,
+          "total_time": 816,
           "ride": 0,
           "vehicle_changes": 1,
           "split_shifts": 1,
-          "drive_time": 415,
-          "num_legs": 8
+          "drive_time": 429,
+          "num_legs": 11
         },
         {
           "employee": "E157",
@@ -263213,14 +263213,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E160",
           "feasible": true,
-          "objective": 2092,
-          "work_time_paid": 497,
-          "total_time": 828,
+          "objective": 1999,
+          "work_time_paid": 475,
+          "total_time": 809,
           "ride": 0,
-          "vehicle_changes": 3,
+          "vehicle_changes": 2,
           "split_shifts": 1,
-          "drive_time": 422,
-          "num_legs": 11
+          "drive_time": 391,
+          "num_legs": 12
         },
         {
           "employee": "E161",
@@ -263237,42 +263237,6 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E162",
           "feasible": true,
-          "objective": 1365,
-          "work_time_paid": 405,
-          "total_time": 495,
-          "ride": 0,
-          "vehicle_changes": 2,
-          "split_shifts": 0,
-          "drive_time": 309,
-          "num_legs": 9
-        },
-        {
-          "employee": "E163",
-          "feasible": true,
-          "objective": 2009,
-          "work_time_paid": 460,
-          "total_time": 819,
-          "ride": 0,
-          "vehicle_changes": 3,
-          "split_shifts": 1,
-          "drive_time": 362,
-          "num_legs": 8
-        },
-        {
-          "employee": "E164",
-          "feasible": true,
-          "objective": 1269,
-          "work_time_paid": 406,
-          "total_time": 427,
-          "ride": 0,
-          "vehicle_changes": 1,
-          "split_shifts": 0,
-          "drive_time": 287,
-          "num_legs": 8
-        },
-        {
-          "employee": "E165",
-          "feasible": true,
           "objective": 1350,
           "work_time_paid": 390,
           "total_time": 480,
@@ -263283,40 +263247,76 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E166",
+          "employee": "E163",
           "feasible": true,
-          "objective": 1325,
-          "work_time_paid": 390,
-          "total_time": 433,
-          "ride": 52,
+          "objective": 2183,
+          "work_time_paid": 529,
+          "total_time": 825,
+          "ride": 0,
+          "vehicle_changes": 4,
+          "split_shifts": 1,
+          "drive_time": 453,
+          "num_legs": 10
+        },
+        {
+          "employee": "E164",
+          "feasible": true,
+          "objective": 2017,
+          "work_time_paid": 438,
+          "total_time": 823,
+          "ride": 18,
+          "vehicle_changes": 4,
+          "split_shifts": 1,
+          "drive_time": 332,
+          "num_legs": 9
+        },
+        {
+          "employee": "E165",
+          "feasible": true,
+          "objective": 1365,
+          "work_time_paid": 405,
+          "total_time": 495,
+          "ride": 0,
           "vehicle_changes": 2,
           "split_shifts": 0,
-          "drive_time": 263,
+          "drive_time": 309,
           "num_legs": 9
+        },
+        {
+          "employee": "E166",
+          "feasible": true,
+          "objective": 1248,
+          "work_time_paid": 390,
+          "total_time": 417,
+          "ride": 21,
+          "vehicle_changes": 1,
+          "split_shifts": 0,
+          "drive_time": 273,
+          "num_legs": 8
         },
         {
           "employee": "E167",
           "feasible": true,
-          "objective": 1841,
-          "work_time_paid": 427,
-          "total_time": 807,
+          "objective": 1838,
+          "work_time_paid": 411,
+          "total_time": 806,
           "ride": 0,
-          "vehicle_changes": 0,
+          "vehicle_changes": 1,
           "split_shifts": 1,
-          "drive_time": 332,
-          "num_legs": 12
+          "drive_time": 349,
+          "num_legs": 8
         },
         {
           "employee": "E168",
           "feasible": true,
-          "objective": 2001,
-          "work_time_paid": 450,
-          "total_time": 801,
+          "objective": 1815,
+          "work_time_paid": 391,
+          "total_time": 793,
           "ride": 0,
-          "vehicle_changes": 4,
+          "vehicle_changes": 2,
           "split_shifts": 1,
-          "drive_time": 386,
-          "num_legs": 9
+          "drive_time": 328,
+          "num_legs": 8
         },
         {
           "employee": "E169",
@@ -263405,13 +263405,13 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E176",
           "feasible": true,
-          "objective": 1868,
-          "work_time_paid": 390,
-          "total_time": 818,
-          "ride": 0,
-          "vehicle_changes": 3,
+          "objective": 1849,
+          "work_time_paid": 396,
+          "total_time": 796,
+          "ride": 21,
+          "vehicle_changes": 2,
           "split_shifts": 1,
-          "drive_time": 281,
+          "drive_time": 296,
           "num_legs": 9
         },
         {
@@ -263429,14 +263429,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E178",
           "feasible": true,
-          "objective": 2005,
-          "work_time_paid": 464,
-          "total_time": 837,
+          "objective": 2096,
+          "work_time_paid": 505,
+          "total_time": 816,
           "ride": 0,
-          "vehicle_changes": 2,
+          "vehicle_changes": 3,
           "split_shifts": 1,
-          "drive_time": 408,
-          "num_legs": 9
+          "drive_time": 416,
+          "num_legs": 10
         },
         {
           "employee": "E179",
@@ -263453,14 +263453,14 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E180",
           "feasible": true,
-          "objective": 2028,
-          "work_time_paid": 424,
-          "total_time": 829,
-          "ride": 21,
-          "vehicle_changes": 5,
+          "objective": 1965,
+          "work_time_paid": 438,
+          "total_time": 819,
+          "ride": 0,
+          "vehicle_changes": 3,
           "split_shifts": 1,
-          "drive_time": 350,
-          "num_legs": 10
+          "drive_time": 395,
+          "num_legs": 9
         },
         {
           "employee": "E181",
@@ -263477,26 +263477,26 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E182",
           "feasible": true,
-          "objective": 2121,
-          "work_time_paid": 504,
-          "total_time": 813,
+          "objective": 2058,
+          "work_time_paid": 468,
+          "total_time": 792,
           "ride": 0,
-          "vehicle_changes": 4,
+          "vehicle_changes": 5,
           "split_shifts": 1,
-          "drive_time": 413,
+          "drive_time": 393,
           "num_legs": 10
         },
         {
           "employee": "E183",
           "feasible": true,
-          "objective": 1968,
-          "work_time_paid": 417,
-          "total_time": 816,
-          "ride": 18,
-          "vehicle_changes": 4,
+          "objective": 1876,
+          "work_time_paid": 402,
+          "total_time": 802,
+          "ride": 0,
+          "vehicle_changes": 3,
           "split_shifts": 1,
-          "drive_time": 332,
-          "num_legs": 9
+          "drive_time": 340,
+          "num_legs": 8
         },
         {
           "employee": "E184",
@@ -263513,25 +263513,25 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E185",
           "feasible": true,
-          "objective": 1348,
-          "work_time_paid": 397,
-          "total_time": 457,
-          "ride": 37,
-          "vehicle_changes": 2,
-          "split_shifts": 0,
-          "drive_time": 296,
-          "num_legs": 8
+          "objective": 2007,
+          "work_time_paid": 423,
+          "total_time": 840,
+          "ride": 21,
+          "vehicle_changes": 4,
+          "split_shifts": 1,
+          "drive_time": 345,
+          "num_legs": 9
         },
         {
           "employee": "E186",
           "feasible": true,
-          "objective": 1967,
-          "work_time_paid": 456,
-          "total_time": 788,
-          "ride": 27,
-          "vehicle_changes": 2,
+          "objective": 1899,
+          "work_time_paid": 420,
+          "total_time": 789,
+          "ride": 0,
+          "vehicle_changes": 3,
           "split_shifts": 1,
-          "drive_time": 351,
+          "drive_time": 361,
           "num_legs": 8
         },
         {
@@ -263549,18 +263549,6 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E188",
           "feasible": true,
-          "objective": 1856,
-          "work_time_paid": 420,
-          "total_time": 776,
-          "ride": 0,
-          "vehicle_changes": 2,
-          "split_shifts": 1,
-          "drive_time": 343,
-          "num_legs": 9
-        },
-        {
-          "employee": "E189",
-          "feasible": true,
           "objective": 2067,
           "work_time_paid": 460,
           "total_time": 826,
@@ -263571,7 +263559,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 10
         },
         {
-          "employee": "E190",
+          "employee": "E189",
           "feasible": true,
           "objective": 1957,
           "work_time_paid": 465,
@@ -263583,7 +263571,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E191",
+          "employee": "E190",
           "feasible": true,
           "objective": 1936,
           "work_time_paid": 406,
@@ -263592,6 +263580,18 @@ window.BDSP_INSTANCES = [
           "vehicle_changes": 4,
           "split_shifts": 1,
           "drive_time": 318,
+          "num_legs": 10
+        },
+        {
+          "employee": "E191",
+          "feasible": true,
+          "objective": 1901,
+          "work_time_paid": 445,
+          "total_time": 771,
+          "ride": 0,
+          "vehicle_changes": 2,
+          "split_shifts": 1,
+          "drive_time": 358,
           "num_legs": 10
         },
         {
@@ -263633,18 +263633,6 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E195",
           "feasible": true,
-          "objective": 1319,
-          "work_time_paid": 390,
-          "total_time": 479,
-          "ride": 0,
-          "vehicle_changes": 2,
-          "split_shifts": 0,
-          "drive_time": 335,
-          "num_legs": 8
-        },
-        {
-          "employee": "E196",
-          "feasible": true,
           "objective": 1335,
           "work_time_paid": 405,
           "total_time": 495,
@@ -263653,6 +263641,18 @@ window.BDSP_INSTANCES = [
           "split_shifts": 0,
           "drive_time": 330,
           "num_legs": 9
+        },
+        {
+          "employee": "E196",
+          "feasible": true,
+          "objective": 1317,
+          "work_time_paid": 399,
+          "total_time": 489,
+          "ride": 0,
+          "vehicle_changes": 1,
+          "split_shifts": 0,
+          "drive_time": 317,
+          "num_legs": 8
         },
         {
           "employee": "E197",
@@ -263813,18 +263813,6 @@ window.BDSP_INSTANCES = [
         {
           "employee": "E210",
           "feasible": true,
-          "objective": 1251,
-          "work_time_paid": 390,
-          "total_time": 441,
-          "ride": 0,
-          "vehicle_changes": 1,
-          "split_shifts": 0,
-          "drive_time": 288,
-          "num_legs": 7
-        },
-        {
-          "employee": "E211",
-          "feasible": true,
           "objective": 1239,
           "work_time_paid": 393,
           "total_time": 423,
@@ -263835,7 +263823,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 10
         },
         {
-          "employee": "E212",
+          "employee": "E211",
           "feasible": true,
           "objective": 1242,
           "work_time_paid": 390,
@@ -263847,7 +263835,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E213",
+          "employee": "E212",
           "feasible": true,
           "objective": 1289,
           "work_time_paid": 390,
@@ -263859,7 +263847,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E214",
+          "employee": "E213",
           "feasible": true,
           "objective": 1342,
           "work_time_paid": 394,
@@ -263871,7 +263859,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E215",
+          "employee": "E214",
           "feasible": true,
           "objective": 1395,
           "work_time_paid": 405,
@@ -263883,7 +263871,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E216",
+          "employee": "E215",
           "feasible": true,
           "objective": 1374,
           "work_time_paid": 390,
@@ -263895,7 +263883,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E217",
+          "employee": "E216",
           "feasible": true,
           "objective": 1335,
           "work_time_paid": 405,
@@ -263907,7 +263895,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E218",
+          "employee": "E217",
           "feasible": true,
           "objective": 1346,
           "work_time_paid": 394,
@@ -263919,7 +263907,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E219",
+          "employee": "E218",
           "feasible": true,
           "objective": 1393,
           "work_time_paid": 415,
@@ -263931,7 +263919,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E220",
+          "employee": "E219",
           "feasible": true,
           "objective": 1290,
           "work_time_paid": 390,
@@ -263943,7 +263931,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E221",
+          "employee": "E220",
           "feasible": true,
           "objective": 1240,
           "work_time_paid": 390,
@@ -263955,7 +263943,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E222",
+          "employee": "E221",
           "feasible": true,
           "objective": 1217,
           "work_time_paid": 390,
@@ -263967,7 +263955,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E223",
+          "employee": "E222",
           "feasible": true,
           "objective": 1239,
           "work_time_paid": 390,
@@ -263979,7 +263967,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E224",
+          "employee": "E223",
           "feasible": true,
           "objective": 1327,
           "work_time_paid": 413,
@@ -263991,7 +263979,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E225",
+          "employee": "E224",
           "feasible": true,
           "objective": 1303,
           "work_time_paid": 405,
@@ -264003,7 +263991,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E226",
+          "employee": "E225",
           "feasible": true,
           "objective": 1311,
           "work_time_paid": 397,
@@ -264015,7 +264003,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E227",
+          "employee": "E226",
           "feasible": true,
           "objective": 1308,
           "work_time_paid": 390,
@@ -264027,7 +264015,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E228",
+          "employee": "E227",
           "feasible": true,
           "objective": 1192,
           "work_time_paid": 390,
@@ -264039,7 +264027,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E229",
+          "employee": "E228",
           "feasible": true,
           "objective": 1185,
           "work_time_paid": 390,
@@ -264051,7 +264039,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E230",
+          "employee": "E229",
           "feasible": true,
           "objective": 1269,
           "work_time_paid": 395,
@@ -264063,7 +264051,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E231",
+          "employee": "E230",
           "feasible": true,
           "objective": 1335,
           "work_time_paid": 395,
@@ -264075,7 +264063,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E232",
+          "employee": "E231",
           "feasible": true,
           "objective": 1227,
           "work_time_paid": 390,
@@ -264087,7 +264075,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E233",
+          "employee": "E232",
           "feasible": true,
           "objective": 1232,
           "work_time_paid": 390,
@@ -264099,7 +264087,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E234",
+          "employee": "E233",
           "feasible": true,
           "objective": 1276,
           "work_time_paid": 392,
@@ -264111,7 +264099,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 10
         },
         {
-          "employee": "E235",
+          "employee": "E234",
           "feasible": true,
           "objective": 1272,
           "work_time_paid": 394,
@@ -264123,7 +264111,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 10
         },
         {
-          "employee": "E236",
+          "employee": "E235",
           "feasible": true,
           "objective": 1304,
           "work_time_paid": 390,
@@ -264135,7 +264123,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E237",
+          "employee": "E236",
           "feasible": true,
           "objective": 1260,
           "work_time_paid": 397,
@@ -264147,7 +264135,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E238",
+          "employee": "E237",
           "feasible": true,
           "objective": 1333,
           "work_time_paid": 390,
@@ -264159,7 +264147,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E239",
+          "employee": "E238",
           "feasible": true,
           "objective": 1386,
           "work_time_paid": 422,
@@ -264171,7 +264159,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E240",
+          "employee": "E239",
           "feasible": true,
           "objective": 1328,
           "work_time_paid": 390,
@@ -264183,7 +264171,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E241",
+          "employee": "E240",
           "feasible": true,
           "objective": 1257,
           "work_time_paid": 390,
@@ -264195,7 +264183,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 10
         },
         {
-          "employee": "E242",
+          "employee": "E241",
           "feasible": true,
           "objective": 1251,
           "work_time_paid": 390,
@@ -264207,7 +264195,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E243",
+          "employee": "E242",
           "feasible": true,
           "objective": 1244,
           "work_time_paid": 390,
@@ -264219,7 +264207,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E244",
+          "employee": "E243",
           "feasible": true,
           "objective": 1289,
           "work_time_paid": 390,
@@ -264231,7 +264219,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E245",
+          "employee": "E244",
           "feasible": true,
           "objective": 1280,
           "work_time_paid": 390,
@@ -264243,7 +264231,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E246",
+          "employee": "E245",
           "feasible": true,
           "objective": 1332,
           "work_time_paid": 404,
@@ -264255,7 +264243,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E247",
+          "employee": "E246",
           "feasible": true,
           "objective": 1298,
           "work_time_paid": 396,
@@ -264267,7 +264255,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E248",
+          "employee": "E247",
           "feasible": true,
           "objective": 1256,
           "work_time_paid": 390,
@@ -264279,7 +264267,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E249",
+          "employee": "E248",
           "feasible": true,
           "objective": 1359,
           "work_time_paid": 413,
@@ -264291,7 +264279,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E250",
+          "employee": "E249",
           "feasible": true,
           "objective": 1281,
           "work_time_paid": 390,
@@ -264303,7 +264291,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E251",
+          "employee": "E250",
           "feasible": true,
           "objective": 1342,
           "work_time_paid": 413,
@@ -264315,7 +264303,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 10
         },
         {
-          "employee": "E252",
+          "employee": "E251",
           "feasible": true,
           "objective": 1187,
           "work_time_paid": 390,
@@ -264327,7 +264315,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 10
         },
         {
-          "employee": "E253",
+          "employee": "E252",
           "feasible": true,
           "objective": 1205,
           "work_time_paid": 390,
@@ -264339,7 +264327,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E254",
+          "employee": "E253",
           "feasible": true,
           "objective": 1310,
           "work_time_paid": 397,
@@ -264351,7 +264339,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E255",
+          "employee": "E254",
           "feasible": true,
           "objective": 1317,
           "work_time_paid": 397,
@@ -264363,7 +264351,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E256",
+          "employee": "E255",
           "feasible": true,
           "objective": 1275,
           "work_time_paid": 390,
@@ -264375,7 +264363,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E257",
+          "employee": "E256",
           "feasible": true,
           "objective": 1253,
           "work_time_paid": 390,
@@ -264387,7 +264375,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E258",
+          "employee": "E257",
           "feasible": true,
           "objective": 1288,
           "work_time_paid": 408,
@@ -264399,7 +264387,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E259",
+          "employee": "E258",
           "feasible": true,
           "objective": 1294,
           "work_time_paid": 390,
@@ -264411,7 +264399,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E260",
+          "employee": "E259",
           "feasible": true,
           "objective": 1216,
           "work_time_paid": 390,
@@ -264423,7 +264411,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E261",
+          "employee": "E260",
           "feasible": true,
           "objective": 1351,
           "work_time_paid": 415,
@@ -264435,7 +264423,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E262",
+          "employee": "E261",
           "feasible": true,
           "objective": 1337,
           "work_time_paid": 394,
@@ -264447,7 +264435,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E263",
+          "employee": "E262",
           "feasible": true,
           "objective": 1337,
           "work_time_paid": 416,
@@ -264459,7 +264447,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E264",
+          "employee": "E263",
           "feasible": true,
           "objective": 1407,
           "work_time_paid": 431,
@@ -264471,7 +264459,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E265",
+          "employee": "E264",
           "feasible": true,
           "objective": 1320,
           "work_time_paid": 400,
@@ -264483,7 +264471,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 10
         },
         {
-          "employee": "E266",
+          "employee": "E265",
           "feasible": true,
           "objective": 1271,
           "work_time_paid": 390,
@@ -264495,7 +264483,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E267",
+          "employee": "E266",
           "feasible": true,
           "objective": 1266,
           "work_time_paid": 390,
@@ -264507,7 +264495,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E268",
+          "employee": "E267",
           "feasible": true,
           "objective": 1315,
           "work_time_paid": 390,
@@ -264519,7 +264507,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E269",
+          "employee": "E268",
           "feasible": true,
           "objective": 1268,
           "work_time_paid": 390,
@@ -264531,7 +264519,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E270",
+          "employee": "E269",
           "feasible": true,
           "objective": 1353,
           "work_time_paid": 401,
@@ -264543,7 +264531,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E271",
+          "employee": "E270",
           "feasible": true,
           "objective": 1247,
           "work_time_paid": 390,
@@ -264555,7 +264543,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E272",
+          "employee": "E271",
           "feasible": true,
           "objective": 1340,
           "work_time_paid": 390,
@@ -264567,7 +264555,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E273",
+          "employee": "E272",
           "feasible": true,
           "objective": 1242,
           "work_time_paid": 390,
@@ -264579,7 +264567,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E274",
+          "employee": "E273",
           "feasible": true,
           "objective": 1296,
           "work_time_paid": 402,
@@ -264591,7 +264579,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E275",
+          "employee": "E274",
           "feasible": true,
           "objective": 1237,
           "work_time_paid": 390,
@@ -264603,7 +264591,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E276",
+          "employee": "E275",
           "feasible": true,
           "objective": 1302,
           "work_time_paid": 390,
@@ -264615,7 +264603,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E277",
+          "employee": "E276",
           "feasible": true,
           "objective": 1234,
           "work_time_paid": 390,
@@ -264627,7 +264615,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E278",
+          "employee": "E277",
           "feasible": true,
           "objective": 1281,
           "work_time_paid": 407,
@@ -264639,7 +264627,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E279",
+          "employee": "E278",
           "feasible": true,
           "objective": 1243,
           "work_time_paid": 390,
@@ -264651,7 +264639,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E280",
+          "employee": "E279",
           "feasible": true,
           "objective": 1241,
           "work_time_paid": 390,
@@ -264663,7 +264651,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E281",
+          "employee": "E280",
           "feasible": true,
           "objective": 1275,
           "work_time_paid": 390,
@@ -264675,7 +264663,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E282",
+          "employee": "E281",
           "feasible": true,
           "objective": 1248,
           "work_time_paid": 392,
@@ -264687,7 +264675,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 10
         },
         {
-          "employee": "E283",
+          "employee": "E282",
           "feasible": true,
           "objective": 1325,
           "work_time_paid": 400,
@@ -264699,19 +264687,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E284",
-          "feasible": true,
-          "objective": 1289,
-          "work_time_paid": 392,
-          "total_time": 424,
-          "ride": 21,
-          "vehicle_changes": 2,
-          "split_shifts": 0,
-          "drive_time": 305,
-          "num_legs": 9
-        },
-        {
-          "employee": "E285",
+          "employee": "E283",
           "feasible": true,
           "objective": 1287,
           "work_time_paid": 390,
@@ -264723,7 +264699,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E286",
+          "employee": "E284",
           "feasible": true,
           "objective": 1260,
           "work_time_paid": 400,
@@ -264735,7 +264711,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E287",
+          "employee": "E285",
           "feasible": true,
           "objective": 1245,
           "work_time_paid": 393,
@@ -264747,7 +264723,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E288",
+          "employee": "E286",
           "feasible": true,
           "objective": 1243,
           "work_time_paid": 390,
@@ -264759,7 +264735,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E289",
+          "employee": "E287",
           "feasible": true,
           "objective": 1371,
           "work_time_paid": 418,
@@ -264771,7 +264747,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E290",
+          "employee": "E288",
           "feasible": true,
           "objective": 1281,
           "work_time_paid": 400,
@@ -264783,7 +264759,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E291",
+          "employee": "E289",
           "feasible": true,
           "objective": 1175,
           "work_time_paid": 390,
@@ -264795,7 +264771,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E292",
+          "employee": "E290",
           "feasible": true,
           "objective": 1272,
           "work_time_paid": 390,
@@ -264807,7 +264783,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E293",
+          "employee": "E291",
           "feasible": true,
           "objective": 1278,
           "work_time_paid": 390,
@@ -264819,7 +264795,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E294",
+          "employee": "E292",
           "feasible": true,
           "objective": 1267,
           "work_time_paid": 390,
@@ -264831,7 +264807,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E295",
+          "employee": "E293",
           "feasible": true,
           "objective": 1407,
           "work_time_paid": 419,
@@ -264843,7 +264819,19 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E296",
+          "employee": "E294",
+          "feasible": true,
+          "objective": 1149,
+          "work_time_paid": 390,
+          "total_time": 339,
+          "ride": 0,
+          "vehicle_changes": 1,
+          "split_shifts": 0,
+          "drive_time": 257,
+          "num_legs": 7
+        },
+        {
+          "employee": "E295",
           "feasible": true,
           "objective": 1187,
           "work_time_paid": 390,
@@ -264855,7 +264843,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E297",
+          "employee": "E296",
           "feasible": true,
           "objective": 1204,
           "work_time_paid": 390,
@@ -264867,7 +264855,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E298",
+          "employee": "E297",
           "feasible": true,
           "objective": 1216,
           "work_time_paid": 390,
@@ -264879,7 +264867,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 9
         },
         {
-          "employee": "E299",
+          "employee": "E298",
           "feasible": true,
           "objective": 1269,
           "work_time_paid": 390,
@@ -264891,7 +264879,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E300",
+          "employee": "E299",
           "feasible": true,
           "objective": 1256,
           "work_time_paid": 390,
@@ -264903,7 +264891,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E301",
+          "employee": "E300",
           "feasible": true,
           "objective": 1283,
           "work_time_paid": 394,
@@ -264915,7 +264903,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E302",
+          "employee": "E301",
           "feasible": true,
           "objective": 1305,
           "work_time_paid": 390,
@@ -264927,7 +264915,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E303",
+          "employee": "E302",
           "feasible": true,
           "objective": 1205,
           "work_time_paid": 390,
@@ -264939,7 +264927,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E304",
+          "employee": "E303",
           "feasible": true,
           "objective": 1265,
           "work_time_paid": 390,
@@ -264951,7 +264939,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E305",
+          "employee": "E304",
           "feasible": true,
           "objective": 1382,
           "work_time_paid": 404,
@@ -264963,7 +264951,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E306",
+          "employee": "E305",
           "feasible": true,
           "objective": 1253,
           "work_time_paid": 396,
@@ -264975,7 +264963,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E307",
+          "employee": "E306",
           "feasible": true,
           "objective": 1173,
           "work_time_paid": 390,
@@ -264987,7 +264975,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E308",
+          "employee": "E307",
           "feasible": true,
           "objective": 1234,
           "work_time_paid": 390,
@@ -264999,7 +264987,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E309",
+          "employee": "E308",
           "feasible": true,
           "objective": 1304,
           "work_time_paid": 390,
@@ -265011,7 +264999,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 8
         },
         {
-          "employee": "E310",
+          "employee": "E309",
           "feasible": true,
           "objective": 1144,
           "work_time_paid": 390,
@@ -265023,7 +265011,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 5
         },
         {
-          "employee": "E311",
+          "employee": "E310",
           "feasible": true,
           "objective": 1152,
           "work_time_paid": 390,
@@ -265035,7 +265023,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E312",
+          "employee": "E311",
           "feasible": true,
           "objective": 1086,
           "work_time_paid": 390,
@@ -265047,7 +265035,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E313",
+          "employee": "E312",
           "feasible": true,
           "objective": 1262,
           "work_time_paid": 390,
@@ -265059,7 +265047,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E314",
+          "employee": "E313",
           "feasible": true,
           "objective": 1166,
           "work_time_paid": 390,
@@ -265071,7 +265059,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E315",
+          "employee": "E314",
           "feasible": true,
           "objective": 1230,
           "work_time_paid": 390,
@@ -265083,7 +265071,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 6
         },
         {
-          "employee": "E316",
+          "employee": "E315",
           "feasible": true,
           "objective": 1132,
           "work_time_paid": 390,
@@ -265095,7 +265083,7 @@ window.BDSP_INSTANCES = [
           "num_legs": 7
         },
         {
-          "employee": "E317",
+          "employee": "E316",
           "feasible": true,
           "objective": 1102,
           "work_time_paid": 390,
@@ -265109,8 +265097,8 @@ window.BDSP_INSTANCES = [
       ]
     },
     "bks_source": "community",
-    "submitted_by": "WangYihao-Nik",
-    "submitted_at": "2026-12-31",
+    "submitted_by": "yangyuwen-bri",
+    "submitted_at": "2027-01-01",
     "lower_bound_method": "LB_flow"
   },
   {
