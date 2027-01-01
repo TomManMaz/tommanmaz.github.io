@@ -794,9 +794,9 @@
     ]
   },
   "gridSpread_250_5": {
-    "author": "WangYihao-Nik",
-    "date": "2026-12-31",
-    "objective": 293567,
+    "author": "yangyuwen-bri",
+    "date": "2027-01-01",
+    "objective": 293558,
     "previous": [
       {
         "author": "ToukoUrsin",
@@ -812,6 +812,11 @@
         "author": "yangyuwen-bri",
         "date": "2026-12-30",
         "objective": 293573
+      },
+      {
+        "author": "WangYihao-Nik",
+        "date": "2026-12-31",
+        "objective": 293567
       }
     ]
   },
